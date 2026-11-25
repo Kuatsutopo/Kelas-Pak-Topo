@@ -1,0 +1,40 @@
+
+===== SHEET 'Sheet1' from KISI-KISI.xlsx =====
+KISI-KISI SAS BHS. INDONESIA |  |  |  |  |  |  |  |  |  |  | 
+KLS IV |  |  |  |  |  |  |  |  |  |  | 
+THN AJARAN 2026/2027 |  |  |  |  |  |  |  |  |  |  | 
+No | Materi | Tujuan Pembelajaran | Indikator Soal | Nomor Soal |  |  | Bobot Soal |  |  |  | 
+ |  |  |  | PG | Isian | Uraian |  |  |  |  | 
+1 | Sudah Besar | Peserta didik dapat memahami dan menjelaskan permasalahan yang dihadapi tokoh cerita, mengucapkan kata-kata yang panjang, membedakan antara kalimat transitif dan kalimat intransitif serta mengguanakannya, dan mencari arti kata di dalam kamus, serta membuat Proyek Kamus Kelas Empat | Disajikan teks cerita, peserta didik dapat mengidentifikasi permasalahan yang dihadapi tokoh dalam kutipan cerita tersebut. | 1 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik dapat menjelaskan permasalahan yang menjadi inti cerita yang melibatkan tokoh Agus berdasarkan cerita yang disajikan. |  |  | 26 | 3 |  |  |  | 
+ |  |  | Peserta didik dapat menentukan kalimat transitif | 2 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik dapat menjelaskan kepanjangan yang benar dari pola kalimat S-P-O. |  | 16 |  | 2 |  |  |  | 
+ |  |  | Peserta didik dapat mengklasifikasikan kalimat yang predikatnya tidak memerlukan objek sebagai kalimat intransitif. |  | 17 |  | 2 |  |  |  | 
+ |  |  | Peserta didik dapat menentukan makna kata phobia dalam konteks kalimat yang diberikan. | 3 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik dapat mejelaskan makna kutu buku dalam kalimat yang disajikan. |  |  | 27 | 3 |  |  |  | 
+ |  |  | Peserta didik dapat mengidentifikasi prinsip utama penyusunan kata dalam kamus. | 4 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik mampu menyusun daftar kata baru dari berbagai sumber. |  |  |  |  |  |  |  | 
+ |  |  | Peserta didik mampu mengidentifikasi kata yang memiliki suku kata yang paling panjang. |  |  |  |  |  |  |  | 
+ |  |  | Peserta didik mampu menjelaskan langkah-langkah mencari arti kata menggunakan kamus. |  |  |  |  |  |  |  | 
+2 | Di Bawah Atap | Peserta didik dapat memahami isi teks, mengenali dan menggunakan awalan 'me-' sesuai kaidah bahasa Indonesia, menyampaikan pendapat dengan kalimat yang jelas, dan mencari informasi serta mempresentasikannya. | Peserta didik dapat mengidentifikasi istilah yang tepat untuk kata yang memiliki makna ganda. | 5 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik dapat menentukan bentuk kata kerja yang benar setelah awalan 'me-' digabungkan dengan kata dasar. | 6 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik dapat membuat tiga kalimat dengan kata kerja yang dibentuk dari awalan me- secara tepat. |  |  | 28 | 3 |  |  |  | 
+ |  |  | Peserta didik dapat mengidentifikasi kalimat yang memiliki pola lengkap SPOK (Subjek - Predikat - Objek - Keterangan). | 7 |  |  | 1 |  |  |  | 
+ |  |  | Disajikan kalimat rumpang, peserta didik dapat menentukan konjungsi yang tepat untuk melengkapi kalimat rumpang tersebut. |  | 18 |  | 2 |  |  |  | 
+ |  |  | Peserta didik dapat mengidentifikasi unsur yang harus menyertai pendapat agar dapat meyakinkan orang lain. |  | 19 |  | 2 |  |  |  | 
+ |  |  | Peserta didik dapat menentukan kalimat sanggahan yang paling santun dan efektif dalam diskusi. | 8 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik dapat mengidentifikasi sikap yang baik yang harus ditunjukkan pada saat melakukan presentasi. | 9 |  |  | 1 |  |  |  | 
+3 | Lihat Sekitar | Peserta didik dapat menulis teks dengan struktur argumentasi, mengenal pemakaian 'ber-' serta menggunakannya, menyampaikan petunjuk arah, dan menuliskan teks dengan struktur deskripsi. | Peserta didik dapat menjelaskan paragraf yang dibangun dari rangkaian pendapat (klaim, alasan, atau bukti) sebagai paragraf argumentasi. |  | 20 |  | 2 |  |  |  | 
+ |  |  | Peserta didik dapat menentukan unsur-unsur yang harus ada dalam sebuah paragraf argumentasi. | 10 |  |  | 1 |  |  |  | 
+ |  |  | Disajikan gambar rambu lalu lintas, peserta didik dapat menentukan makna yang benar dari rambu lalu lintas yang disajikan. | 11 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik dapat mengidentifikasi kalimat yang menggunakan kata berimbuhan 'ber-' sesuai dengan kaidah yang berlaku. | 12 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik dapat menyebutkan nama alat yang berfungsi sebagai penunjuk arah mata angin. |  | 21 |  | 2 |  |  |  | 
+ |  |  | Disajikan gambar arah mata angin, peserta didik dapat menentukan arah mata angin yang ditunjukkan oleh arah panah pada gambar. | 13 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik dapat menyebutkan urutan nama jalan yang harus dilewati untuk berpindah dari "Sekolah Dasar Sumber Makmur" menuju "Rumah Kepala Sekolah" berdasarkan denah yang disajikan. |  |  | 29 | 3 |  |  |  | 
+4 | Meliuk dan Menerjang | Peserta didik dapat mengidentifikasi ide pokok dan ide pendukung pada suatu paragraf atau teks, berpartisipasi aktif dalam diskusi, melakukan wawancara dan menuliskan laporannya, dan menggunakan "AdiKSiMBa" untuk menyusun tulisan. | Peserta didik dapat mengidentifikasi istilah yang tepat untuk ide atau gagasan yang menjadi pokok pengembangan paragraf. |  | 22 |  | 2 |  |  |  | 
+ |  |  | Disajikan sebuah paragraf, peserta didik dapat mengidentifikasi ide pokok yang terdapat dalam paragraf yang disajikan | 14 |  |  | 1 |  |  |  | 
+ |  |  | Disajikan sebuah ilustrasi, peserta didik dapat menentukan pertanyaan yang tepat berdasarkan ilustrasi tersebut. | 15 |  |  | 1 |  |  |  | 
+ |  |  | Peserta didik dapat mengidentifikasi istilah yang tepat untuk pihak yang menjadi sumber informasi dan menjawab pertanyaan. |  | 23 |  | 2 |  |  |  | 
+ |  |  | Disajikan sebuah kalimat, peserta didik dapat mengidentifikasi majas yang digunakan dalam kalimat berdasarkan makna kiasannya. |  | 24 |  | 2 |  |  |  | 
+ |  |  | Peserta didik dapat menentukan kata tanya yang tepat untuk menanyakan unsur waktu. |  | 25 |  | 2 |  |  |  | 
+ |  |  | Peserta didik dapat membuat tiga daftar pertanyaan wawancara menggunakan kata tanya apa, mengapa, bagaimana dengan topik penjualan buah. |  |  | 30 | 3 |  |  |  | 

@@ -1,0 +1,36 @@
+
+===== SHEET 'KISI-KISI' from KISI-KISI SAS I PENDIDIKAN PANCASILA KELAS 4.xlsx =====
+KISI-KISI SAS I PENDIDIKAN PANCASILA |  |  |  |  |  |  |  | 
+KELAS IV |  |  |  |  |  |  |  | 
+TAHUN PELAJARAN 2026/2027 |  |  |  |  |  |  |  | 
+NO | MUPEL | TP |  | INDIKATOR SOAL |  | BENTUK SOAL | BOBOT | NOMOR SOAL
+1 | Mengenal Lingkungan Sekitar | 1.1 | Peserta didik mampu mengidentifikasi identitas masyarakat di lingkungan tempat tinggalnya. | 1 | Dengan disertai gambar pakaian adat, peserta didik mampu mengidentifiksi asal daerah dari identitas masyarakat tersebut. | PG | 1 | 1
+ |  |  |  | 2 | Peserta didik mampu menentukan asal daerah dari berbagai makanan tradisional. | PG | 1 | 2
+ |  |  |  | 3 | Disajikan gambar alat musik tradisional, peserta didik dapat menyebutkan asal daerah alat musik tersebut. | Isian singkat | 2 | 16
+ |  | 1.2 | Peserta didik mampu menghargai perbedaan identitas di lingkungan masyarakat. | 4 | peserta didik dapat menjelaskan cara menyikapi keberagaman suku bangsa yang ada di Indonesia. | PG | 1 | 3
+ |  |  |  | 5 | Peserta didik dapat menjelaskan manfaat dari keberagaman sosial dan budaya masyarakat. | PG | 1 | 4
+ |  |  |  | 6 | Peserta didik dapat menjelaskan pengertian toleransi. | Isian singkat | 2 | 17
+ |  |  |  | 7 | Peserta didik dapat menyebutkan manfaat menghormati keragaman suku bangsa, agama, sosial, dan budaya bangsa yang ada di Indonesia. | Uraian | 3 | 26
+ |  | 1.3 | Peserta didik mampu menjelaskan perbedaan perangkat desa dan perangkat kelurahan. | 8 | Peserta didik dapat menjelaskan pengertian dar pemerintahan desa. | PG | 1 | 5
+ |  |  |  | 9 | Peserta didik dapat menjelaskan struktur organisasi pemerintahan desa beserta dengan fungsinya. | PG | 1 | 6
+ |  |  |  | 10 | Peserta didik dapat menjelaskan struktur dan fungsi pemerintahan desa. | Isian singkat | 2 | 18
+ |  |  |  | 11 | Peserta didik dapat penyebutkan tokoh yang melantik lurah. | Isian singkat | 2 | 19
+ |  | 1.4 | Peserta didik mampu menjelaskan pengalaman menjelajah lingkungan sekitar tempat tinggal. | 12 | Disajikan macam-macam ketampakan alam dan buatan, peserta didik dapat memilih macam-macam ketampakan alam. | PG | 1 | 7
+ |  |  |  | 13 | Disajikan gambar ketampakan buatan, peserta didik dapat menyebutkan manfaatnya bagi manusia. | PG | 1 | 8
+ |  |  |  | 14 | Peserta didik dapat menjelaskan pengertian waduk. | Isian singkat | 2 | 20
+ |  |  |  | 15 | Peserta didik dapat menjelaskan alasan aturan diperlukan dalam kehidupan sehari-hari. | Uraian | 3 | 27
+2 | Aku Anak yang Disiplin | 2.1 | Peserta didik mampu menjelaskan perbedaan aturan di suatu tempat. | 16 | Peserta didik dapat menyontohkan macam-macam peraturan yang ada di lingkungan keluarga. | PG | 1 | 9
+ |  |  |  | 17 | peserta didik dapat menyebutkan contoh sikap yang tepat untuk menyikapi lingkungan yang kotor. | PG | 1 | 10
+ |  |  |  | 18 | Peserta didik dapat menjelaskan manfaat dibuatnya aturan. | PG | 1 | 11
+ |  |  |  | 19 | Peserta didik dapat menjelaskan pengertian dari aturan. | Isian singkat | 2 | 21
+ |  |  |  | 20 | Peserta didik dapat mencontohkan aturan-aturan yang berlaku di sekolah. | Uraian | 3 | 28
+ |  | 2.2 | Peserta didik mampu membuat dan melaksanakan aturan. | 21 | Peserta didik dapat menjelaskan tujuan dibuatnya aturan di sekolah. | PG | 1 | 12
+ |  |  |  | 22 | Peserta didik dapat menjelaskan kewajiban terhadap aturan yang telah dibuat. | PG | 1 | 13
+ |  |  |  | 23 | Peserta didik dapat menjelaskan akibat jika melanggar aturan dalam masyarakat. | Isian singkat | 2 | 22
+ |  |  |  | 24 | Peserta didik dapat menjelaskan manfaat menaati aturan dalam kehidupan sehari-hari. | Isian singkat | 2 | 23
+ |  |  |  | 25 | Peserta didik dapat menjelaskan alasan aturan diperlukan dalam kehidupan sehari-hari. | Uraian | 3 | 29
+ |  | 2.3 | Peserta didik mampu menjelaskan hak dan kewajiban dalam kehidupan sehari-hari. | 26 | Disajikan gambar, peserta didik dapat menyebutkan contoh kegiatan yang mencerminkan hak dan kewajiban. | PG | 1 | 14
+ |  |  |  | 27 | Peserta didik dapat menjelaskan hubungan antara hak dan kewajiban. | PG | 1 | 15
+ |  |  |  | 28 | Peserta didik dapat menguraikan macam-macam hak anak. | Isian singkat | 2 | 24
+ |  |  |  | 29 | Peserta didik dapat menguraikan contoh kewajiban anak di sekolah. | Isian singkat | 2 | 25
+ |  |  |  | 30 | Peserta didik dapat menganalisis alasan kewajiban harus dilaksanakan terlebih dahulu dari pada hak. | Uraian | 3 | 30

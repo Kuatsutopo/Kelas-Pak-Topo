@@ -1,0 +1,364 @@
+/**
+ * Backend Google Apps Script — Kuis Latihan SAS 1 Kelas 4 SD Negeri 1 Tinggarjaya
+ *
+ * Cara pasang:
+ * 1. Buka https://script.google.com -> New Project
+ * 2. Hapus isi Code.gs, tempel seluruh kode ini.
+ * 3. Klik ikon + di samping "Libaries"? Tidak perlu library tambahan.
+ * 4. Klik "Run" pada fungsi setup() sekali untuk membuat sheet-sheet.
+ * 5. Klik Deploy > New deployment > Web app
+ *    - Description: Kuis SAS 1
+ *    - Execute as: Me
+ *    - Who has access: Anyone
+ *    - Klik Deploy, izinkan akses.
+ * 6. Salin URL Web app (https://script.google.com/macros/s/.../exec).
+ * 7. Buka file kuis_sas1_kelas4_sd1_tinggarjaya.html, cari CONFIG.BACKEND_URL = ""
+ *    isi dengan URL tersebut.
+ * 8. Sebar file HTML ke siswa (Google Classroom, email, WA).
+ *
+ * Sheet yang dibuat: Setup, Hasil, PerSiswa, Ranking
+ */
+
+// ====== KONFIGURASI ======
+var CONFIG = {
+  MAX_ATTEMPTS: 2,          // maks kesempatan per mapel per siswa
+  SEKOLAH: "SD Negeri 1 Tinggarjaya",
+  MAPEL_LIST: ["Matematika","Bahasa Indonesia","Bahasa Inggris","IPAS",
+               "Pendidikan Pancasila","Bahasa Jawa","Seni Rupa","Budaya Banyumasan"]
+};
+
+// ====== ENTRY POINT (Web App) ======
+function doGet(e) {
+  return handleRequest(e || {});
+}
+function doPost(e) {
+  return handleRequest(e || {});
+}
+
+function handleRequest(e) {
+  try {
+    var action = (e.parameter && e.parameter.action) || "";
+    var params = e.parameter || {};
+    var body = {};
+    if (e.postData && e.postData.contents) {
+      try { body = JSON.parse(e.postData.contents); } catch (err) { body = {}; }
+    }
+    var out;
+    switch (action) {
+      case "submit": out = handleSubmit(body || params); break;
+      case "attempts": out = handleGetAttempts(params); break;
+      case "ranking": out = handleRanking(params); break;
+      case "ping": out = { ok: true, msg: "pong", time: new Date().toISOString() }; break;
+      default: out = { ok: false, error: "action tidak dikenal: " + action };
+    }
+    return json(out);
+  } catch (err) {
+    return json({ ok: false, error: String(err) });
+  }
+}
+
+function json(obj) {
+  return ContentService
+    .createTextOutput(JSON.stringify(obj))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+// ====== SHEET HELPERS ======
+function ss() { return SpreadsheetApp.getActiveSpreadsheet(); }
+function sheet(name) {
+  var s = ss().getSheetByName(name);
+  if (!s) throw new Error("Sheet '" + name + "' belum dibuat. Jalankan setup() dulu.");
+  return s;
+}
+
+function setup() {
+  var s = ss();
+  // Setup
+  var sh = s.getSheetByName("Setup") || s.insertSheet("Setup");
+  sh.clear();
+  sh.getRange("A1:B5").setValues([
+    ["Kunci", "Nilai"],
+    ["SEKOLAH", CONFIG.SEKOLAH],
+    ["MAX_ATTEMPTS", CONFIG.MAX_ATTEMPTS],
+    ["MAPEL", CONFIG.MAPEL_LIST.join(", ")],
+    ["Dibuat", new Date().toISOString()]
+  ]);
+  sh.setColumnWidth(1, 180); sh.setColumnWidth(2, 320);
+
+  // Hasil (log mentah tiap submit)
+  var hsl = s.getSheetByName("Hasil") || s.insertSheet("Hasil");
+  hsl.clear();
+  var heads = ["Timestamp","Nama","Kelas","Absen","Mapel","Attempt","Skor(0-100)","PG(0-15)","Isian(0-20)","Uraian(0-15)","Total(0-50)","Durasi(detik)","KunciUnik"];
+  hsl.getRange(1,1,1,heads.length).setValues([heads]);
+  hsl.getRange(1,1,1,heads.length).setFontWeight("bold").setBackground("#dbeafe");
+  hsl.setFrozenRows(1);
+
+  // PerSiswa (rekap: 1 baris per siswa, kolom per mapel = skor terbaik & jumlah attempt)
+  var per = s.getSheetByName("PerSiswa") || s.insertSheet("PerSiswa");
+  per.clear();
+  var ph = ["Nama","Kelas","Absen","KunciUnik"];
+  CONFIG.MAPEL_LIST.forEach(function(m){
+    ph.push(m+"_skor");
+    ph.push(m+"_attempt");
+  });
+  ph.push("Total_Skor"); ph.push("Total_Attempt");
+  per.getRange(1,1,1,ph.length).setValues([ph]);
+  per.getRange(1,1,1,ph.length).setFontWeight("bold").setBackground("#dcfce7");
+  per.setFrozenRows(1);
+
+  // Ranking (snapshot top 10 per mapel — diupdate tiap submit)
+  var rk = s.getSheetByName("Ranking") || s.insertSheet("Ranking");
+  rk.clear();
+  var rh = ["Mapel","Peringkat","Nama","Kelas","Absen","Skor","Attempt","Timestamp"];
+  rk.getRange(1,1,1,rh.length).setValues([rh]);
+  rk.getRange(1,1,1,rh.length).setFontWeight("bold").setBackground("#fef3c7");
+  rk.setFrozenRows(1);
+
+  // Detail (jawaban per soal — opsional, simpan raw json)
+  var det = s.getSheetByName("Detail") || s.insertSheet("Detail");
+  det.clear();
+  det.getRange(1,1,1,4).setValues([["KunciUnik","Mapel","Attempt","DetailJSON"]]);
+  det.getRange(1,1,1,4).setFontWeight("bold").setBackground("#ede9fe");
+  det.setFrozenRows(1);
+
+  return "Setup selesai. Sheet dibuat: Setup, Hasil, PerSiswa, Ranking, Detail.";
+}
+
+// ====== HANDLER: SUBMIT ======
+function handleSubmit(d) {
+  var nama = String(d.nama||"").trim();
+  var kelas = String(d.kelas||"").trim();
+  var absen = parseInt(d.absen,10);
+  var mapel = String(d.mapel||"").trim();
+  var attempt = parseInt(d.attempt,10);
+  var skor = parseFloat(d.skor);
+  if (!nama || !kelas || !absen || !mapel || !attempt || isNaN(skor)) {
+    return { ok:false, error:"Data tidak lengkap (nama, kelas, absen, mapel, attempt, skor wajib)." };
+  }
+  if (CONFIG.MAPEL_LIST.indexOf(mapel) < 0) {
+    return { ok:false, error:"Mapel tidak dikenal: " + mapel };
+  }
+  if (attempt > CONFIG.MAX_ATTEMPTS) {
+    return { ok:false, error:"Kesempatan sudah habis untuk " + mapel };
+  }
+  var now = new Date();
+  var key = nama.toLowerCase() + "|" + kelas.toLowerCase() + "|" + absen;
+
+  // 1) Tulis log ke Hasil
+  var hsl = sheet("Hasil");
+  hsl.appendRow([now, nama, kelas, absen, mapel, attempt, skor,
+    d.pg||0, d.isian||0, d.uraian||0, d.total||0, d.durasi||0, key]);
+
+  // 2) Update PerSiswa: ambil baris yang ada atau buat baru
+  var per = sheet("PerSiswa");
+  var data = per.getDataRange().getValues();
+  var rowIdx = -1;
+  for (var i=1;i<data.length;i++){
+    if (String(data[i][3])===key){ rowIdx=i+1; break; }
+  }
+  // build header map
+  var header = data[0];
+  var colMap = {};
+  header.forEach(function(h,i){ colMap[h]=i+1; });
+  if (rowIdx<0){
+    // buat baru
+    var row = [nama,kelas,absen,key];
+    CONFIG.MAPEL_LIST.forEach(function(m){
+      row.push(0); row.push(0); // skor, attempt
+    });
+    row.push(0); row.push(0); // total
+    per.appendRow(row);
+    rowIdx = per.getLastRow();
+    data = per.getDataRange().getValues();
+  }
+  // update kolom mapel: skor terbaik & jumlah attempt (max MAX_ATTEMPTS)
+  var cSkor = colMap[mapel+"_skor"];
+  var cAtt = colMap[mapel+"_attempt"];
+  var curSkor = parseFloat(per.getRange(rowIdx, cSkor).getValue())||0;
+  var curAtt = parseInt(per.getRange(rowIdx, cAtt).getValue(),10)||0;
+  var newSkor = Math.max(curSkor, skor);
+  var newAtt = Math.min(CONFIG.MAX_ATTEMPTS, Math.max(curAtt, attempt));
+  per.getRange(rowIdx, cSkor).setValue(newSkor);
+  per.getRange(rowIdx, cAtt).setValue(newAtt);
+  // hitung total
+  var totalSkor=0, totalAtt=0;
+  CONFIG.MAPEL_LIST.forEach(function(m){
+    totalSkor += parseFloat(per.getRange(rowIdx, colMap[m+"_skor"]).getValue())||0;
+    totalAtt += parseInt(per.getRange(rowIdx, colMap[m+"_attempt"]).getValue(),10)||0;
+  });
+  per.getRange(rowIdx, colMap["Total_Skor"]).setValue(totalSkor);
+  per.getRange(rowIdx, colMap["Total_Attempt"]).setValue(totalAtt);
+  per.getRange(rowIdx,1,1,header.length).setFontWeight("normal"); // reset
+  // sort PerSiswa by Total_Skor desc agar guru mudah lihat
+  sortPerSiswa();
+
+  // 3) Simpan detail jawaban (opsional)
+  if (d.detail) {
+    var det = sheet("Detail");
+    det.appendRow([key, mapel, attempt, JSON.stringify(d.detail)]);
+  }
+
+  // 4) Update Ranking sheet (top 10 per mapel)
+  refreshRanking(mapel);
+
+  // 5) Hitung ranking siswa ini untuk mapel tsb
+  var myRank = computeRank(mapel, key);
+
+  return {
+    ok: true,
+    mapel: mapel,
+    attempt: attempt,
+    skor: skor,
+    best_score: newSkor,
+    ranking: { myRank: myRank, list: getTopN(mapel, 10) }
+  };
+}
+
+function sortPerSiswa() {
+  var per = sheet("PerSiswa");
+  var last = per.getLastRow();
+  if (last < 2) return;
+  var range = per.getRange(2,1,last-1,per.getLastColumn());
+  range.sort({column: per.getLastColumn(), ascending: false}); // Total_Skor desc
+}
+
+function computeRank(mapel, key) {
+  var per = sheet("PerSiswa");
+  var data = per.getDataRange().getValues();
+  if (data.length<2) return 0;
+  var header = data[0];
+  var cSkor = header.indexOf(mapel+"_skor")+1;
+  if (!cSkor) return 0;
+  // urutkan desc
+  var rows = [];
+  for (var i=1;i<data.length;i++){
+    rows.push({key:String(data[i][3]), skor:parseFloat(data[i][cSkor-1])||0, row:i+1});
+  }
+  rows.sort(function(a,b){ return b.skor - a.skor; });
+  for (var j=0;j<rows.length;j++){
+    if (rows[j].key===key) return j+1;
+  }
+  return 0;
+}
+
+function getTopN(mapel, n) {
+  var per = sheet("PerSiswa");
+  var data = per.getDataRange().getValues();
+  if (data.length<2) return [];
+  var header = data[0];
+  var cSkor = header.indexOf(mapel+"_skor")+1;
+  if (!cSkor) return [];
+  var rows = [];
+  for (var i=1;i<data.length;i++){
+    var skor = parseFloat(data[i][cSkor-1])||0;
+    if (skor>0){
+      rows.push({nama:data[i][0], kelas:data[i][1], absen:data[i][2], skor:skor});
+    }
+  }
+  rows.sort(function(a,b){ return b.skor - a.skor; });
+  return rows.slice(0, n);
+}
+
+function refreshRanking(mapel) {
+  var rk = sheet("Ranking");
+  // hapus baris lama untuk mapel ini
+  var data = rk.getDataRange().getValues();
+  var keep = [];
+  for (var i=1;i<data.length;i++){
+    if (String(data[i][0])!==mapel) keep.push(data[i]);
+  }
+  // tulis ulang
+  rk.clear();
+  var rh = ["Mapel","Peringkat","Nama","Kelas","Absen","Skor","Attempt","Timestamp"];
+  rk.getRange(1,1,1,rh.length).setValues([rh]);
+  rk.getRange(1,1,1,rh.length).setFontWeight("bold").setBackground("#fef3c7");
+  // restore keep
+  if (keep.length) rk.getRange(2,1,keep.length,keep[0].length).setValues(keep);
+  // ambil top 10 dari PerSiswa untuk mapel ini
+  var per = sheet("PerSiswa");
+  var pdata = per.getDataRange().getValues();
+  if (pdata.length<2) return;
+  var header = pdata[0];
+  var cSkor = header.indexOf(mapel+"_skor")+1;
+  var cAtt = header.indexOf(mapel+"_attempt")+1;
+  var rows = [];
+  for (var j=1;j<pdata.length;j++){
+    var skor = parseFloat(pdata[j][cSkor-1])||0;
+    if (skor>0){
+      rows.push({nama:pdata[j][0],kelas:pdata[j][1],absen:pdata[j][2],skor:skor,att:pdata[j][cAtt-1]||0});
+    }
+  }
+  rows.sort(function(a,b){ return b.skor-a.skor; });
+  var top = rows.slice(0,10);
+  var now = new Date();
+  var out = top.map(function(r,i){
+    return [mapel, i+1, r.nama, r.kelas, r.absen, r.skor, r.att, now];
+  });
+  if (out.length) rk.getRange(rk.getLastRow()+1,1,out.length,out[0].length).setValues(out);
+}
+
+// ====== HANDLER: GET ATTEMPTS ======
+function handleGetAttempts(params) {
+  var nama = String(params.nama||"").trim();
+  var kelas = String(params.kelas||"").trim();
+  var absen = parseInt(params.absen,10);
+  if (!nama||!kelas||!absen) return { ok:false, error:"nama,kelas,absen wajib" };
+  var key = nama.toLowerCase()+"|"+kelas.toLowerCase()+"|"+absen;
+  var per = sheet("PerSiswa");
+  var data = per.getDataRange().getValues();
+  var header = data[0];
+  var out = {};
+  CONFIG.MAPEL_LIST.forEach(function(m){
+    out[m] = { count:0, best_score:0 };
+  });
+  for (var i=1;i<data.length;i++){
+    if (String(data[i][3])===key){
+      CONFIG.MAPEL_LIST.forEach(function(m){
+        var cSkor = header.indexOf(m+"_skor");
+        var cAtt = header.indexOf(m+"_attempt");
+        out[m] = {
+          count: parseInt(data[i][cAtt],10)||0,
+          best_score: parseFloat(data[i][cSkor])||0
+        };
+      });
+      break;
+    }
+  }
+  return { ok:true, attempts: out };
+}
+
+// ====== HANDLER: RANKING ======
+function handleRanking(params) {
+  var mapel = String(params.mapel||"").trim();
+  if (!mapel) return { ok:false, error:"mapel wajib" };
+  var key = (params.nama && params.kelas && params.absen)
+    ? params.nama.toLowerCase()+"|"+params.kelas.toLowerCase()+"|"+params.absen : null;
+  var myRank = key ? computeRank(mapel, key) : 0;
+  return { ok:true, myRank: myRank, list: getTopN(mapel, 20) };
+}
+
+// ====== MENU (jalankan manual di Spreadsheet) ======
+function onOpen() {
+  SpreadsheetApp.getUi()
+    .createMenu("Kuis SAS 1")
+    .addItem("Setup Sheet", "setup")
+    .addItem("Refresh Ranking (semua mapel)", "refreshAllRanking")
+    .addItem("Reset Hasil (HATI-HATI!)", "resetAll")
+    .addToUi();
+}
+
+function refreshAllRanking() {
+  CONFIG.MAPEL_LIST.forEach(refreshRanking);
+  return "Ranking semua mapel di-refresh.";
+}
+
+function resetAll() {
+  ["Hasil","PerSiswa","Ranking","Detail"].forEach(function(n){
+    var s = ss().getSheetByName(n);
+    if (s) {
+      var last = s.getLastRow();
+      if (last>1) s.getRange(2,1,last-1,s.getLastColumn()).clearContent();
+    }
+  });
+  return "Data hasil/peringkat direset. Sheet Setup tidak diubah.";
+}

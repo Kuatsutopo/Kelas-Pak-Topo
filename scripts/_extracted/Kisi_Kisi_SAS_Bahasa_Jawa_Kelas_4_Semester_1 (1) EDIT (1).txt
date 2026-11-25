@@ -1,0 +1,39 @@
+
+===== TABLE 0 (docx) from Kisi_Kisi_SAS_Bahasa_Jawa_Kelas_4_Semester_1 (1) EDIT (1).docx =====
+No. | Materi | Tujuan/Indikator Soal | Level Kognitif | Bentuk Soal | Nomor Soal
+1 | Geguritan | Peserta didik dapat menjelaskan pengertian geguritan sebagai karya sastra Jawa berbentuk puisi. | C1 | Pilihan Ganda | 1
+2 | Geguritan | Peserta didik dapat mengidentifikasi ciri-ciri geguritan. | C2 | Pilihan Ganda | 2
+3 | Geguritan | Peserta didik dapat menentukan tema geguritan berdasarkan teks yang dibaca. | C2 | Pilihan Ganda | 3
+4 | Crita Wayang (Yudhistira) | Peserta didik dapat mengidentifikasi Yudhistira sebagai salah satu tokoh Pandhawa. | C1 | Pilihan Ganda | 4
+5 | Crita Wayang (Yudhistira) | Peserta didik dapat menentukan sifat Yudhistira yang dapat diteladani. | C2 | Pilihan Ganda | 5
+6 | Crita Wayang (Yudhistira) | Peserta didik dapat memahami fungsi urutan kejadian dalam menentukan alur cerita. | C2 | Pilihan Ganda | 6
+7 | Tradhisi (Begalan) | Peserta didik dapat mengidentifikasi Begalan sebagai tradhisi masyarakat Jawa. | C1 | Pilihan Ganda | 7
+8 | Tradhisi (Begalan) | Peserta didik dapat menjelaskan tujuan pelaksanaan tradhisi Begalan. | C2 | Pilihan Ganda | 8
+9 | Tradhisi (Begalan) | Peserta didik dapat mengidentifikasi perlengkapan yang digunakan dalam Begalan. | C1 | Pilihan Ganda | 9
+10 | Tradhisi (Begalan) | Peserta didik dapat menentukan sikap yang tepat terhadap tradhisi Begalan. | C2 | Pilihan Ganda | 10
+11 | Sandhangan Swara | Peserta didik dapat menjelaskan fungsi sandhangan swara pada aksara Jawa. | C1 | Pilihan Ganda | 11
+12 | Sandhangan Swara | Peserta didik dapat mengidentifikasi macam-macam sandhangan swara. | C1 | Pilihan Ganda | 12
+13 | Sandhangan Swara | Peserta didik dapat menentukan bunyi vokal yang dihasilkan sandhangan wulu. | C1 | Pilihan Ganda | 13
+14 | Sandhangan Swara | Peserta didik dapat menentukan bunyi vokal yang dihasilkan sandhangan suku. | C1 | Pilihan Ganda | 14
+15 | Sandhangan Swara | Peserta didik dapat membaca kata beraksara Jawa dengan sandhangan swara. | C2 | Pilihan Ganda | 15
+16 | Geguritan | Peserta didik dapat menyebutkan bentuk karya sastra Jawa berupa geguritan. | C1 | Isian | 1
+17 | Geguritan | Peserta didik dapat menyebutkan salah satu unsur yang perlu diperhatikan saat membaca geguritan. | C1 | Isian | 2
+18 | Crita Wayang (Yudhistira) | Peserta didik dapat menyebutkan kedudukan Yudhistira sebagai saudara tertua Pandhawa. | C1 | Isian | 3
+19 | Crita Wayang (Yudhistira) | Peserta didik dapat menyebutkan padanan kata “jujur” dalam bahasa Jawa. | C1 | Isian | 4
+20 | Tradhisi (Begalan) | Peserta didik dapat menyebutkan upacara yang berkaitan dengan tradhisi Begalan. | C1 | Isian | 5
+21 | Tradhisi (Begalan) | Peserta didik dapat menyebutkan salah satu perlengkapan dalam tradhisi Begalan. | C1 | Isian | 6
+22 | Tradhisi (Begalan) | Peserta didik dapat menyebutkan piwulang yang terkandung dalam tradhisi Begalan. | C1 | Isian | 7
+23 | Sandhangan Swara | Peserta didik dapat menyebutkan nama sandhangan swara untuk bunyi “i”. | C1 | Isian | 8
+24 | Sandhangan Swara | Peserta didik dapat menyebutkan nama sandhangan swara untuk bunyi “u”. | C1 | Isian | 9
+25 | Sandhangan Swara | Peserta didik dapat menuliskan kata “sapi” menggunakan aksara Jawa. | C3 | Isian | 10
+26 | Geguritan | Peserta didik dapat menjelaskan isi geguritan menggunakan bahasa sendiri berdasarkan teks yang diberikan. | C2 | Uraian | 1
+27 | Crita Wayang (Yudhistira) | Peserta didik dapat menjelaskan pesan moral dan menyebutkan sifat Yudhistira yang dapat diteladani. | C2 | Uraian | 2
+28 | Tradhisi (Begalan) | Peserta didik dapat menjelaskan nilai-nilai dalam tradhisi Begalan dan sikap untuk melestarikannya. | C3 | Uraian | 3
+29 | Sandhangan Swara | Peserta didik dapat membaca aksara Jawa dan mengidentifikasi sandhangan swara yang digunakan. | C3 | Uraian | 4
+30 | Sandhangan Swara | Peserta didik dapat mengubah kata “buku” dan “siti” ke dalam aksara Jawa dengan sandhangan swara yang tepat. | C3 | Uraian | 5
+
+===== PARAGRAPHS from Kisi_Kisi_SAS_Bahasa_Jawa_Kelas_4_Semester_1 (1) EDIT (1).docx =====
+KISI-KISI SUMATIF AKHIR SEMESTER (SAS)
+BAHASA JAWA KELAS IV SEMESTER 1
+Satuan Pendidikan: SD/MI
+Catatan: Kisi-kisi disusun berdasarkan soal SAS yang diberikan, yang mencakup materi Geguritan, Crita Wayang (Yudhistira), Tradhisi (Begalan), dan Sandhangan Swara. Level kognitif menggunakan kategori C1 (mengingat), C2 (memahami), dan C3 (menerapkan).

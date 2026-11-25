@@ -1,0 +1,37 @@
+
+===== TABLE 0 (docx) from Kisi-Kisi_SAS_Matematika_Kelas_4_2026_2027 fix.docx =====
+No. | Materi Pokok | Tujuan Pembelajaran | Indikator Soal | Level Kognitif | Tingkat Kesukaran | Nomor Soal | Bentuk Soal
+1 | Membaca bilangan | Peserta didik mampu membaca bilangan cacah sampai 10.000. | Menentukan nama bilangan berdasarkan lambang bilangan. | C1 | mudah | 1 | Pilihan Ganda
+2 | Nilai tempat | Peserta didik mampu memahami nilai tempat angka. | Menentukan pernyataan yang benar tentang nilai tempat. | C2 | sedang | 2 | Pilihan Ganda
+3 | Mengurutkan bilangan | Peserta didik mampu membandingkan dan mengurutkan bilangan. | membandingkan bilangan cacah sampai 10.000 | C2 | sedang | 3 | Pilihan Ganda
+4 | Komposisi bilangan | Peserta didik mampu menyusun bilangan berdasarkan nilai tempat. | Menentukan bilangan dari susunan nilai tempat. | C2 | sedang | 4 | Pilihan Ganda
+5 | Penjumlahan | Peserta didik mampu  Menentukan hasil penjumlahan bilangan cacah sampai 10.000 | Disajikan soal penjumlahan bersusun pendek. Peserta didik mampu menentukan hasil penjumlahan bilangan cacah sampai 10.000 | C2 | mudah | 5 | Pilihan Ganda
+6 | Pengurangan | Peserta didik mampu menyelesaikan pengurangan dalam konteks sehari-hari. | Menghitung sisa benda berdasarkan cerita. | C2 | mudah | 6 | Pilihan Ganda
+7 | Perkalian | Peserta didik mampu menyelesaikan perkalian bilangan cacah. | Peserta didik mampu menentukan hasil perkalian bilangan cacah sampai 10.000 | C2 | sedang | 7 | Pilihan Ganda
+8 | Faktor bilangan | Peserta didik mampu menentukan faktor suatu bilangan. | Memilih himpunan faktor yang tepat. | C2 | sedang | 8 | Pilihan Ganda
+9 | Pecahan | Peserta didik mampu menentukan pecahan berdasarkan gambar. | Menentukan pecahan yang ditunjukkan oleh bagian gambar | C2 | sedang | 9 | Pilihan Ganda
+10 | Perbandingan pecahan | Peserta didik mampu membandingkan pecahan berpenyebut sama. | Menentukan tanda perbandingan dua pecahan. | C2 | mudah | 10 | Pilihan Ganda
+11 | Desimal ke pecahan | Peserta didik mampu mengubah desimal menjadi pecahan. | Menentukan bentuk pecahan dari bilangan desimal. | C2 | sedang | 11 | Pilihan Ganda
+12 | Persen ke desimal | Peserta didik mampu mengubah bentuk persen kedalam bentuk pecahan desimal | Menentukan bentuk bilangan desimal jika disajikan bentuk persen. | C2 | mudah | 12 | Pilihan Ganda
+13 | Pola gambar | Peserta didik mampu menentukan jumlah bilangan pada urutan kesekian pada pola gambar. | Menentukan jumlah gambar pada urutan ke -6 pada pola gambar bintang. | C2 | sedang | 13 | Pilihan Ganda
+14 | Pola bilangan | Peserta didik mampu menentukan jumlah bilangan urutan ke sekian jika disajikan dalam soal cerita. | Menentukan banyak suah semangka pada urutan ke 5  . | C2 | sedang | 14 | Pilihan Ganda
+15 | Pola bilangan | Peserta didik mampu menentukan bilangan urutan ke sekian pada suatu pola bilangan . | Menentukan bilangan ke -7 pada suatu pola bilangan naik. | C2 | mudah | 15 | Pilihan ganda
+16 | Nilai tempat | Peserta didik mampu menentukan nilai tempat angka. | Menyebutkan nilai tempat angka pada bilangan. | C1 | mudah | 21 | Isian
+17 | Mengurutkan bilangan | Peserta didik mampu mengurutkan bilangan. | Mengurutkan bilangan dari terkecil. | C2 | sedang | 22 | Isian
+18 | Komposisi bilangan | Peserta didik mampu menyusun bilangan dari nilai tempat. | Menuliskan bilangan berdasarkan bentuk komposisi. | C2 | mudah | 23 | Isian
+19 | Faktor bilangan | Peserta didik mampu mengenali faktor bilangan. | Menentukan bilangan berdasarkan daftar faktornya. | C1 | sedang | 24 | Isian
+20 | Kelipatan bilangan | Peserta didik mampu menentukan kelipatan bilangan. | Menuliskan kelipatan suatu bilangan sampai batas tertentu. | C1 | mudah | 25 | Isian
+21 | Perkalian uang | Peserta didik mampu menyelesaikan masalah perkalian. | Menghitung jumlah uang berdasarkan hubungan perkalian. | C2 | sedang | 26 | Isian
+22 | Perbandingan pecahan | Peserta didik mampu membandingkan pecahan. | Menentukan benda yang lebih panjang berdasarkan pecahan. | C2 | sedang | 27 | Isian
+23 | Desimal dan persen | Peserta didik mampu mengubah desimal menjadi persen. | Menentukan bentuk persen dari bilangan desimal. | C2 | mudah | 28 | Isian
+24 | Perbandingan pecahan | Peserta didik mampu membandingkan pecahan berbeda penyebut. | Menentukan pecahan yang lebih besar dalam konteks sehari-hari. | C2 | sedang | 29 | Isian
+25 | Persen | Peserta didik mampu mengubah pecahan perseratus menjadi persen. | Menentukan bentuk persen dari pecahan perseratus. | C2 | mudah | 30 | Isian
+26 | Pembagian | Peserta didik mampu menyelesaikan masalah pembagian dalam kehidupan sehari-hari. | Menentukan banyak benda yang diterima setiap anak secara merata. | C3 | sedang | 26 | Uraian
+27 | Dekomposisi bilangan | Peserta didik mampu menguraikan bilangan berdasarkan nilai tempat. | Menuliskan dekomposisi dari dua bilangan. | C2 | sedang | 27 | Uraian
+28 | Komposisi dan operasi bilangan | Peserta didik mampu menyusun dan membandingkan bilangan. | Menyusun bilangan dari angka tertentu, menentukan terbesar-terkecil, dan menghitung selisihnya. | C3 | sukar | 28 | Uraian
+29 | Persen | Peserta didik mampu menentukan persentase bagian dari keseluruhan. | Menghitung persentase siswa yang terpilih dari jumlah seluruh siswa. | C3 | sedang | 29 | Uraian
+30 | Pola gambar | Peserta didik mampu menentukan banyak benda berdasarkan pola. | Menentukan banyak benda yang sesuai dengan pola gambar. | C3 | sukar | 30 | Uraian
+
+===== PARAGRAPHS from Kisi-Kisi_SAS_Matematika_Kelas_4_2026_2027 fix.docx =====
+KISI-KISI SOAL PENIALAIN AKHI  SEMESTER 1 (SAS)
+MATEMATIKA KELAS 4 (EMPAT) – TAHUN AJARAN 2026/2027
