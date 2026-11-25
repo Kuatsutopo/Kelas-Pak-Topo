@@ -151,22 +151,49 @@ function handleSubmit_(b) {
 
   // 2. Tulis detail per soal (kalau ada)
   if (Array.isArray(b.detail) && b.detail.length) {
-    const detailRows = b.detail.map(d => [
-      ts,
-      String(b.nama).trim(),
-      String(b.kelas).trim(),
-      Number(b.absen) || '',
-      String(b.mapel).trim(),
-      Number(d.no) || '',
-      String(d.tipe || d.type || ''),
-      String(d.q || d.pertanyaan || ''),
-      String(d.jawaban || d.user || ''),
-      String(d.benar || d.correct || ''),
-      d.benar ? 'Benar' : 'Salah',
-      Number(d.skor) || 0
-    ]);
-    sheetDetail.getRange(sheetDetail.getLastRow() + 1, 1, detailRows.length, detailRows[0].length)
-      .setValues(detailRows);
+    const detailRows = b.detail.map(d => {
+      // Normalisasi jawaban_user: untuk PG (tipe 'pg'), d.jawaban_user adalah
+      // index integer (0=A, 1=B, dst). Kalau langsung String(0 || '') = '',
+      // kita perlu konversi ke huruf + teks opsi supaya guru bisa baca.
+      let jawabanSiswa = '';
+      if (d.tipe === 'pg') {
+        const idx = Number(d.jawaban_user);
+        if (!isNaN(idx) && idx >= 0) {
+          // Coba ambil teks opsi kalau dikirim (field 'opsi' di detail),
+          // kalau tidak, tampilkan huruf saja.
+          const opsi = Array.isArray(d.opsi) ? d.opsi : null;
+          jawabanSiswa = opsi && opsi[idx]
+            ? String.fromCharCode(65 + idx) + '. ' + String(opsi[idx])
+            : String.fromCharCode(65 + idx) + ' (index ' + idx + ')';
+        } else {
+          jawabanSiswa = String(d.jawaban_user || '');
+        }
+      } else {
+        jawabanSiswa = String(d.jawaban_user || d.jawaban || d.user || '');
+      }
+      return [
+        ts,
+        String(b.nama).trim(),
+        String(b.kelas).trim(),
+        Number(b.absen) || '',
+        String(b.mapel).trim(),
+        Number(d.no) || '',
+        String(d.tipe || ''),
+        String(d.q || d.pertanyaan || ''),
+        jawabanSiswa,
+        String(d.jawaban_benar || d.benar_text || d.benar || ''),
+        d.benar ? 'Benar' : 'Salah',
+        Number(d.skor) || 0
+      ];
+    });
+    // Guard: pastikan semua baris punya jumlah kolom sama = KEPALA_DETAIL.length
+    const colCount = KEPALA_DETAIL.length;
+    const padded = detailRows.map(r => {
+      while (r.length < colCount) r.push('');
+      return r.slice(0, colCount);
+    });
+    sheetDetail.getRange(sheetDetail.getLastRow() + 1, 1, padded.length, colCount)
+      .setValues(padded);
   }
 
   // 3. Hitung ranking (per kelas + mapel, ambil 10 besar)
@@ -331,8 +358,9 @@ function testSubmit_() {
     nama: 'Budi Test', kelas: '4A', absen: 1, mapel: 'Matematika',
     attempt: 1, skor: 80, pg: 4, isian: 3, uraian: 1, total: 8,
     durasi: 120, detail: [
-      {no:1, tipe:'pg', q:'1+1=?', jawaban:'2', benar:'2', skor:10, benar:true},
-      {no:2, tipe:'isian', q:'2+2=?', jawaban:'4', benar:'4', skor:10, benar:true}
+      {no:1, tipe:'pg', q:'1+1=?', jawaban_user:1, jawaban_benar:'B. 2', skor:1, benar:true},
+      {no:2, tipe:'isian', q:'2+2=?', jawaban_user:'4', jawaban_benar:'4', skor:2, benar:true},
+      {no:3, tipe:'uraian', q:'Jelaskan pecahan', jawaban_user:'ada penyebut', jawaban_benar:'penyebut, pembilang', skor:2, benar:true}
     ]
   });
   Logger.log(JSON.stringify(hasil));
