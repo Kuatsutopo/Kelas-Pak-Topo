@@ -235,7 +235,7 @@ table tr.me{background:#fffbeb;font-weight:700}
 <script>
 // ============ CONFIG (guru dapat mengubah) ============
 const CONFIG = {
-  BACKEND_URL: "",  // Tempel URL Web App Google Apps Script di sini (lihat panduan). Kosong = mode lokal.
+  BACKEND_URL: "https://script.google.com/macros/s/AKfycbzCXP3aPfZaRiosp6Yhji92X3Le59YmvpuXr08EkE2vo30E9nYPJmNH4IULJASpKM0/exec",  // Backend Google Apps Script (rekap nilai ke spreadsheet guru)
   SEKOLAH: "SD Negeri 1 Tinggarjaya",
   MAX_ATTEMPTS: 2,
   KELAS_LIST: ["4A","4B","4C","4D","4E","4F","Kelas 4"],
@@ -261,6 +261,156 @@ let SUBMIT_LOCK = false;
 
 // ============ UTIL ============
 function norm(s){return String(s==null?"":s).toLowerCase().trim().replace(/\s+/g," ").replace(/[.,!?;:'"`]/g,"").replace(/(\d{1,3})\s(\d{3})/g,"$1$2").trim();}
+
+// Normalisasi LONGGAR untuk isian: lowercase, hapus semua tanda baca
+// (termasuk /, -, ., ,, %, ", ', ;, :), hapus "rp", hapus "o'clock", hapus
+// spasi ekstra, hapus "yang", "pita", "porsi", dll. Tujuan: "3/4" ~ "0,75" ~
+// "75%" ~ "0.75" ~ "tiga perempat" bisa dibandingkan apples-to-apples.
+function normIsian(s){
+  return String(s==null?"":s).toLowerCase()
+    .replace(/[\s\/\-\u2013\u2014.,!?;:'"`%()]/g,"")   // hapus tanda baca + slash + persen + tanda kurung
+    .replace(/\brp\b/g,"")                            // hapus "rp"
+    .replace(/\d{1,3}(\s)\d{3}/g,m=>m.replace(/\s/,"")) // "5 000" -> "5000"
+    .replace(/o'clock|oclock/g,"")                    // hapus "o'clock"
+    .replace(/\b(yang|pita|porsi|bilangan|kelipatan|harga|rp|bentuk|persen|persen dari)\b/g,"") // hapus kata umum konteks
+    .replace(/\s+/g,"")
+    .replace(/^0+(\d)/,"$1")                           // "0,75" -> hapus koma jadi "075", lalu "075"->"75" (leading zero)
+    .trim();
+}
+
+// Ekuivalen matematis otomatis: pecahan <-> desimal <-> persen
+// Mis. "3/4" -> ["3/4","0,75","0.75","75","75%","0.750","0,750"]
+// Mis. "0,75" -> ["0,75","0.75","3/4","75","75%"]
+// Mis. "75%" -> ["75%","75","0,75","0.75","3/4"]
+function ekuiMatematika(s){
+  const out = new Set([String(s).toLowerCase().trim()]);
+  // pecahan a/b
+  const m = /^(\d+)\/(\d+)$/.exec(String(s).trim());
+  if(m){
+    const a = parseInt(m[1]), b = parseInt(m[2]);
+    const dec = a/b;                          // desimal
+    const decId = dec.toString().replace(".",",");
+    out.add(decId);
+    out.add(dec.toString());
+    out.add(dec.toFixed(2).replace(".",","));
+    out.add(dec.toFixed(2));
+    out.add(String(Math.round(dec*100)));      // persen tanpa %
+    out.add(Math.round(dec*100)+"%");
+    out.add(Math.round(dec*100)+" persen");
+  }
+  // desimal 0,75 atau 0.75
+  const d = /^(\d+)[\.,](\d+)$/.exec(String(s).trim());
+  if(d){
+    const dec = parseFloat(d[1]+"."+d[2]);
+    // cari pecahan sederhana (denom <= 100)
+    for(let b=2;b<=100;b++){
+      const a = dec*b;
+      if(Math.abs(a-Math.round(a))<0.0001){
+        out.add(Math.round(a)+"/"+b);
+        break;   // ambil pecahan paling sederhana
+      }
+    }
+    const p = Math.round(dec*100);
+    out.add(String(p));
+    out.add(p+"%");
+    out.add(p+" persen");
+  }
+  // persen "75%" atau "75 %"
+  const p = /^(\d+(?:[\.,]\d+)?)\s*%$/.exec(String(s).trim());
+  if(p){
+    const dec = parseFloat(p[1].replace(",","."))/100;
+    out.add(dec.toString());
+    out.add(dec.toString().replace(".",","));
+    for(let b=2;b<=100;b++){
+      const a = dec*b;
+      if(Math.abs(a-Math.round(a))<0.0001){
+        out.add(Math.round(a)+"/"+b);
+        break;
+      }
+    }
+  }
+  // angka murni "75" -> bisa persen
+  const n = /^(\d+)$/.exec(String(s).trim());
+  if(n){
+    const num = parseInt(n[1]);
+    if(num<=100){
+      out.add(num+"%");
+      out.add(num+" persen");
+      out.add((num/100).toString());
+      out.add((num/100).toString().replace(".",","));
+    }
+  }
+  return Array.from(out);
+}
+
+function nilaiIsian(s){
+  const v = String(CUR_JAWABAN[s.no]||"").trim();
+  if(!v) return 0;
+  const keys = (s.jawaban||[]).filter(k=>k);
+  if(!keys.length) return 0;
+
+  // === DETEKSI LIST: HANYA jika jawaban siswa mengandung koma DAN BUKAN desimal ===
+  // (Bukan dari kunci, karena "0,75" adalah desimal, bukan list.)
+  // Desimal = pola "0,75" atau "3,14" (digit, koma/titik, digit). List = ada koma pemisah item.
+  const isDecimal = /^\d+[\.,]\d+$/.test(v.trim());
+  if(/,/.test(v) && !isDecimal){
+    const vList = v.replace(/[;\u2013\u2014]/g," ").split(",").map(x=>normIsian(x)).filter(Boolean);
+    if(vList.length>=2){
+      for(const k of keys){
+        const kList = String(k).replace(/[;\u2013\u2014]/g," ").split(",").map(x=>normIsian(x)).filter(Boolean);
+        if(kList.length!==vList.length) continue;
+        const allMatch = vList.every((x,i)=>{
+          if(x===kList[i]) return true;
+          const ev = new Set(); ekuiMatematika(v.split(",")[i]||x).forEach(e=>{ev.add(normIsian(e)); ev.add(norm(e)); ev.add(normNum(e));});
+          const ek = new Set(); ekuiMatematika(k.split(",")[i]||kList[i]).forEach(e=>{ek.add(normIsian(e)); ek.add(norm(e)); ek.add(normNum(e));});
+          for(const a of ev){ if(ek.has(a)) return true; }
+          return false;
+        });
+        if(allMatch) return 2;
+      }
+      return 0;  // list tapi tidak match -> SALAH
+    }
+  }
+
+  // === BUKAN LIST: cek string tunggal ===
+  // Hasilkan semua ekuivalen v (matematika) + normalisasi longgar tiap ekuivalen
+  const vSet = new Set();
+  ekuiMatematika(v).forEach(x=>{ vSet.add(normIsian(x)); vSet.add(norm(x)); vSet.add(normNum(x)); });
+  // Hasilkan semua ekuivalen tiap kunci + normalisasi longgar
+  // (kunci yang punya koma seperti "0,75" tetap di-normalisasi sebagai string desimal)
+  const keySet = new Set();
+  keys.forEach(k=>{
+    keySet.add(normIsian(k));
+    keySet.add(norm(k));
+    keySet.add(normNum(k));
+    ekuiMatematika(k).forEach(x=>{ keySet.add(normIsian(x)); keySet.add(norm(x)); keySet.add(normNum(x)); });
+  });
+  // 1. Cocok persis (longgar) — utama, paling andal
+  for(const vs of vSet){
+    if(keySet.has(vs)) return 2;
+  }
+  // 2. Untuk list jawaban yang ditulis tanpa koma (mis. "5 10 15 20" untuk MTK No.20):
+  //    cek apakah ada kunci list yang jika di-split berisi angka-angka yang sama persis.
+  if(/\d/.test(v) && /\s/.test(v)){
+    const vTokens = v.trim().split(/\s+/).map(normIsian).filter(x=>x && /\d/.test(x));
+    if(vTokens.length>=2){
+      for(const k of keys){
+        if(!/,/.test(String(k))) continue;       // hanya kunci list
+        const kTokens = String(k).split(",").map(x=>normIsian(x)).filter(Boolean);
+        if(kTokens.length!==vTokens.length) continue;
+        const allMatch = vTokens.every((x,i)=>{
+          if(x===kTokens[i]) return true;
+          const ev = new Set(); ekuiMatematika(vTokens[i]).forEach(e=>{ev.add(normIsian(e)); ev.add(norm(e)); ev.add(normNum(e));});
+          const ek = new Set(); ekuiMatematika(kTokens[i]).forEach(e=>{ek.add(normIsian(e)); ek.add(norm(e)); ek.add(normNum(e));});
+          for(const a of ev){ if(ek.has(a)) return true; }
+          return false;
+        });
+        if(allMatch) return 2;
+      }
+    }
+  }
+  return 0;
+}
 
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function uid(){return Math.random().toString(36).slice(2,10);}
@@ -456,18 +606,6 @@ $("btn-batal").onclick=()=>{
 
 // ============ GRADING ============
 function nilaiPG(s){const v=CUR_JAWABAN[s.no];return v===s.jawaban?1:0;}
-function nilaiIsian(s){
-  const v=norm(CUR_JAWABAN[s.no]||"");
-  if(!v)return 0;
-  const acc=(s.jawaban||[]).map(norm);
-  if(acc.some(a=>a===v))return 2;
-  // cek dengan normalisasi angka ribuan
-  const vN=normNum(CUR_JAWABAN[s.no]||"");
-  if(acc.some(a=>normNum(a)===vN))return 2;
-  if(acc.some(a=>a&&v.includes(a)))return 2;
-  if(acc.some(a=>a&&normNum(a)&&vN.includes(normNum(a))))return 2;
-  return 0;
-}
 function nilaiUraian(s){
   const v=normNum(CUR_JAWABAN[s.no]||"");
   if(!v.trim())return 0;
@@ -492,7 +630,22 @@ function gradeAll(){
     if(s.tipe==="pg"){sc=nilaiPG(s);benar=sc>0;pg+=sc;}
     else if(s.tipe==="isian"){sc=nilaiIsian(s);benar=sc>0;isian+=sc;}
     else{sc=nilaiUraian(s);uraian+=sc;}
-    detail.push({no:s.no,tipe:s.tipe,jawaban_user:CUR_JAWABAN[s.no],skor:sc,benar:benar});
+    // jawaban_benar untuk rekap guru (string yang bisa dibaca)
+    let jawaban_benar="";
+    if(s.tipe==="pg"&&Array.isArray(s.opsi)&&typeof s.jawaban==="number"){
+      jawaban_benar=String.fromCharCode(65+s.jawaban)+". "+(s.opsi[s.jawaban]||"");
+    }else if(s.tipe==="isian"&&Array.isArray(s.jawaban)){
+      jawaban_benar=s.jawaban.join(" / ");
+    }else if(s.tipe==="uraian"&&Array.isArray(s.kata_kunci)){
+      jawaban_benar=s.kata_kunci.join(", ");
+    }
+    detail.push({
+      no:s.no,tipe:s.tipe,q:s.q||"",
+      jawaban_user:CUR_JAWABAN[s.no],
+      opsi:(s.tipe==="pg"&&Array.isArray(s.opsi))?s.opsi:null,
+      jawaban_benar:jawaban_benar,
+      skor:sc,benar:benar
+    });
   });
   const total=pg+isian+uraian; // max 15+20+15=50
   const skor100=Math.round(total*2*10)/10; // ×2 → 100
