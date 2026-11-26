@@ -1,0 +1,130 @@
+{
+  "matematika": {
+    "label": "Matematika",
+    "topik": [
+      "Bilangan Cacah & Nilai Tempat",
+      "Operasi Hitung (Tambah, Kali, Bagi)",
+      "Faktor & Kelipatan",
+      "Pecahan, Desimal & Persen",
+      "Pola Bilangan & Pola Gambar"
+    ],
+    "jumlah_soal": 30,
+    "by_tipe": {
+      "pg": 15,
+      "isian": 10,
+      "uraian": 5
+    }
+  },
+  "b_indonesia": {
+    "label": "Bahasa Indonesia",
+    "topik": [
+      "Teks Cerita & Tokoh",
+      "Kalimat Transitif & Intransitif",
+      "Ide Pokok Paragraf",
+      "Imbuhan me- dan ber-",
+      "Pendapat, Sanggahan & Wawancara"
+    ],
+    "jumlah_soal": 30,
+    "by_tipe": {
+      "pg": 15,
+      "isian": 10,
+      "uraian": 5
+    }
+  },
+  "b_inggris": {
+    "label": "Bahasa Inggris",
+    "topik": [
+      "Telling Time (Jam)",
+      "Daily Activities",
+      "Taste (Rasa)",
+      "Size & Shape (Ukuran & Bentuk)",
+      "Toys (Mainan)"
+    ],
+    "jumlah_soal": 30,
+    "by_tipe": {
+      "pg": 15,
+      "isian": 10,
+      "uraian": 5
+    }
+  },
+  "ipas": {
+    "label": "IPAS",
+    "topik": [
+      "Energi & Perubahannya",
+      "Gaya & Gaya Gesek",
+      "Magnet",
+      "Fotosintesis",
+      "Peta, Skala & Ketampakan",
+      "Cuaca, Bumi & Lingkungan"
+    ],
+    "jumlah_soal": 30,
+    "by_tipe": {
+      "pg": 15,
+      "isian": 10,
+      "uraian": 5
+    }
+  },
+  "pancasila": {
+    "label": "Pendidikan Pancasila",
+    "topik": [
+      "Keberagaman Suku, Agama & Budaya",
+      "Pemerintahan Desa",
+      "Ketampakan Alam & Buatan",
+      "Aturan di Keluarga & Sekolah",
+      "Hak & Kewajiban Anak"
+    ],
+    "jumlah_soal": 30,
+    "by_tipe": {
+      "pg": 15,
+      "isian": 10,
+      "uraian": 5
+    }
+  },
+  "b_jawa": {
+    "label": "Bahasa Jawa",
+    "topik": [
+      "Geguritan (Puisi Jawa)",
+      "Tokoh Yudhistira",
+      "Tradhisi Begalan",
+      "Sandhangan Swara (Aksara Jawa)"
+    ],
+    "jumlah_soal": 30,
+    "by_tipe": {
+      "pg": 15,
+      "isian": 10,
+      "uraian": 5
+    }
+  },
+  "seni_rupa": {
+    "label": "Seni Rupa",
+    "topik": [
+      "Sketsa & Unsur Sketsa",
+      "Pakaian & Sketsa Kostum",
+      "Bahan Keras (Tanah Liat, Gips)",
+      "Seni 2 & 3 Dimensi",
+      "Diorama & Seni Lingkungan"
+    ],
+    "jumlah_soal": 30,
+    "by_tipe": {
+      "pg": 15,
+      "isian": 10,
+      "uraian": 5
+    }
+  },
+  "b_banyumas": {
+    "label": "Budaya Banyumasan",
+    "topik": [
+      "Tata Krama di Sekolah",
+      "Makanan Khas Banyumas (Combro, Mendoan)",
+      "Permainan Tradisional Bentengan",
+      "Kesenian Begalan",
+      "Alat Pertanian Tradisional"
+    ],
+    "jumlah_soal": 30,
+    "by_tipe": {
+      "pg": 15,
+      "isian": 10,
+      "uraian": 5
+    }
+  }
+}
