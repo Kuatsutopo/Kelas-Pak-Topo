@@ -156,6 +156,7 @@ body{{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:linear
 <nav class="nav">
   <a href="/materi.html?mapel={key}" class="primary">📖 Materi</a>
   <a href="/rangkuman-{key}.html">📋 Rangkuman</a>
+  {lab_link}
   <a href="/portal.html">🗂️ Mapel Lain</a>
 </nav>
 <div class="hub" id="hub">
@@ -672,12 +673,14 @@ for key, m in GAME.items():
     }, ensure_ascii=False)
     mek_icon = json.dumps(MEK_ICON, ensure_ascii=False)
     mek_label = json.dumps(MEK_LABEL, ensure_ascii=False)
+    lab_link = '<a href="/lab-sains.html">🔬 Lab Sains Interaktif</a>' if key=='ipas' else ''
     html = TEMPLATE_HEAD.format(
         judul=m["judul"], emoji=m["emoji"], warna=m["warna"], soft=m["soft"],
         grad=m["grad"], key=key,
         hub_cards=build_hub_cards(m["games"]),
         json_map=json_map, mek_icon=mek_icon, mek_label=mek_label,
         js_logic=JS_LOGIC,
+        lab_link=lab_link,
     )
     out = OUT / f"game-{key}.html"
     out.write_text(html, encoding="utf-8")
