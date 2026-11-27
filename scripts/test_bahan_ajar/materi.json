@@ -1,0 +1,31 @@
+{
+  "judul": "Bahan Ajar: Bentuk Energi dan Perubahannya",
+  "mapel": "IPAS",
+  "kelas": "Kelas 4 SD",
+  "tujuan": "Peserta didik mampu mengidentifikasi bentuk energi dan menjelaskan perubahannya dalam kehidupan sehari-hari.",
+  "apersepsi": "Pernahkah kamu melihat setrika menyala? Dari mana asal panasnya? Mari kita selidiki bersama.",
+  "isi_materi": [
+    {
+      "subjudul": "A. Energi Panas (Kalor)",
+      "teks": "Energi panas atau kalor membuat benda bertambah suhunya. Contoh: api memanaskan air hingga mendidih. Energi panas berpindah dari benda bersuhu tinggi ke benda bersuhu rendah.",
+      "gambar": "/home/z/my-project/scripts/test_bahan_ajar/gambar_1_utama.png",
+      "caption": "Gambar 1. Perpindahan energi panas dari api ke air."
+    },
+    {
+      "subjudul": "B. Energi Cahaya",
+      "teks": "Energi cahaya membuat kita bisa melihat. Sumbernya matahari, lampu, dan lilin. Cahaya merambat lurus dan dapat dipantulkan oleh cermin.",
+      "gambar": "/home/z/my-project/scripts/test_bahan_ajar/gambar_2_infografis.png",
+      "caption": "Gambar 2. Infografis sumber energi cahaya."
+    }
+  ],
+  "latihan_soal": [
+    "1. Sebutkan 3 sumber energi cahaya di sekitarmu!",
+    "2. Setrika listrik mengubah energi listrik menjadi energi apa?",
+    "3. Mengapa cahaya dikatakan merambat lurus? Jelaskan dengan contoh!"
+  ],
+  "kunci_jawaban": [
+    "1. Matahari, lampu, dan lilin.",
+    "2. Energi panas (kalor).",
+    "3. Cahaya merambat lurus karena bayangan benda terbentuk tajam di balik benda tidak tembus cahaya, contoh bayangan tubuh saat tertembus sinar matahari."
+  ]
+}
