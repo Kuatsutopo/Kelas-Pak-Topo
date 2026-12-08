@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kuis Remidi & Pengayaan v2 — SD Negeri 1 Tinggarjaya</title>
+<title>Kuis Remidi v2 — SD Negeri 1 Tinggarjaya</title>
 <style>
 :root{
   --biru:#1d4ed8; --biru2:#3b82f6; --hijau:#16a34a; --hijau2:#86efac;
@@ -87,7 +87,7 @@ th{background:#eff6ff;color:var(--biru);font-weight:700}
 <!-- ====== WELCOME ====== -->
 <section id="welcome" class="hidden">
   <div class="card">
-    <h1>📝 Kuis Remidi &amp; Pengayaan <span id="ver-tag">v2</span></h1>
+    <h1>📝 Kuis Remidi <span id="ver-tag">v2</span></h1>
     <p class="center small">SD Negeri 1 Tinggarjaya · Kelas 4 · T.P. 2026/2027 · SAS 1</p>
     <div class="alert info" style="margin-top:14px">
       <b>Petunjuk:</b> Setiap mapel terdiri dari <b>Remidian</b> (10 PG + 5 Isian) dan
@@ -290,7 +290,7 @@ function startQuiz(mp,jn){
   CUR.soal=SOAL[mp][jn];
   CUR.jawaban={};
   CUR.start=Date.now();
-  $("q-judul").textContent=mp+" · "+jn;
+  $("q-judul").textContent="Kuis Remidi "+mp+" "+CONFIG.VERSI+" · "+jn;
   $("q-kesempatan").textContent="Kesempatan "+CUR.attempt+"/"+CONFIG.MAX_ATTEMPTS;
   renderSoal();
   startTimer();
@@ -434,9 +434,9 @@ async function kumpulkan(){
 // ============ RESULT (HANYA nilai) ============
 function showResult(hasil,online){
   stopTimer();
-  $("r-judul").textContent=CUR.mapel+" · "+CUR.jenis;
+  $("r-judul").textContent="Kuis Remidi "+CUR.mapel+" "+CONFIG.VERSI+" · "+CUR.jenis;
   $("r-kesempatan").textContent="Kesempatan "+CUR.attempt+"/"+CONFIG.MAX_ATTEMPTS;
-  $("r-mapel").textContent=CUR.mapel+" ("+CUR.jenis+")";
+  $("r-mapel").textContent="Kuis Remidi "+CUR.mapel+" "+CONFIG.VERSI+" ("+CUR.jenis+")";
   const sk=$("r-skor");sk.textContent=hasil.skor100;
   sk.className="skor-besar"+(hasil.skor100>=80?" hijau":hasil.skor100>=60?" kuning":" merah");
   $("r-detail").innerHTML=

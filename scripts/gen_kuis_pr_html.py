@@ -26,7 +26,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PR __PAKET__ — SD Negeri 1 Tinggarjaya</title>
+<title>Kuis PR __VERSI__ — SD Negeri 1 Tinggarjaya</title>
 <style>
 :root{
   --biru:#1d4ed8; --biru2:#3b82f6; --hijau:#16a34a; --hijau2:#86efac;
@@ -108,7 +108,7 @@ th{background:#eff6ff;color:var(--biru);font-weight:700}
 <!-- ====== WELCOME ====== -->
 <section id="welcome" class="hidden">
   <div class="card">
-    <h1>📝 PR <span id="ver-tag">__PAKET__</span></h1>
+    <h1>📝 Kuis PR <span id="ver-tag">__VERSI__</span></h1>
     <p class="center small">SD Negeri 1 Tinggarjaya · Kelas 4 · T.P. 2026/2027 · SAS 1</p>
     <div class="alert info" style="margin-top:14px">
       <b>Petunjuk:</b> Setiap mapel berisi <b>5 Pilihan Ganda + 3 Isian singkat</b>.
@@ -188,6 +188,7 @@ const CONFIG = {
   BACKEND_URL: "__BACKEND_URL__",
   SEKOLAH: "SD Negeri 1 Tinggarjaya",
   PAKET: "__PAKET__",
+  VERSI: "__VERSI__",
   MAX_ATTEMPTS: 2,
   LS_ATTEMPTS: "pr_attempts___PAKET__",
 };
@@ -291,7 +292,7 @@ function startQuiz(mp){
   CUR.soal=SOAL[mp];
   CUR.jawaban={};
   CUR.start=Date.now();
-  $("q-judul").textContent=mp;
+  $("q-judul").textContent="Kuis PR "+mp+" "+CONFIG.VERSI;
   $("q-kesempatan").textContent="Kesempatan "+CUR.attempt+"/"+CONFIG.MAX_ATTEMPTS;
   renderSoal();
   startTimer();
@@ -417,9 +418,9 @@ async function kumpulkan(){
 // ============ RESULT (HANYA nilai) ============
 function showResult(hasil,online){
   stopTimer();
-  $("r-judul").textContent=CUR.mapel;
+  $("r-judul").textContent="Kuis PR "+CUR.mapel+" "+CONFIG.VERSI;
   $("r-kesempatan").textContent="Kesempatan "+CUR.attempt+"/"+CONFIG.MAX_ATTEMPTS;
-  $("r-mapel").textContent=CUR.mapel;
+  $("r-mapel").textContent="Kuis PR "+CUR.mapel+" "+CONFIG.VERSI;
   const sk=$("r-skor");sk.textContent=hasil.skor100;
   sk.className="skor-besar"+(hasil.skor100>=80?" hijau":hasil.skor100>=60?" kuning":" merah");
   $("r-detail").innerHTML=
@@ -458,7 +459,7 @@ async function apiPost(action,body){
 
 // ============ INIT ============
 (function init(){
-  $("ver-tag").textContent=CONFIG.PAKET;
+  $("ver-tag").textContent=CONFIG.VERSI;
   const s=loadSiswa();
   if(s){SISWA=s;startDashboard();}
   else{show("welcome");}
@@ -473,6 +474,7 @@ for pk in ["PR1","PR2","PR3","PR4","PR5"]:
     q_b64 = base64.b64encode(json.dumps(data, ensure_ascii=False).encode("utf-8")).decode("ascii")
     html = (TEMPLATE
            .replace("__PAKET__", pk)
+           .replace("__VERSI__", "v" + pk[2:])
            .replace("__BACKEND_URL__", BACKEND_URL)
            .replace("__Q_B64__", q_b64))
     fn = f"pr{pk[2]}.html"
