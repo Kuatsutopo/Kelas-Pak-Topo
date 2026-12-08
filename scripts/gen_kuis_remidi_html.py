@@ -206,7 +206,7 @@ const CONFIG = {
   // kunci pengaman soal di localStorage (per versi)
   LS_ATTEMPTS: "remidi_pengayaan_attempts___VERSI__",
 };
-const MAPEL_LIST = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila"];
+const MAPEL_LIST = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila","Bahasa Inggris","Bahasa Jawa","Seni Rupa"];
 const JENIS_LIST = ["Remidian","Pengayaan"];
 
 // ============ DATA SOAL (base64) ============

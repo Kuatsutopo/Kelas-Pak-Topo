@@ -349,5 +349,271 @@
    ],
    "pembahasan": "Berbeda-beda tetapi tetap satu."
   }
+ ],
+ "Bahasa Inggris": [
+  {
+   "tipe": "pg",
+   "q": "Chili pepper on our food makes it taste ...",
+   "opsi": [
+    "spicy",
+    "salty",
+    "sweet",
+    "sour"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Cabai pedas = spicy."
+  },
+  {
+   "tipe": "pg",
+   "q": "A toy with two arms, two legs, and a smiling face is a ...",
+   "opsi": [
+    "kite",
+    "car",
+    "doll",
+    "ball"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Boneka = doll."
+  },
+  {
+   "tipe": "pg",
+   "q": "The short hand is on 3 and the long hand is on 6. What time is it?",
+   "opsi": [
+    "half past three",
+    "three o'clock",
+    "quarter past three",
+    "half past two"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Pendek 3, panjang 6 = half past three."
+  },
+  {
+   "tipe": "pg",
+   "q": "A slice of bread is ... in size compared to a whole loaf.",
+   "opsi": [
+    "huge",
+    "medium",
+    "small",
+    "big"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Irisan roti lebih kecil dari satu roti utuh = small."
+  },
+  {
+   "tipe": "pg",
+   "q": "A box of milk has four equal sides. What shape is its base?",
+   "opsi": [
+    "circle",
+    "triangle",
+    "rectangle",
+    "square"
+   ],
+   "jawaban": 3,
+   "pembahasan": "4 sisi sama = square."
+  },
+  {
+   "tipe": "isian",
+   "q": "I say ... to my mother before going to sleep.",
+   "jawaban": [
+    "good night",
+    "Good night"
+   ],
+   "pembahasan": "Sapaan malam = Good night."
+  },
+  {
+   "tipe": "isian",
+   "q": "My father drinks coffee; without sugar it tastes ... .",
+   "jawaban": [
+    "bitter",
+    "pahit"
+   ],
+   "pembahasan": "Kopi tanpa gula pahit = bitter."
+  },
+  {
+   "tipe": "isian",
+   "q": "An egg and a glass of milk are my ... in the morning.",
+   "jawaban": [
+    "breakfast",
+    "sarapan"
+   ],
+   "pembahasan": "Sarapan = breakfast."
+  }
+ ],
+ "Bahasa Jawa": [
+  {
+   "tipe": "pg",
+   "q": "Begalan iku tradhisi khas Banyumas kang magepokan karo ...",
+   "opsi": [
+    "panen padi",
+    "temu boco",
+    "upacara manten",
+    "lembar"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Begalan iku upacara manten kang nggawa perkakas dapur khas Banyumas."
+  },
+  {
+   "tipe": "pg",
+   "q": "Pangrupak ing Begalan yaiku wong kang ...",
+   "opsi": [
+    "ngiket kembang",
+    "nembang",
+    "masak",
+    "ngaturake barang ing tamu"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Pangrupak yaiku wong kang ngaturake (ngaruh) barang ing tamu manten."
+  },
+  {
+   "tipe": "pg",
+   "q": "Siwur iku perkakas dapur kang dienggo ...",
+   "opsi": [
+    "masak beras",
+    "ngisi banyu",
+    "ngiris jangan",
+    "ngudhak sambel"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Siwur yaiku tempurung kanggo njupuk/nambah banyu."
+  },
+  {
+   "tipe": "pg",
+   "q": "Tata krama ing sekolah ngajak bocah kanggo ...",
+   "opsi": [
+    "abot ndhukan",
+    "mikur marang guru lan kanca",
+    "mlaku goroh",
+    "nyolong jajan"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Tata krama ngajak bocah mikur marang guru lan kanca."
+  },
+  {
+   "tipe": "pg",
+   "q": "Tembung 'tiri' yen ditulis aksara Jawa mbutuhake sandhangan ...",
+   "opsi": [
+    "wulu",
+    "suku",
+    "taling",
+    "pepet"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Swara 'i' ing tembung 'tiri' diasilake sandhangan wulu."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sandhangan taling ngasilake swara ....",
+   "jawaban": [
+    "a"
+   ],
+   "pembahasan": "Sandhangan taling ngasilake swara 'a'."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pacul yaiku alat tani kanggo ....",
+   "jawaban": [
+    "nggali",
+    "ndhudhuk"
+   ],
+   "pembahasan": "Pacul yaiku alat kanggo nggali utawa ndhudhuk lemah."
+  },
+  {
+   "tipe": "isian",
+   "q": "Combo digawe saka bahan ....",
+   "jawaban": [
+    "singkong",
+    "kulit singkong"
+   ],
+   "pembahasan": "Combro digawe saka kulit singkong kang diisi sambel."
+  }
+ ],
+ "Seni Rupa": [
+  {
+   "tipe": "pg",
+   "q": "Warna primer yang dimiliki anak-anak saat menggambar adalah merah, kuning, dan ....",
+   "opsi": [
+    "ungu",
+    "jingga",
+    "hijau",
+    "biru"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Biru melengkapi merah dan kuning sebagai warna primer."
+  },
+  {
+   "tipe": "pg",
+   "q": "Garis yang dipakai membatasi bidang pada gambar berfungsi sebagai ....",
+   "opsi": [
+    "pembasah",
+    "pembatas bidang",
+    "pewarna",
+    "perekat"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Garis berfungsi membatasi bidang pada gambar."
+  },
+  {
+   "tipe": "pg",
+   "q": "Garis dapat dipakai untuk menghias karya sehingga berfungsi sebagai ....",
+   "opsi": [
+    "perekat",
+    "pembakar",
+    "dekorasi",
+    "pengencer"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Garis dapat dipakai sebagai dekorasi untuk menghias karya."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hijau termasuk warna ....",
+   "opsi": [
+    "tersier",
+    "netral",
+    "primer",
+    "sekunder"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Hijau dihasilkan dari campuran biru dan kuning sehingga termasuk warna sekunder."
+  },
+  {
+   "tipe": "pg",
+   "q": "Garis yang dipakai membentuk objek gambar berfungsi sebagai ....",
+   "opsi": [
+    "pengering",
+    "pewarna",
+    "perekat",
+    "penentu bentuk"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Garis berfungsi menentukan bentuk objek pada gambar."
+  },
+  {
+   "tipe": "isian",
+   "q": "Tiga warna dasar yang tidak dapat dibuat dari warna lain disebut warna ....",
+   "jawaban": [
+    "primer",
+    "Primer"
+   ],
+   "pembahasan": "Warna primer terdiri atas merah, kuning, dan biru."
+  },
+  {
+   "tipe": "isian",
+   "q": "Warna hasil campuran dua warna primer disebut warna ....",
+   "jawaban": [
+    "sekunder",
+    "Sekunder"
+   ],
+   "pembahasan": "Warna sekunder adalah hasil campuran dua warna primer."
+  },
+  {
+   "tipe": "isian",
+   "q": "Garis dipakai untuk membatasi, menghias, dan menentukan ....",
+   "jawaban": [
+    "bentuk",
+    "Bentuk"
+   ],
+   "pembahasan": "Garis berfungsi membatas, menghias, dan menentukan bentuk objek."
+  }
  ]
 }

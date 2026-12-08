@@ -353,5 +353,270 @@
    ],
    "pembahasan": "Pendidikan."
   }
+ ],
+ "Bahasa Inggris": [
+  {
+   "tipe": "pg",
+   "q": "We drink a glass of milk. Milk is a ...",
+   "opsi": [
+    "toy",
+    "shape",
+    "drink",
+    "food"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Susu = minuman (drink)."
+  },
+  {
+   "tipe": "pg",
+   "q": "The clock shows the long hand on 9 and the short hand on 5. It is ...",
+   "opsi": [
+    "five o'clock",
+    "quarter past five",
+    "quarter to six",
+    "half past five"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Panjang 9, pendek 5 = quarter to six (menuju 6, kurang 15 menit)."
+  },
+  {
+   "tipe": "pg",
+   "q": "An orange is round. Its shape is a ...",
+   "opsi": [
+    "circle",
+    "square",
+    "triangle",
+    "rectangle"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Jeruk bulat = circle."
+  },
+  {
+   "tipe": "pg",
+   "q": "A kite is big, a marble is ... , and a book is medium.",
+   "opsi": [
+    "huge",
+    "medium",
+    "small",
+    "big"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Kelereng kecil = small."
+  },
+  {
+   "tipe": "pg",
+   "q": "Siti says 'Goodbye' to her friends. What does it mean?",
+   "opsi": [
+    "Selamat tinggal",
+    "Terima kasih",
+    "Selamat pagi",
+    "Selamat siang"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Goodbye = selamat tinggal."
+  },
+  {
+   "tipe": "isian",
+   "q": "I ... my teeth twice a day, morning and night.",
+   "jawaban": [
+    "brush"
+   ],
+   "pembahasan": "Menggosok gigi = brush teeth."
+  },
+  {
+   "tipe": "isian",
+   "q": "Rice, bread, and eggs are kinds of ... .",
+   "jawaban": [
+    "food",
+    "makanan"
+   ],
+   "pembahasan": "Nasi/roti/telur = makanan (food)."
+  },
+  {
+   "tipe": "isian",
+   "q": "A robot is a toy that can ... and walk like a person.",
+   "jawaban": [
+    "talk",
+    "move"
+   ],
+   "pembahasan": "Robot bisa bicara/bergerak = talk/move."
+  }
+ ],
+ "Bahasa Jawa": [
+  {
+   "tipe": "pg",
+   "q": "Pandhawa cacahé ... sadulur.",
+   "opsi": [
+    "lima",
+    "rolas",
+    "papat",
+    "telu"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Pandhawa iku cacahé lima: Yudhistira, Bima, Arjuna, Nakula, lan Sadewa."
+  },
+  {
+   "tipe": "pg",
+   "q": "Ing permainan bentengan, pemain bakal dianggep kalah yen ...",
+   "opsi": [
+    "dikepruk/dipicuk wong saka pihak musuh",
+    "mlaku alon",
+    "banter",
+    "nemoni kanca"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Pemain kalah yen disentuh/dipicuk pemain musuh ing basa bentengan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Mendoan iku panganan khas Banyumas kang digawe saka ...",
+   "opsi": [
+    "kulit singkong",
+    "jagung pipil",
+    "tempe kang dipacem",
+    "tahu"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Mendoan digawe saka tempe kang dipacem (dipoco) banjur digoreng."
+  },
+  {
+   "tipe": "pg",
+   "q": "Crita wayang Arjuna ngajak bocah supaya ...",
+   "opsi": [
+    "alus banget lan prigel ngembat",
+    "denjing",
+    "kandha goroh",
+    "bodho nglakoni"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Crita wayang Arjuna ngajak bocah alus lan prigel ngembat kabecikan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Ani-ani yaiku alat kanggo ...",
+   "opsi": [
+    "nyiur beras",
+    "mutus/menyèni pari",
+    "ngiris singkong",
+    "mbajak lemah"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Ani-ani yaiku alat kanggo mutus/menyèni pari saka bulune."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pandhawa lima yaiku Yudhistira, Bima, Arjuna, Nakula, lan ....",
+   "jawaban": [
+    "Sadewa"
+   ],
+   "pembahasan": "Sadewa iku adhi pungkasan Pandhawa."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sandhangan wulu ing tembung 'rampi' ngasilake swara ....",
+   "jawaban": [
+    "i"
+   ],
+   "pembahasan": "Sandhangan wulu ing 'rampi' ngasilake swara 'i'."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pangrupak ngasihi piwulang budi ....",
+   "jawaban": [
+    "luhur"
+   ],
+   "pembahasan": "Pangrupak maringi piwulang budi luhur ing tamu manten."
+  }
+ ],
+ "Seni Rupa": [
+  {
+   "tipe": "pg",
+   "q": "Tahap pertama membuat karya dari tanah liat adalah ....",
+   "opsi": [
+    "penggilingan",
+    "pewarnaan",
+    "pembakaran",
+    "pemasangan"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Penggilingan adalah tahap awal agar tanah liat lembut dan mudah dibentuk."
+  },
+  {
+   "tipe": "pg",
+   "q": "Setelah dibentuk, karya tanah liat akan melalui tahap ....",
+   "opsi": [
+    "pengeringan dan pembakaran",
+    "penggilingan ulang",
+    "pernis dan pendinginan",
+    "pewarnaan dan pemanasan"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Setelah dibentuk, karya tanah liat dikeringkan lalu dibakar agar keras."
+  },
+  {
+   "tipe": "pg",
+   "q": "Pakaian yang dipakai saat bermain bersama teman di luar rumah adalah ....",
+   "opsi": [
+    "cosplay",
+    "formal",
+    "pakaian impian",
+    "casual"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Pakaian casual dipakai untuk kegiatan santai di luar rumah."
+  },
+  {
+   "tipe": "pg",
+   "q": "Pakaian yang meniru tokoh kartun atau film disebut ....",
+   "opsi": [
+    "seragam",
+    "formal",
+    "casual",
+    "cosplay"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Cosplay adalah pakaian yang meniru tokoh kartun atau film."
+  },
+  {
+   "tipe": "pg",
+   "q": "Pakaian yang dipakai untuk menghadiri pesta pernikahan adalah ....",
+   "opsi": [
+    "pakaian tidur",
+    "casual",
+    "cosplay",
+    "formal"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Pakaian formal dipakai untuk acara resmi seperti pesta pernikahan."
+  },
+  {
+   "tipe": "isian",
+   "q": "Tahap akhir pembuatan karya tanah liat agar keras dan tahan lama adalah ....",
+   "jawaban": [
+    "pembakaran",
+    "Pembakaran",
+    "pemanasan",
+    "Pemanasan"
+   ],
+   "pembahasan": "Pembakaran membuat karya tanah liat menjadi keras dan tahan lama."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pakaian resmi yang dipakai saat upacara termasuk jenis pakaian ....",
+   "jawaban": [
+    "formal",
+    "Formal"
+   ],
+   "pembahasan": "Pakaian formal dipakai untuk acara resmi seperti upacara."
+  },
+  {
+   "tipe": "isian",
+   "q": "Tanah yang lembut dan plastis yang dipakai membuat gerabah adalah ....",
+   "jawaban": [
+    "tanah liat",
+    "Tanah liat"
+   ],
+   "pembahasan": "Tanah liat lembut dan plastis sehingga mudah dibentuk menjadi gerabah."
+  }
  ]
 }

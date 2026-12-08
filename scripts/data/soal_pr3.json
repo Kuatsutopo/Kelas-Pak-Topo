@@ -352,5 +352,277 @@
    ],
    "pembahasan": "Pancasila."
   }
+ ],
+ "Bahasa Inggris": [
+  {
+   "tipe": "pg",
+   "q": "Lemon is yellow and it tastes ...",
+   "opsi": [
+    "sour",
+    "salty",
+    "sweet",
+    "spicy"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Lemon asam = sour."
+  },
+  {
+   "tipe": "pg",
+   "q": "The clock shows 06.00. We can say it is ...",
+   "opsi": [
+    "half past six",
+    "quarter past six",
+    "six o'clock",
+    "seven o'clock"
+   ],
+   "jawaban": 2,
+   "pembahasan": "06.00 = six o'clock."
+  },
+  {
+   "tipe": "pg",
+   "q": "Budi has a toy that flies with a long string. It is a ...",
+   "opsi": [
+    "robot",
+    "doll",
+    "kite",
+    "car"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Layang-layang terbang pakai benang = kite."
+  },
+  {
+   "tipe": "pg",
+   "q": "A sign on the road is shaped like a triangle. A triangle has ... sides.",
+   "opsi": [
+    "three",
+    "four",
+    "five",
+    "two"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Segitiga = 3 sisi."
+  },
+  {
+   "tipe": "pg",
+   "q": "After breakfast at home, Andi ... to school.",
+   "opsi": [
+    "eat",
+    "goes",
+    "wake",
+    "take"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Berangkat sekolah = go to school → goes (he)."
+  },
+  {
+   "tipe": "isian",
+   "q": "I ... my face and hands before breakfast.",
+   "jawaban": [
+    "wash"
+   ],
+   "pembahasan": "Mencuci muka = wash face."
+  },
+  {
+   "tipe": "isian",
+   "q": "Bread with chocolate jam is ... .",
+   "jawaban": [
+    "sweet",
+    "manis"
+   ],
+   "pembahasan": "Roti selai coklat manis = sweet."
+  },
+  {
+   "tipe": "isian",
+   "q": "A clock has the long hand on 12 and short hand on 4. It is ... .",
+   "jawaban": [
+    "four o'clock",
+    "4 o'clock",
+    "4:00"
+   ],
+   "pembahasan": "Jarum panjang 12, pendek 4 = four o'clock."
+  }
+ ],
+ "Bahasa Jawa": [
+  {
+   "tipe": "pg",
+   "q": "Guru wilangan tegese ...",
+   "opsi": [
+    "pungkasan vokal",
+    "pamirahe paraga",
+    "gunggung wanda saben baris",
+    "gunggung baris"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Guru wilangan yaiku gunggung wanda (suku kata) saben baris."
+  },
+  {
+   "tipe": "pg",
+   "q": "Yen bocah maca geguritan banjur ngrasa sedhih, iku bukti anane ... ing tembung.",
+   "opsi": [
+    "guru gatra",
+    "wirasa",
+    "wanda",
+    "panggonan"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Wirasa yaiku rasa kang metu saka srana wacan tembung geguritan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Bocah kang nulis geguritan milih tembung krama lan mentes, iku nuduhake pahaming ...",
+   "opsi": [
+    "panggonan",
+    "wirabasa",
+    "guru gatra",
+    "wanda"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Wirabasa yaiku pilihan lan susunaning tembung kang mentes krama."
+  },
+  {
+   "tipe": "pg",
+   "q": "Permainan rakyat kanggo rebutan pemain jenenge ...",
+   "opsi": [
+    "merang",
+    "lilingan",
+    "bentengan",
+    "yoyo"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Bentengan yaiku permainan rakyat kanggo rebutan pemain siji-sijine."
+  },
+  {
+   "tipe": "pg",
+   "q": "Alat tani kanggo nggaru (nratake) lemah jenenge ...",
+   "opsi": [
+    "pacul",
+    "garu",
+    "luku",
+    "ani-ani"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Garu yaiku alat kanggo nggaru (nratake) lemah sawise dibajak."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sandhangan kang wujude pethet ing dhuwur aksara ngasilake swara ....",
+   "jawaban": [
+    "e"
+   ],
+   "pembahasan": "Sandhangan pepet (tanda pethet) ngasilake swara 'e'."
+  },
+  {
+   "tipe": "isian",
+   "q": "Irus dienggo wong tuwa kanggo ....",
+   "jawaban": [
+    "ngudhak",
+    "nguduk",
+    "ngudhak panganan"
+   ],
+   "pembahasan": "Irus yaiku prabot dapur kanggo ngudhak panganan kaya sambel."
+  },
+  {
+   "tipe": "isian",
+   "q": "Getuk digawe saka ....",
+   "jawaban": [
+    "singkong"
+   ],
+   "pembahasan": "Getuk digawe saka singkong kang dilembi (diketok)."
+  }
+ ],
+ "Seni Rupa": [
+  {
+   "tipe": "pg",
+   "q": "Lukisan dan gambar termasuk karya seni rupa ....",
+   "opsi": [
+    "tiga dimensi",
+    "dua dimensi",
+    "satu dimensi",
+    "empat dimensi"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Lukisan dan gambar hanya memiliki panjang dan lebar sehingga dua dimensi."
+  },
+  {
+   "tipe": "pg",
+   "q": "Patung dan keramik termasuk karya seni rupa ....",
+   "opsi": [
+    "satu dimensi",
+    "tiga dimensi",
+    "dua dimensi",
+    "nol dimensi"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Patung dan keramik memiliki volume sehingga termasuk tiga dimensi."
+  },
+  {
+   "tipe": "pg",
+   "q": "Karya seni rupa yang dibuat untuk memenuhi kebutuhan harian disebut ....",
+   "opsi": [
+    "seni rupa rakyat",
+    "seni rupa terapan",
+    "seni rupa murni",
+    "seni rupa anak"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Seni rupa terapan dibuat untuk memenuhi kebutuhan harian."
+  },
+  {
+   "tipe": "pg",
+   "q": "Karya seni rupa yang dibuat untuk mengekspresikan perasaan seniman adalah ....",
+   "opsi": [
+    "seni rupa komersial",
+    "seni rupa modern",
+    "seni rupa murni",
+    "seni rupa terapan"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Seni rupa murni dibuat untuk mengekspresikan perasaan seniman."
+  },
+  {
+   "tipe": "pg",
+   "q": "Seni rupa yang memanfaatkan lingkungan sebagai media karya disebut ....",
+   "opsi": [
+    "seni lingkungan",
+    "seni patung",
+    "seni keramik",
+    "seni grafis"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Seni lingkungan memanfaatkan alam dan lingkungan sebagai media karya."
+  },
+  {
+   "tipe": "isian",
+   "q": "Karya seni rupa yang menampilkan objek dengan volume seperti patung dan guci disebut karya ....",
+   "jawaban": [
+    "tiga dimensi",
+    "Tiga dimensi",
+    "3D",
+    "3 dimensi"
+   ],
+   "pembahasan": "Karya tiga dimensi memiliki panjang, lebar, dan tinggi."
+  },
+  {
+   "tipe": "isian",
+   "q": "Lukisan yang hanya dinikmati dari sisi depan termasuk karya berdimensi ....",
+   "jawaban": [
+    "dua",
+    "Dua",
+    "2",
+    "2D"
+   ],
+   "pembahasan": "Lukisan termasuk karya dua dimensi."
+  },
+  {
+   "tipe": "isian",
+   "q": "Diorama yang dibuat untuk pameran sejarah termasuk jenis karya berdimensi ....",
+   "jawaban": [
+    "tiga",
+    "Tiga",
+    "3",
+    "3D"
+   ],
+   "pembahasan": "Diorama termasuk karya tiga dimensi karena menampilkan objek dengan volume."
+  }
  ]
 }

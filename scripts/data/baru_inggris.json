@@ -1,0 +1,100 @@
+{
+ "v2_Remidian": [
+  {"tipe":"pg","q":"What do you say when you meet your teacher in the morning?","opsi":["Good morning","Good night","Goodbye","Sorry"],"jawaban":0,"pembahasan":"Sapaan pagi hari = Good morning."},
+  {"tipe":"pg","q":"Andi wakes up at 5 o'clock. What does he do first?","opsi":["wake up","go to school","have breakfast","sleep"],"jawaban":0,"pembahasan":"Kegiatan pertama setelah bangun = wake up."},
+  {"tipe":"pg","q":"Siti has breakfast at 6 o'clock. What time is it?","opsi":["six o'clock","seven o'clock","half past six","half past seven"],"jawaban":0,"pembahasan":"6 o'clock = jam 6 tepat."},
+  {"tipe":"pg","q":"Before going to school, Budi ... his teeth.","opsi":["brushes","wakes","takes","goes"],"jawaban":0,"pembahasan":"Sikat gigi = brush teeth, subjek Budi (he) pakai brushes."},
+  {"tipe":"pg","q":"Rice is our food at meal time. What does rice taste like?","opsi":["plain","sweet","sour","spicy"],"jawaban":0,"pembahasan":"Beras/nasi polos tidak punya rasa kuat (plain)."},
+  {"tipe":"pg","q":"A ball is round. What shape is it?","opsi":["circle","square","triangle","rectangle"],"jawaban":0,"pembahasan":"Bentuk bulat (3D) terkait circle."},
+  {"tipe":"pg","q":"This toy has four wheels and can move. It is a ...","opsi":["car","doll","kite","robot"],"jawaban":0,"pembahasan":"Mobil-mobilan punya 4 roda."},
+  {"tipe":"pg","q":"The elephant is big, the mouse is ...","opsi":["small","medium","big","tall"],"jawaban":0,"pembahasan":"Lawan big = small."},
+  {"tipe":"pg","q":"We drink milk in the morning. Milk is a ...","opsi":["drink","toy","shape","clock"],"jawaban":0,"pembahasan":"Susu = minuman (drink)."},
+  {"tipe":"pg","q":"At half past seven, the clock shows ...","opsi":["07.30","07.00","07.15","07.45"],"jawaban":0,"pembahasan":"Half past seven = pukul 07.30."},
+  {"tipe":"isian","q":"Every morning I ... my teeth with a toothbrush.","jawaban":["brush","brushes"],"pembahasan":"Menggosok gigi = brush teeth."},
+  {"tipe":"isian","q":"We say ... to our friends at 06.00 in the morning.","jawaban":["good morning","Good morning"],"pembahasan":"Sapaan pagi = Good morning."},
+  {"tipe":"isian","q":"After waking up, Siti ... a bath before breakfast.","jawaban":["takes","take"],"pembahasan":"Mandi = take a bath, subjek Siti (she) pakai takes."},
+  {"tipe":"isian","q":"Sugar tastes ... .","jawaban":["sweet"],"pembahasan":"Gula manis = sweet."},
+  {"tipe":"isian","q":"A kite is a toy that flies in the ... .","jawaban":["sky","air"],"pembahasan":"Layang-layang terbang di langit (sky/air)."}
+ ],
+ "v2_Pengayaan": [
+  {"tipe":"pg","q":"Look at the clock: the long hand on 12 and the short hand on 8. What time is it?","opsi":["eight o'clock","half past eight","quarter past eight","seven o'clock"],"jawaban":0,"pembahasan":"Jarum panjang di 12, jarum pendek di 8 = 08.00 = eight o'clock."},
+  {"tipe":"pg","q":"Lemon tastes sour. Which food also tastes sour?","opsi":["tamarind","sugar","salt","chili"],"jawaban":0,"pembahasan":"Asam jawa (tamarind) juga asam."},
+  {"tipe":"pg","q":"A window has four sides, two long and two short. What shape is it?","opsi":["rectangle","circle","triangle","square"],"jawaban":0,"pembahasan":"4 sisi, 2 panjang 2 pendek = rectangle (persegi panjang)."},
+  {"tipe":"isian","q":"It is half past six now. Write it in numbers: ...","jawaban":["06.30","6.30","06:30","6:30"],"pembahasan":"Half past six = 06.30."},
+  {"tipe":"isian","q":"Chili pepper makes our tongue feel ... .","jawaban":["spicy","hot"],"pembahasan":"Cabai pedas = spicy/hot."}
+ ],
+ "v3_Remidian": [
+  {"tipe":"pg","q":"Budi says 'Good afternoon' to his friend at 15.00. What does it mean?","opsi":["Selamat siang","Selamat pagi","Selamat malam","Selamat tinggal"],"jawaban":0,"pembahasan":"Good afternoon = selamat siang."},
+  {"tipe":"pg","q":"Before eating breakfast, Andi ... a bath.","opsi":["takes","wake","go","has"],"jawaban":0,"pembahasan":"Mandi sebelum sarapan: take a bath → takes."},
+  {"tipe":"pg","q":"Siti goes to school at seven o'clock. What time is it?","opsi":["07.00","06.00","08.00","07.30"],"jawaban":0,"pembahasan":"Seven o'clock = 07.00."},
+  {"tipe":"pg","q":"An egg is good for breakfast. We usually ... an egg.","opsi":["eat","play","fly","read"],"jawaban":0,"pembahasan":"Telur dimakan = eat."},
+  {"tipe":"pg","q":"Salt on our food makes it taste ...","opsi":["salty","sweet","sour","bitter"],"jawaban":0,"pembahasan":"Garam asin = salty."},
+  {"tipe":"pg","q":"A doll is a toy that looks like a little ...","opsi":["person","car","ball","kite"],"jawaban":0,"pembahasan":"Boneka mirip orang kecil (person)."},
+  {"tipe":"pg","q":"Which one is a medium size toy?","opsi":["a robot as big as a book","a tiny marble","a giant kite","a huge ball"],"jawaban":0,"pembahasan":"Sedang (medium) = sebesar buku, bukan terlalu kecil atau besar."},
+  {"tipe":"pg","q":"A pizza is cut into a round shape. What shape is a pizza?","opsi":["circle","triangle","square","rectangle"],"jawaban":0,"pembahasan":"Pizza bulat = circle."},
+  {"tipe":"pg","q":"We eat rice and bread at meal time. They are ...","opsi":["food","drinks","toys","clocks"],"jawaban":0,"pembahasan":"Nasi & roti = makanan (food)."},
+  {"tipe":"pg","q":"What do you say before you sleep at night?","opsi":["Good night","Good morning","Good afternoon","Goodbye"],"jawaban":0,"pembahasan":"Sapaan malam = Good night."},
+  {"tipe":"isian","q":"Every morning I ... breakfast with my family.","jawaban":["have","eat"],"pembahasan":"Sarapan = have/eat breakfast."},
+  {"tipe":"isian","q":"The short hand is on 9, the long hand is on 6. It is half past ... .","jawaban":["nine","9"],"pembahasan":"Jarum pendek di 9, panjang di 6 = half past nine."},
+  {"tipe":"isian","q":"Bread with jam tastes ... .","jawaban":["sweet"],"pembahasan":"Roti selai manis = sweet."},
+  {"tipe":"isian","q":"A robot can move and ... like a person.","jawaban":["talk","walk","think"],"pembahasan":"Robot bisa bicara/berjalan = talk/walk."},
+  {"tipe":"isian","q":"A box of chalk has four equal sides. Its shape is a ... .","jawaban":["square","persegi"],"pembahasan":"4 sisi sama panjang = square."}
+ ],
+ "v3_Pengayaan": [
+  {"tipe":"pg","q":"Coffee without sugar tastes ...","opsi":["bitter","sweet","sour","salty"],"jawaban":0,"pembahasan":"Kopi hitam pahit = bitter."},
+  {"tipe":"pg","q":"The long hand is on 6 and the short hand is between 6 and 7. What time is it?","opsi":["half past six","six o'clock","half past seven","quarter to seven"],"jawaban":0,"pembahasan":"Jarum panjang di 6, pendek antara 6-7 = half past six."},
+  {"tipe":"pg","q":"A triangle has ... sides.","opsi":["three","four","two","five"],"jawaban":0,"pembahasan":"Segitiga punya 3 sisi."},
+  {"tipe":"isian","q":"A kite has the shape of a ... with four sides and flies in the sky.","jawaban":["diamond","rhombus","layang"],"pembahasan":"Layang-layang bentuk belah ketupat (diamond/rhombus)."},
+  {"tipe":"isian","q":"When we leave school, we say ... to our friends.","jawaban":["goodbye","bye","see you"],"pembahasan":"Pamit = goodbye/bye."}
+ ],
+ "PR1": [
+  {"tipe":"pg","q":"Budi says 'Good morning' when he meets his teacher at ...","opsi":["06.30","18.00","23.00","13.00"],"jawaban":0,"pembahasan":"Good morning diucapkan pagi, sekitar 06.30."},
+  {"tipe":"pg","q":"Andi ... to school at seven o'clock every day.","opsi":["goes","wake","take","eat"],"jawaban":0,"pembahasan":"Berangkat sekolah = go to school → goes (he)."},
+  {"tipe":"pg","q":"Siti has rice and an egg for breakfast. They are her ...","opsi":["food","toys","drinks","books"],"jawaban":0,"pembahasan":"Nasi & telur = makanan (food)."},
+  {"tipe":"pg","q":"A car toy is big, a marble is ...","opsi":["small","medium","big","long"],"jawaban":0,"pembahasan":"Lawan big = small."},
+  {"tipe":"pg","q":"The clock shows the long hand on 12 and short hand on 6. It is ...","opsi":["six o'clock","half past six","seven o'clock","half past seven"],"jawaban":0,"pembahasan":"Jarum panjang 12, pendek 6 = six o'clock."},
+  {"tipe":"isian","q":"Every morning I ... up at five o'clock.","jawaban":["wake","get"],"pembahasan":"Bangun = wake up / get up."},
+  {"tipe":"isian","q":"Milk is white and we ... it for breakfast.","jawaban":["drink","have"],"pembahasan":"Susu diminum = drink."},
+  {"tipe":"isian","q":"A ball has the shape of a ... .","jawaban":["circle","sphere","bola"],"pembahasan":"Bola bulat = circle/sphere."}
+ ],
+ "PR2": [
+  {"tipe":"pg","q":"Before breakfast, Siti always ... her teeth.","opsi":["brushes","goes","takes","has"],"jawaban":0,"pembahasan":"Menggosok gigi = brush teeth → brushes (she)."},
+  {"tipe":"pg","q":"What time is it? 'half past seven' = ...","opsi":["07.30","07.00","08.30","07.15"],"jawaban":0,"pembahasan":"Half past seven = 07.30."},
+  {"tipe":"pg","q":"Sugar is sweet, but salt is ...","opsi":["salty","sweet","sour","bitter"],"jawaban":0,"pembahasan":"Garam asin = salty."},
+  {"tipe":"pg","q":"Andi plays with a toy that has four wheels. It is a ...","opsi":["car","doll","kite","ball"],"jawaban":0,"pembahasan":"Mobil-mobilan punya 4 roda."},
+  {"tipe":"pg","q":"A book has four sides, two long and two short. Its shape is a ...","opsi":["rectangle","circle","triangle","square"],"jawaban":0,"pembahasan":"Persegi panjang = rectangle."},
+  {"tipe":"isian","q":"We say ... when we meet friends in the afternoon.","jawaban":["good afternoon","Good afternoon"],"pembahasan":"Sapaan siang = Good afternoon."},
+  {"tipe":"isian","q":"After waking up, I ... a bath and put on my uniform.","jawaban":["take","have"],"pembahasan":"Mandi = take/have a bath."},
+  {"tipe":"isian","q":"A robot toy can move and ... like a person.","jawaban":["walk","talk","move"],"pembahasan":"Robot bisa berjalan/bicara = walk/talk."}
+ ],
+ "PR3": [
+  {"tipe":"pg","q":"Lemon is yellow and it tastes ...","opsi":["sour","sweet","salty","spicy"],"jawaban":0,"pembahasan":"Lemon asam = sour."},
+  {"tipe":"pg","q":"The clock shows 06.00. We can say it is ...","opsi":["six o'clock","half past six","seven o'clock","quarter past six"],"jawaban":0,"pembahasan":"06.00 = six o'clock."},
+  {"tipe":"pg","q":"Budi has a toy that flies with a long string. It is a ...","opsi":["kite","car","doll","robot"],"jawaban":0,"pembahasan":"Layang-layang terbang pakai benang = kite."},
+  {"tipe":"pg","q":"A sign on the road is shaped like a triangle. A triangle has ... sides.","opsi":["three","four","two","five"],"jawaban":0,"pembahasan":"Segitiga = 3 sisi."},
+  {"tipe":"pg","q":"After breakfast at home, Andi ... to school.","opsi":["goes","take","eat","wake"],"jawaban":0,"pembahasan":"Berangkat sekolah = go to school → goes (he)."},
+  {"tipe":"isian","q":"I ... my face and hands before breakfast.","jawaban":["wash"],"pembahasan":"Mencuci muka = wash face."},
+  {"tipe":"isian","q":"Bread with chocolate jam is ... .","jawaban":["sweet","manis"],"pembahasan":"Roti selai coklat manis = sweet."},
+  {"tipe":"isian","q":"A clock has the long hand on 12 and short hand on 4. It is ... .","jawaban":["four o'clock","4 o'clock","4:00"],"pembahasan":"Jarum panjang 12, pendek 4 = four o'clock."}
+ ],
+ "PR4": [
+  {"tipe":"pg","q":"Chili pepper on our food makes it taste ...","opsi":["spicy","sweet","salty","sour"],"jawaban":0,"pembahasan":"Cabai pedas = spicy."},
+  {"tipe":"pg","q":"A toy with two arms, two legs, and a smiling face is a ...","opsi":["doll","car","kite","ball"],"jawaban":0,"pembahasan":"Boneka = doll."},
+  {"tipe":"pg","q":"The short hand is on 3 and the long hand is on 6. What time is it?","opsi":["half past three","three o'clock","half past two","quarter past three"],"jawaban":0,"pembahasan":"Pendek 3, panjang 6 = half past three."},
+  {"tipe":"pg","q":"A slice of bread is ... in size compared to a whole loaf.","opsi":["small","big","medium","huge"],"jawaban":0,"pembahasan":"Irisan roti lebih kecil dari satu roti utuh = small."},
+  {"tipe":"pg","q":"A box of milk has four equal sides. What shape is its base?","opsi":["square","circle","triangle","rectangle"],"jawaban":0,"pembahasan":"4 sisi sama = square."},
+  {"tipe":"isian","q":"I say ... to my mother before going to sleep.","jawaban":["good night","Good night"],"pembahasan":"Sapaan malam = Good night."},
+  {"tipe":"isian","q":"My father drinks coffee; without sugar it tastes ... .","jawaban":["bitter","pahit"],"pembahasan":"Kopi tanpa gula pahit = bitter."},
+  {"tipe":"isian","q":"An egg and a glass of milk are my ... in the morning.","jawaban":["breakfast","sarapan"],"pembahasan":"Sarapan = breakfast."}
+ ],
+ "PR5": [
+  {"tipe":"pg","q":"We drink a glass of milk. Milk is a ...","opsi":["drink","food","toy","shape"],"jawaban":0,"pembahasan":"Susu = minuman (drink)."},
+  {"tipe":"pg","q":"The clock shows the long hand on 9 and the short hand on 5. It is ...","opsi":["quarter to six","five o'clock","half past five","quarter past five"],"jawaban":0,"pembahasan":"Panjang 9, pendek 5 = quarter to six (menuju 6, kurang 15 menit)."},
+  {"tipe":"pg","q":"An orange is round. Its shape is a ...","opsi":["circle","square","triangle","rectangle"],"jawaban":0,"pembahasan":"Jeruk bulat = circle."},
+  {"tipe":"pg","q":"A kite is big, a marble is ... , and a book is medium.","opsi":["small","big","medium","huge"],"jawaban":0,"pembahasan":"Kelereng kecil = small."},
+  {"tipe":"pg","q":"Siti says 'Goodbye' to her friends. What does it mean?","opsi":["Selamat tinggal","Selamat pagi","Selamat siang","Terima kasih"],"jawaban":0,"pembahasan":"Goodbye = selamat tinggal."},
+  {"tipe":"isian","q":"I ... my teeth twice a day, morning and night.","jawaban":["brush"],"pembahasan":"Menggosok gigi = brush teeth."},
+  {"tipe":"isian","q":"Rice, bread, and eggs are kinds of ... .","jawaban":["food","makanan"],"pembahasan":"Nasi/roti/telur = makanan (food)."},
+  {"tipe":"isian","q":"A robot is a toy that can ... and walk like a person.","jawaban":["talk","move"],"pembahasan":"Robot bisa bicara/bergerak = talk/move."}
+ ]
+}

@@ -792,7 +792,7 @@
    },
    {
     "tipe": "isian",
-    "q": "Dasar negara Indonesia adalah ...",
+    "q": "Negara Indonesia berdasarkan ... dalam UUD 1945.",
     "jawaban": [
      "Pancasila"
     ],
@@ -800,10 +800,9 @@
    },
    {
     "tipe": "isian",
-    "q": "Lambang sila ke-3 adalah ...",
+    "q": "Silancana (pohon beringin) melambangkan sila ke-...",
     "jawaban": [
-     "pohon beringin",
-     "pohon beringin"
+     "3"
     ],
     "pembahasan": "Pohon beringin melambangkan Persatuan Indonesia."
    },
@@ -818,10 +817,9 @@
    },
    {
     "tipe": "isian",
-    "q": "Semboyan \"Bhinneka Tunggal Ika\" berarti ...",
+    "q": "Pada perisai Garuda, tulisan semboyan yang berarti \"berbeda-beda tetapi tetap satu\" berbunyi ...",
     "jawaban": [
-     "berbeda-beda tetapi tetap satu",
-     "berbeda beda tetapi tetap satu"
+     "Bhinneka Tunggal Ika"
     ],
     "pembahasan": "Berbeda-beda tetapi tetap satu."
    },
@@ -875,10 +873,10 @@
    },
    {
     "tipe": "isian",
-    "q": "Lambang negara Indonesia adalah ...",
+    "q": "Burung yang menjadi lambang negara RI dan menggambarkan sila Pancasila adalah ...",
     "jawaban": [
-     "Garuda Pancasila",
-     "Garuda"
+     "Garuda",
+     "Garuda Pancasila"
     ],
     "pembahasan": "Garuda Pancasila."
    },
@@ -889,6 +887,682 @@
      "Kesatuan"
     ],
     "pembahasan": "Kesatuan."
+   }
+  ]
+ },
+ "Bahasa Inggris": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "What do you say when you meet your teacher in the morning?",
+    "opsi": [
+     "Sorry",
+     "Good morning",
+     "Goodbye",
+     "Good night"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Sapaan pagi hari = Good morning."
+   },
+   {
+    "tipe": "pg",
+    "q": "Andi wakes up at 5 o'clock. What does he do first?",
+    "opsi": [
+     "sleep",
+     "wake up",
+     "have breakfast",
+     "go to school"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Kegiatan pertama setelah bangun = wake up."
+   },
+   {
+    "tipe": "pg",
+    "q": "Siti has breakfast at 6 o'clock. What time is it?",
+    "opsi": [
+     "half past seven",
+     "seven o'clock",
+     "half past six",
+     "six o'clock"
+    ],
+    "jawaban": 3,
+    "pembahasan": "6 o'clock = jam 6 tepat."
+   },
+   {
+    "tipe": "pg",
+    "q": "Before going to school, Budi ... his teeth.",
+    "opsi": [
+     "takes",
+     "wakes",
+     "goes",
+     "brushes"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Sikat gigi = brush teeth, subjek Budi (he) pakai brushes."
+   },
+   {
+    "tipe": "pg",
+    "q": "Rice is our food at meal time. What does rice taste like?",
+    "opsi": [
+     "sweet",
+     "sour",
+     "plain",
+     "spicy"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Beras/nasi polos tidak punya rasa kuat (plain)."
+   },
+   {
+    "tipe": "pg",
+    "q": "A ball is round. What shape is it?",
+    "opsi": [
+     "rectangle",
+     "square",
+     "triangle",
+     "circle"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Bentuk bulat (3D) terkait circle."
+   },
+   {
+    "tipe": "pg",
+    "q": "This toy has four wheels and can move. It is a ...",
+    "opsi": [
+     "doll",
+     "robot",
+     "kite",
+     "car"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Mobil-mobilan punya 4 roda."
+   },
+   {
+    "tipe": "pg",
+    "q": "The elephant is big, the mouse is ...",
+    "opsi": [
+     "big",
+     "tall",
+     "small",
+     "medium"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Lawan big = small."
+   },
+   {
+    "tipe": "pg",
+    "q": "We drink milk in the morning. Milk is a ...",
+    "opsi": [
+     "toy",
+     "clock",
+     "shape",
+     "drink"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Susu = minuman (drink)."
+   },
+   {
+    "tipe": "pg",
+    "q": "At half past seven, the clock shows ...",
+    "opsi": [
+     "07.00",
+     "07.30",
+     "07.45",
+     "07.15"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Half past seven = pukul 07.30."
+   },
+   {
+    "tipe": "isian",
+    "q": "Every morning I ... my teeth with a toothbrush.",
+    "jawaban": [
+     "brush",
+     "brushes"
+    ],
+    "pembahasan": "Menggosok gigi = brush teeth."
+   },
+   {
+    "tipe": "isian",
+    "q": "We say ... to our friends at 06.00 in the morning.",
+    "jawaban": [
+     "good morning",
+     "Good morning"
+    ],
+    "pembahasan": "Sapaan pagi = Good morning."
+   },
+   {
+    "tipe": "isian",
+    "q": "After waking up, Siti ... a bath before breakfast.",
+    "jawaban": [
+     "takes",
+     "take"
+    ],
+    "pembahasan": "Mandi = take a bath, subjek Siti (she) pakai takes."
+   },
+   {
+    "tipe": "isian",
+    "q": "Sugar tastes ... .",
+    "jawaban": [
+     "sweet"
+    ],
+    "pembahasan": "Gula manis = sweet."
+   },
+   {
+    "tipe": "isian",
+    "q": "A kite is a toy that flies in the ... .",
+    "jawaban": [
+     "sky",
+     "air"
+    ],
+    "pembahasan": "Layang-layang terbang di langit (sky/air)."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Look at the clock: the long hand on 12 and the short hand on 8. What time is it?",
+    "opsi": [
+     "seven o'clock",
+     "eight o'clock",
+     "half past eight",
+     "quarter past eight"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Jarum panjang di 12, jarum pendek di 8 = 08.00 = eight o'clock."
+   },
+   {
+    "tipe": "pg",
+    "q": "Lemon tastes sour. Which food also tastes sour?",
+    "opsi": [
+     "salt",
+     "sugar",
+     "tamarind",
+     "chili"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Asam jawa (tamarind) juga asam."
+   },
+   {
+    "tipe": "pg",
+    "q": "A window has four sides, two long and two short. What shape is it?",
+    "opsi": [
+     "circle",
+     "rectangle",
+     "square",
+     "triangle"
+    ],
+    "jawaban": 1,
+    "pembahasan": "4 sisi, 2 panjang 2 pendek = rectangle (persegi panjang)."
+   },
+   {
+    "tipe": "isian",
+    "q": "It is half past six now. Write it in numbers: ...",
+    "jawaban": [
+     "06.30",
+     "6.30",
+     "06:30",
+     "6:30"
+    ],
+    "pembahasan": "Half past six = 06.30."
+   },
+   {
+    "tipe": "isian",
+    "q": "Chili pepper makes our tongue feel ... .",
+    "jawaban": [
+     "spicy",
+     "hot"
+    ],
+    "pembahasan": "Cabai pedas = spicy/hot."
+   }
+  ]
+ },
+ "Bahasa Jawa": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "Geguritan iku jinise gandra kang mentes krama nduweni endahing ...",
+    "opsi": [
+     "pangrasa",
+     "crita rakyat",
+     "dhawuh ratu",
+     "dagang koyol"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Geguritan yaiku tembung kang mentes lan krama kanthi endahing pangrasa."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sajrone nulis geguritan, guru gatra tegese ...",
+    "opsi": [
+     "panggonan baris",
+     "gunggunge baris",
+     "lagu baris",
+     "wilangan saben baris"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Guru gatra yaiku gunggung baris sajrone geguritan."
+   },
+   {
+    "tipe": "pg",
+    "q": "Guru wilangan ing geguritan nduweni teges ...",
+    "opsi": [
+     "rima baris",
+     "gunggung wanda siji baris",
+     "tema baris",
+     "gunggung baris"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Guru wilangan yaiku gunggung wanda (suku kata) siji baris geguritan."
+   },
+   {
+    "tipe": "pg",
+    "q": "Guru lagu ing geguritan nduweni teges ...",
+    "opsi": [
+     "titik tembung",
+     "panggonan baris",
+     "paraboting paraga",
+     "pungkasan pumbarab (vokal) baris"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Guru lagu yaiku pungkasan pumbarab (vokal) baris Geguritan."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sifat Yudhistira kang paling dhuwur yaiku ...",
+    "opsi": [
+     "kangaguh",
+     "drengki",
+     "dhengkleng",
+     "ngajaba (jujur)"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Yudhistira diciri ngajaba (jujur) lan tansah ngagem kasetyan."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sanadyan keselek Yudhistira tansah ...",
+    "opsi": [
+     "ngambek",
+     "dendam",
+     "ngambra",
+     "sabar"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Yudhistira diciri sabar sanadyan nandhang sangsara."
+   },
+   {
+    "tipe": "pg",
+    "q": "Crita wayang Yudhistira lan Pandhawa lumrahe ngajak bocah supaya ...",
+    "opsi": [
+     "mbedhal wong liya",
+     "mbangun budi luhur",
+     "abot ndhukan",
+     "dagang koyol"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Crita wayang Yudhistira/Pandhawa wenehi piwulang budi luhur."
+   },
+   {
+    "tipe": "pg",
+    "q": "Tradhisi Begalan ing Banyumas kalebu ...",
+    "opsi": [
+     "njaluk udan",
+     "upacara manten",
+     "pesta kuburan",
+     "panjang yuswa"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Begalan iku upacara manten khas Banyumas kang nggawa perkakas dapur."
+   },
+   {
+    "tipe": "pg",
+    "q": "Kuwali iku perkakas dapur kanggo ...",
+    "opsi": [
+     "nrapi beras",
+     "ngiris jangan",
+     "nyiur beras",
+     "masak beras"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Kuwali yaiku perkakas kanggo masak beras ing dhasar rafging."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sandhangan wulu kang dienggo aksara Jawa ngasilake swara ...",
+    "opsi": [
+     "i",
+     "u",
+     "e",
+     "a"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Sandhangan wulu (tanda garis ing dhuwur) ngasilake swara 'i'."
+   },
+   {
+    "tipe": "isian",
+    "q": "Sandhangan suku ing aksara Jawa ngasilake swara ....",
+    "jawaban": [
+     "u"
+    ],
+    "pembahasan": "Sandhangan suku yaiku tanda sikil kang ngasilake swara 'u'."
+   },
+   {
+    "tipe": "isian",
+    "q": "Sandhangan pepet ngasilake swara ....",
+    "jawaban": [
+     "e"
+    ],
+    "pembahasan": "Sandhangan pepet (tanda pethet ing dhuwur) ngasilake swara 'e'."
+   },
+   {
+    "tipe": "isian",
+    "q": "Panganan khas Banyumas kang digawe saka kulit singkong isi sambel jenenge ....",
+    "jawaban": [
+     "combo",
+     "combro"
+    ],
+    "pembahasan": "Combro digawe saka adonan kulit singkong kang diisi sambel."
+   },
+   {
+    "tipe": "isian",
+    "q": "Sifat Yudhistira yaiku jujur utawa diarani ....",
+    "jawaban": [
+     "ngajaba"
+    ],
+    "pembahasan": "Ngajaba tegese jujur, sifat kang kudu ditiru saka Yudhistira."
+   },
+   {
+    "tipe": "isian",
+    "q": "Alat tani kanggo ngratakake lemah nganggo kebo jenenge ....",
+    "jawaban": [
+     "luku"
+    ],
+    "pembahasan": "Luku yaiku alat tani tradhisional kanggo ngglempungan lemah nganggo kebo."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Ing geguritan, wirama tegese ...",
+    "opsi": [
+     "ritme/wirame tembung kanggo ditalokake",
+     "warna baris",
+     "tema crita",
+     "wanda dawa"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Wirama yaiku ritme/irama wacan Geguritan kang endah."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sandhangan kanggo nulis tembung 'klambi' (swara 'i' ing pungkasan) jenenge ...",
+    "opsi": [
+     "wulu",
+     "pepet",
+     "taling",
+     "suku"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Swara 'i' ing pungkasan 'klambi' ditulis sandhangan wulu."
+   },
+   {
+    "tipe": "pg",
+    "q": "Alat tani kanggo nggaru lemah sawise dibajak jenenge ...",
+    "opsi": [
+     "luku",
+     "ani-ani",
+     "garu",
+     "pacul"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Garu yaiku alat kang dienggo nggaru (nratake) lemah sawise dibajak."
+   },
+   {
+    "tipe": "isian",
+    "q": "Perkakas dapur kanggo njupuk banyu ing dandang jenenge ....",
+    "jawaban": [
+     "siwur"
+    ],
+    "pembahasan": "Siwur yaiku tempurung (clapa) kanggo njupuk banyu."
+   },
+   {
+    "tipe": "isian",
+    "q": "Panganan khas Banyumas digawe saka tempe kang dipacem jenenge ....",
+    "jawaban": [
+     "mendoan",
+     "mendo"
+    ],
+    "pembahasan": "Mendoan digawe saka tempe kang dipacem (dipoco)."
+   }
+  ]
+ },
+ "Seni Rupa": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "Saat membuat sketsa busana, unsur yang paling banyak digunakan untuk membentuk kerangka pakaian adalah ....",
+    "opsi": [
+     "tekstur",
+     "garis",
+     "bentuk",
+     "warna"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Garis adalah unsur utama yang dipakai menyusun kerangka sketsa busana."
+   },
+   {
+    "tipe": "pg",
+    "q": "Alat yang umum dipakai anak-anak untuk membuat garis awal sketsa busana adalah ....",
+    "opsi": [
+     "kamera",
+     "palet",
+     "kuas",
+     "pensil"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Pensil digunakan untuk membuat garis awal sketsa karena mudah dihapus."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sebelum menggambar sketsa, kita memerlukan alas berupa ....",
+    "opsi": [
+     "kertas",
+     "gips",
+     "kaca",
+     "batu"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Kertas menjadi alas utama menggambar sketsa karena permukaannya rata dan ringan."
+   },
+   {
+    "tipe": "pg",
+    "q": "Jenis pakaian yang dipakai saat upacara bendera di sekolah termasuk pakaian ....",
+    "opsi": [
+     "cosplay",
+     "formal",
+     "casual",
+     "pakaian impian"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Pakaian upacara bendera termasuk pakaian formal karena rapi dan resmi."
+   },
+   {
+    "tipe": "pg",
+    "q": "Cat akrilik terbuat dari bahan dasar ....",
+    "opsi": [
+     "kapur sirih",
+     "minyak tanah",
+     "resin dan air",
+     "lilin lebah"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Cat akrilik terbuat dari resin yang dicampur air sehingga cepat kering."
+   },
+   {
+    "tipe": "pg",
+    "q": "Saat menggunakan cat air, kita perlu menambahkan ....",
+    "opsi": [
+     "gula pasir",
+     "air sebagai pengencer",
+     "minyak goreng",
+     "pemanis"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Cat air memerlukan air sebagai pengencer agar warna lebih transparan."
+   },
+   {
+    "tipe": "pg",
+    "q": "Krayon, pastel, dan pensil warna termasuk jenis pewarna ....",
+    "opsi": [
+     "kering",
+     "gas",
+     "basah",
+     "cair"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Krayon, pastel, dan pensil warna adalah pewarna kering yang tidak butuh air."
+   },
+   {
+    "tipe": "pg",
+    "q": "Bahan mineral padat yang tidak larut dalam air dan sering dipakai membuat patung adalah ....",
+    "opsi": [
+     "karet",
+     "gips",
+     "plastisin",
+     "sabun"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Gips adalah mineral padat yang tidak larut air dan dipakai membuat patung."
+   },
+   {
+    "tipe": "pg",
+    "q": "Lukisan yang digambar di atas kanvas dan hanya bisa dinikmati dari sisi depan termasuk karya seni rupa ....",
+    "opsi": [
+     "satu dimensi",
+     "empat dimensi",
+     "tiga dimensi",
+     "dua dimensi"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Lukisan termasuk karya dua dimensi karena hanya memiliki panjang dan lebar."
+   },
+   {
+    "tipe": "pg",
+    "q": "Warna merah, kuning, dan biru disebut warna ....",
+    "opsi": [
+     "tersier",
+     "sekunder",
+     "primer",
+     "netral"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Merah, kuning, dan biru adalah warna primer karena tidak dapat dibuat dari warna lain."
+   },
+   {
+    "tipe": "isian",
+    "q": "Unsur yang menjadi tulang punggung sebuah sketsa busana adalah ....",
+    "jawaban": [
+     "garis",
+     "Garis"
+    ],
+    "pembahasan": "Garis adalah unsur utama yang paling dominan dalam sketsa busana."
+   },
+   {
+    "tipe": "isian",
+    "q": "Alat tulis berbentuk batang yang dipakai membuat garis sketsa busana adalah ....",
+    "jawaban": [
+     "pensil",
+     "Pensil"
+    ],
+    "pembahasan": "Pensil dipakai membuat garis awal sketsa karena mudah dihapus."
+   },
+   {
+    "tipe": "isian",
+    "q": "Bahan pewarna kering yang dibuat dari campuran lilin dan kapur adalah ....",
+    "jawaban": [
+     "krayon",
+     "Krayon"
+    ],
+    "pembahasan": "Krayon adalah pewarna kering dari campuran lilin dan kapur."
+   },
+   {
+    "tipe": "isian",
+    "q": "Patung, guci, dan gerabah termasuk karya seni rupa berdimensi ....",
+    "jawaban": [
+     "tiga",
+     "Tiga",
+     "3"
+    ],
+    "pembahasan": "Patung dan guci adalah karya tiga dimensi karena memiliki panjang, lebar, dan tinggi."
+   },
+   {
+    "tipe": "isian",
+    "q": "Bahan alam berwarna cokelat yang sering dipakai membuat patung tradisional adalah ....",
+    "jawaban": [
+     "kayu",
+     "Kayu"
+    ],
+    "pembahasan": "Kayu adalah bahan alam keras yang sering dipakai membuat patung tradisional."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Pakaian impian dapat diwujudkan dalam bentuk gambar melalui kegiatan ....",
+    "opsi": [
+     "sketsa busana",
+     "anyaman bambu",
+     "lukisan cat minyak",
+     "patung tanah liat"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Sketsa busana adalah cara mengwujudkan pakaian impian dalam bentuk gambar."
+   },
+   {
+    "tipe": "pg",
+    "q": "Pakaian cosplay biasanya dipakai pada acara ....",
+    "opsi": [
+     "rapat dinas",
+     "lomba tenis meja",
+     "festival karakter",
+     "upacara sekolah"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Cosplay adalah pakaian yang meniru karakter dan dipakai pada festival karakter."
+   },
+   {
+    "tipe": "pg",
+    "q": "Garis dapat berfungsi sebagai pembatas, dekorasi, sekaligus sebagai ....",
+    "opsi": [
+     "pengencer",
+     "pewarna",
+     "perekat",
+     "penentu bentuk"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Garis berfungsi membentuk objek, membatas bidang, dan menjadi dekorasi."
+   },
+   {
+    "tipe": "isian",
+    "q": "Karya seni rupa yang berfungsi mempercantik lingkungan dan menggunakan alam sebagai media disebut seni ....",
+    "jawaban": [
+     "lingkungan",
+     "Lingkungan",
+     "environmental",
+     "Environmental"
+    ],
+    "pembahasan": "Seni lingkungan (environmental art) memanfaatkan alam sebagai bagian dari karya."
+   },
+   {
+    "tipe": "isian",
+    "q": "Tahapan awal membuat karya tanah liat sebelum dibentuk adalah ....",
+    "jawaban": [
+     "penggilingan",
+     "Penggilingan",
+     "kneading",
+     "Kneading"
+    ],
+    "pembahasan": "Penggilingan (kneading) adalah tahap awal agar tanah liat lembut dan tidak berbusa."
    }
   ]
  }

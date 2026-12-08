@@ -351,5 +351,271 @@
    ],
    "pembahasan": "Pendidikan."
   }
+ ],
+ "Bahasa Inggris": [
+  {
+   "tipe": "pg",
+   "q": "Before breakfast, Siti always ... her teeth.",
+   "opsi": [
+    "takes",
+    "goes",
+    "has",
+    "brushes"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Menggosok gigi = brush teeth → brushes (she)."
+  },
+  {
+   "tipe": "pg",
+   "q": "What time is it? 'half past seven' = ...",
+   "opsi": [
+    "07.00",
+    "07.30",
+    "07.15",
+    "08.30"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Half past seven = 07.30."
+  },
+  {
+   "tipe": "pg",
+   "q": "Sugar is sweet, but salt is ...",
+   "opsi": [
+    "sweet",
+    "bitter",
+    "sour",
+    "salty"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Garam asin = salty."
+  },
+  {
+   "tipe": "pg",
+   "q": "Andi plays with a toy that has four wheels. It is a ...",
+   "opsi": [
+    "kite",
+    "car",
+    "doll",
+    "ball"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Mobil-mobilan punya 4 roda."
+  },
+  {
+   "tipe": "pg",
+   "q": "A book has four sides, two long and two short. Its shape is a ...",
+   "opsi": [
+    "triangle",
+    "rectangle",
+    "square",
+    "circle"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Persegi panjang = rectangle."
+  },
+  {
+   "tipe": "isian",
+   "q": "We say ... when we meet friends in the afternoon.",
+   "jawaban": [
+    "good afternoon",
+    "Good afternoon"
+   ],
+   "pembahasan": "Sapaan siang = Good afternoon."
+  },
+  {
+   "tipe": "isian",
+   "q": "After waking up, I ... a bath and put on my uniform.",
+   "jawaban": [
+    "take",
+    "have"
+   ],
+   "pembahasan": "Mandi = take/have a bath."
+  },
+  {
+   "tipe": "isian",
+   "q": "A robot toy can move and ... like a person.",
+   "jawaban": [
+    "walk",
+    "talk",
+    "move"
+   ],
+   "pembahasan": "Robot bisa berjalan/bicara = walk/talk."
+  }
+ ],
+ "Bahasa Jawa": [
+  {
+   "tipe": "pg",
+   "q": "Guru lagu ing geguritan yaiku pungkasan ...",
+   "opsi": [
+    "pumbarab (vokal) baris",
+    "paraga",
+    "baris",
+    "wanda baris"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Guru lagu mratelak pungkasan pumbarab (vokal) baris Geguritan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Wirama ing geguritan yaiku ...",
+   "opsi": [
+    "gunggung baris",
+    "ritme kanggo ditalokake",
+    "pamirahe paraga",
+    "pamilihan tembung"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Wirama yaiku ritme/irama kanggo mbedani endahing wacan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Crita wayang Bima ngajak bocah supaya ...",
+   "opsi": [
+    "mlaku goroh",
+    "wani mbangun kebecikan",
+    "nyolong dhuwit",
+    "janji goroh"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Crita wayang Bima ngajak bocah wani nindakake kabecikan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Cething iku perkakas dapur kanggo ...",
+   "opsi": [
+    "ngiris sayur",
+    "nampan segan/beras",
+    "ngresiki",
+    "masak beras"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Cething yaiku papan kanggo nampan segan utawa beras."
+  },
+  {
+   "tipe": "pg",
+   "q": "Alat tani kanggo mbajak ngecrahake lemah jenenge ...",
+   "opsi": [
+    "pacul",
+    "ani-ani",
+    "garu",
+    "singkal"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Singkal yaiku alat kang dienggo mbajak ngecrahake lemah."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sandhangan suku ngasilake swara ....",
+   "jawaban": [
+    "u"
+   ],
+   "pembahasan": "Sandhangan suku ngasilake swara 'u'."
+  },
+  {
+   "tipe": "isian",
+   "q": "Panganan khas Banyumas digawe saka tempe dipacem jenenge ....",
+   "jawaban": [
+    "mendoan",
+    "mendo"
+   ],
+   "pembahasan": "Mendoan yaiku tempe kang dipacem lan digoreng setengah mateng."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sifat Yudhistira yaiku jujur, sabar, lan ....",
+   "jawaban": [
+    "bijaksana"
+   ],
+   "pembahasan": "Yudhistira diciri jujur (ngajaba), sabar, lan bijaksana."
+  }
+ ],
+ "Seni Rupa": [
+  {
+   "tipe": "pg",
+   "q": "Bahan mineral padat yang tidak larut dalam air adalah ....",
+   "opsi": [
+    "gips",
+    "lilin",
+    "plastisin",
+    "sabun"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Gips mineral padat yang tidak larut dalam air."
+  },
+  {
+   "tipe": "pg",
+   "q": "Alat potong yang dipakai memotong kertas saat membuat sketsa busana adalah ....",
+   "opsi": [
+    "palet",
+    "penghapus",
+    "gunting",
+    "kuas"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Gunting dipakai memotong kertas dengan tepi rapi."
+  },
+  {
+   "tipe": "pg",
+   "q": "Bahan keras alam yang tumbuh di hutan dan dipakai membuat ukiran adalah ....",
+   "opsi": [
+    "kaca",
+    "plastik",
+    "kayu",
+    "karet"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Kayu adalah bahan keras alam dari hutan yang dipakai membuat ukiran."
+  },
+  {
+   "tipe": "pg",
+   "q": "Tanah liat memiliki sifat lembut dan ....",
+   "opsi": [
+    "keras",
+    "plastis",
+    "transparan",
+    "rapuh"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Tanah liat bersifat lembut dan plastis sehingga mudah dibentuk."
+  },
+  {
+   "tipe": "pg",
+   "q": "Pisau yang tajam dipakai untuk memotong kertas tebal atau karton adalah ....",
+   "opsi": [
+    "pisau mentega",
+    "kuas",
+    "cutter",
+    "gunting kuku"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Cutter adalah pisau tajam untuk memotong kertas tebal atau karton."
+  },
+  {
+   "tipe": "isian",
+   "q": "Bahan transparan yang dipakai untuk jendela adalah ....",
+   "jawaban": [
+    "kaca",
+    "Kaca"
+   ],
+   "pembahasan": "Kaca transparan dan dipakai untuk jendela."
+  },
+  {
+   "tipe": "isian",
+   "q": "Alat potong berbentuk pisau kecil yang dapat diganti mata pisaunya adalah ....",
+   "jawaban": [
+    "cutter",
+    "Cutter"
+   ],
+   "pembahasan": "Cutter adalah alat potong dengan mata pisau yang dapat diganti."
+  },
+  {
+   "tipe": "isian",
+   "q": "Bahan keras alam berwarna hijau yang dipakai membuat anyaman dan tiang adalah ....",
+   "jawaban": [
+    "bambu",
+    "Bambu"
+   ],
+   "pembahasan": "Bambu adalah bahan alam yang dipakai membuat anyaman dan tiang."
+  }
  ]
 }

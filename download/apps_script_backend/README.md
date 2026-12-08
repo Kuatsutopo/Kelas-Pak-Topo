@@ -86,7 +86,9 @@ Jika muncul JSON seperti `{"ok":true,"msg":"pong","time":"..."}` berarti backend
 | **Remidi_Rekap_v3** | Sama seperti di atas, untuk versi v3 | **Rekap nilai Remidi/Pengayaan v3** |
 
 Kolom per mapel-jenis di `Remidi_Rekap_v2` / `Remidi_Rekap_v3`:
-`Matematika_Remidian_skor`, `Matematika_Remidian_attempt`, `Matematika_Pengayaan_skor`, `Matematika_Pengayaan_attempt`, … (4 mapel × 2 jenis × 2 kolom = 16 kolom) + `Total_Skor` + `Total_Attempt`.
+`Matematika_Remidian_skor`, `Matematika_Remidian_attempt`, `Matematika_Pengayaan_skor`, `Matematika_Pengayaan_attempt`, … (7 mapel × 2 jenis × 2 kolom = 28 kolom) + `Total_Skor` + `Total_Attempt`.
+
+**Mapel yang didukung Remidi/Pengayaan & PR (7 mapel):** Matematika, Bahasa Indonesia, IPAS, Pendidikan Pancasila, **Bahasa Inggris, Bahasa Jawa, Seni Rupa**.
 
 **Cara pakai:**
 1. Buka Apps Script (project lama yang sama — tidak perlu buat baru).
@@ -101,11 +103,11 @@ Kolom per mapel-jenis di `Remidi_Rekap_v2` / `Remidi_Rekap_v3`:
 | Sheet | Isi | Kegunaan |
 |-------|-----|----------|
 | **PR_Hasil** | Log mentah tiap submit PR (timestamp, paket, siswa, mapel, attempt, skor, PG/Isian benar-total, durasi) | Audit |
-| **PR_Rekap** | 1 baris per siswa, kolom skor & attempt per (paket × mapel) — 5 paket × 4 mapel × 2 = 40 kolom + Total | **Rekap nilai PR semua paket** |
+| **PR_Rekap** | 1 baris per siswa, kolom skor & attempt per (paket × mapel) — 5 paket × 7 mapel × 2 = 70 kolom + Total | **Rekap nilai PR semua paket** |
 
-Kolom `PR_Rekap`: `PR1_Matematika_skor`, `PR1_Matematika_attempt`, `PR1_Bahasa Indonesia_skor`, …, `PR5_Pendidikan Pancasila_attempt`, `Total_Skor`, `Total_Attempt`.
+Kolom `PR_Rekap`: `PR1_Matematika_skor`, `PR1_Matematika_attempt`, `PR1_Bahasa Indonesia_skor`, …, `PR5_Seni Rupa_attempt`, `Total_Skor`, `Total_Attempt`.
 
-**File siswa:** `pr1.html`, `pr2.html`, `pr3.html`, `pr4.html`, `pr5.html` (di folder `download/`). Tiap paket berisi 4 mapel × (5 PG + 3 Isian). Soal tiap paket berbeda, dan tidak ada yang sama persis dengan v2/v3 maupun antar paket PR.
+**File siswa:** `pr1.html`, `pr2.html`, `pr3.html`, `pr4.html`, `pr5.html` (di folder `download/`). Tiap paket berisi 7 mapel × (5 PG + 3 Isian). Soal tiap paket berbeda, dan tidak ada yang sama persis dengan v2/v3 maupun antar paket PR.
 
 **Cara pakai (sama seperti Remidi):**
 1. Timpa `Code.gs` dengan yang baru (sudah mencakup kode lama + Remidi + PR).

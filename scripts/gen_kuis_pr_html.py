@@ -19,7 +19,7 @@ DL = "/home/z/my-project/download"
 DATA_DIR = "/home/z/my-project/scripts/data"
 BACKEND_URL = "https://script.google.com/macros/s/AKfycbzCXP3aPfZaRiosp6Yhji92X3Le59YmvpuXr08EkE2vo30E9nYPJmNH4IULJASpKM0/exec"
 
-MAPEL_LIST = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila"]
+MAPEL_LIST = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila","Bahasa Inggris","Bahasa Jawa","Seni Rupa"]
 
 TEMPLATE = r"""<!DOCTYPE html>
 <html lang="id">
@@ -191,7 +191,7 @@ const CONFIG = {
   MAX_ATTEMPTS: 2,
   LS_ATTEMPTS: "pr_attempts___PAKET__",
 };
-const MAPEL_LIST = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila"];
+const MAPEL_LIST = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila","Bahasa Inggris","Bahasa Jawa","Seni Rupa"];
 
 // ============ DATA SOAL (base64) ============
 const _Q = "__Q_B64__";
