@@ -96,12 +96,30 @@ Kolom per mapel-jenis di `Remidi_Rekap_v2` / `Remidi_Rekap_v3`:
 
 > ⚠️ Jika kamu sudah memakai backend lama dan tidak ingin mengganggu data kuis utama: cukup jalankan **menu Kuis SAS 1 → Setup Sheet Remidi/Pengayaan (v2/v3)** — hanya membuat 3 sheet baru tanpa mengubah sheet lama.
 
+### Sheet PR (Pekerjaan Rumah) — 5 Paket (PR1..PR5) — TAB BARU
+
+| Sheet | Isi | Kegunaan |
+|-------|-----|----------|
+| **PR_Hasil** | Log mentah tiap submit PR (timestamp, paket, siswa, mapel, attempt, skor, PG/Isian benar-total, durasi) | Audit |
+| **PR_Rekap** | 1 baris per siswa, kolom skor & attempt per (paket × mapel) — 5 paket × 4 mapel × 2 = 40 kolom + Total | **Rekap nilai PR semua paket** |
+
+Kolom `PR_Rekap`: `PR1_Matematika_skor`, `PR1_Matematika_attempt`, `PR1_Bahasa Indonesia_skor`, …, `PR5_Pendidikan Pancasila_attempt`, `Total_Skor`, `Total_Attempt`.
+
+**File siswa:** `pr1.html`, `pr2.html`, `pr3.html`, `pr4.html`, `pr5.html` (di folder `download/`). Tiap paket berisi 4 mapel × (5 PG + 3 Isian). Soal tiap paket berbeda, dan tidak ada yang sama persis dengan v2/v3 maupun antar paket PR.
+
+**Cara pakai (sama seperti Remidi):**
+1. Timpa `Code.gs` dengan yang baru (sudah mencakup kode lama + Remidi + PR).
+2. Klik **Run** pada `setup()` — sheet `PR_Hasil` & `PR_Rekap` otomatis dibuat (bersama sheet lain).
+3. Atau jalankan menu **Kuis SAS 1 → Setup Sheet PR (5 paket)** — hanya membuat 2 sheet PR baru tanpa mengubah sheet lain.
+4. Tidak perlu deploy ulang — URL backend tetap, langsung dipakai `pr1.html` .. `pr5.html`.
+
 ## Menu tambahan di Spreadsheet
 Buka Spreadsheet → menu **Kuis SAS 1** muncul di atas:
 - **Setup Sheet** — buat ulang sheet kuis utama (jika sheet belum ada)
 - **Setup Sheet Remidi/Pengayaan (v2/v3)** — buat 3 sheet baru: Remidi_Hasil, Remidi_Rekap_v2, Remidi_Rekap_v3
+- **Setup Sheet PR (5 paket)** — buat 2 sheet baru: PR_Hasil, PR_Rekap (untuk pr1.html .. pr5.html)
 - **Refresh Ranking (semua mapel)** — hitung ulang peringkat semua mapel (kuis utama)
-- **Reset Hasil (HATI-HATI!)** — hapus semua data hasil/peringkat termasuk Remidi v2/v3 (sheet Setup tetap)
+- **Reset Hasil (HATI-HATI!)** — hapus semua data hasil/peringkat termasuk Remidi v2/v3 & PR (sheet Setup tetap)
 
 ## Mencegah siswa curang / mengulang tanpa batas
 - Backend membatasi **maks 2 kesempatan** per mapel per siswa (berdasarkan nama+kelas+absen).

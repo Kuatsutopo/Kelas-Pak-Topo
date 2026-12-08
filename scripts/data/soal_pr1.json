@@ -1,0 +1,357 @@
+{
+ "Matematika": [
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 275 + 348 = ...",
+   "opsi": [
+    "623",
+    "613",
+    "633",
+    "523"
+   ],
+   "jawaban": 0,
+   "pembahasan": "275+348: 5+8=13, 7+4+1=12, 2+3+1=6 → 623."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 900 − 467 = ...",
+   "opsi": [
+    "433",
+    "423",
+    "443",
+    "533"
+   ],
+   "jawaban": 0,
+   "pembahasan": "900−467 = 900−500+33 = 433."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 47 × 12 = ...",
+   "opsi": [
+    "464",
+    "564",
+    "554",
+    "574"
+   ],
+   "jawaban": 1,
+   "pembahasan": "47×12 = 470+94 = 564."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 832 ÷ 8 = ...",
+   "opsi": [
+    "114",
+    "108",
+    "96",
+    "104"
+   ],
+   "jawaban": 3,
+   "pembahasan": "832÷8 = 104."
+  },
+  {
+   "tipe": "pg",
+   "q": "Faktor dari 24 adalah ...",
+   "opsi": [
+    "1,2,4,8,12,24",
+    "1,2,3,6,8,24",
+    "1,2,3,4,6,8,12,24",
+    "1,2,3,4,6,12,24"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Faktor 24 = 1,2,3,4,6,8,12,24."
+  },
+  {
+   "tipe": "isian",
+   "q": "KPK dari 6 dan 14 adalah ...",
+   "jawaban": [
+    "42"
+   ],
+   "pembahasan": "KPK 6 & 14 = 42."
+  },
+  {
+   "tipe": "isian",
+   "q": "FPB dari 16 dan 40 adalah ...",
+   "jawaban": [
+    "8"
+   ],
+   "pembahasan": "FPB 16 & 40 = 8."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pola bilangan 5, 10, 15, 20, ... suku berikutnya adalah ...",
+   "jawaban": [
+    "25"
+   ],
+   "pembahasan": "Bertambah 5. 20+5=25."
+  }
+ ],
+ "Bahasa Indonesia": [
+  {
+   "tipe": "pg",
+   "q": "Sinonim dari kata \"gembira\" adalah ...",
+   "opsi": [
+    "senang",
+    "marah",
+    "lelah",
+    "sedih"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Gembira ≈ senang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Antonim dari kata \"bersih\" adalah ...",
+   "opsi": [
+    "rusak",
+    "basah",
+    "kotor",
+    "gelap"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Lawan bersih = kotor."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kalimat tanya diakhiri dengan tanda ...",
+   "opsi": [
+    "titik (.)",
+    "koma (,)",
+    "tanya (?)",
+    "seru (!)"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Kalimat tanya diakhiri (?)."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kata ganti orang pertama adalah ...",
+   "opsi": [
+    "kamu",
+    "saya",
+    "dia",
+    "mereka"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Orang pertama = saya, aku."
+  },
+  {
+   "tipe": "pg",
+   "q": "Dongeng tentang binatang yang berisi pesan moral disebut ...",
+   "opsi": [
+    "mite",
+    "sage",
+    "fabel",
+    "legenda"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Fabel = cerita binatang berisi moral."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sinonim dari kata \"ramai\" adalah ...",
+   "jawaban": [
+    "riuh",
+    "rame",
+    "riuh rendah"
+   ],
+   "pembahasan": "Ramai ≈ riuh."
+  },
+  {
+   "tipe": "isian",
+   "q": "Antonim dari kata \"naik\" adalah ...",
+   "jawaban": [
+    "turun"
+   ],
+   "pembahasan": "Lawan naik = turun."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kalimat yang menyatakan perasaan takjub atau kagum termasuk kalimat ...",
+   "jawaban": [
+    "seru",
+    "seru/perintah"
+   ],
+   "pembahasan": "Kalimat seru."
+  }
+ ],
+ "IPAS": [
+  {
+   "tipe": "pg",
+   "q": "Energi yang dihasilkan lampu yang menyala adalah energi ...",
+   "opsi": [
+    "gerak",
+    "bunyi",
+    "panas",
+    "cahaya"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Lampu: listrik → cahaya."
+  },
+  {
+   "tipe": "pg",
+   "q": "Saat air dipanaskan terus-menerus, lama-lama berubah menjadi ...",
+   "opsi": [
+    "es",
+    "padat",
+    "keras",
+    "uap"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Air mendidih menguap."
+  },
+  {
+   "tipe": "pg",
+   "q": "Fungsi utama daun pada tumbuhan adalah ...",
+   "opsi": [
+    "menyimpan makanan",
+    "fotosintesis",
+    "berkembang biak",
+    "menyerap air"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Daun = fotosintesis."
+  },
+  {
+   "tipe": "pg",
+   "q": "Bunyi berasal dari ...",
+   "opsi": [
+    "cahaya",
+    "getaran",
+    "listrik",
+    "panas"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Bunyi dari getaran."
+  },
+  {
+   "tipe": "pg",
+   "q": "Saat es batu mencair, wujudnya berubah dari ...",
+   "opsi": [
+    "padat ke gas",
+    "cair ke padat",
+    "padat ke cair",
+    "cair ke gas"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Padat → cair."
+  },
+  {
+   "tipe": "isian",
+   "q": "Setiap benda yang sedang bergerak memiliki energi ...",
+   "jawaban": [
+    "gerak",
+    "kinetik",
+    "gerak/kinetik"
+   ],
+   "pembahasan": "Energi gerak."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pembuatan makanan pada tumbuhan hijau disebut proses ...",
+   "jawaban": [
+    "fotosintesis"
+   ],
+   "pembahasan": "Fotosintesis."
+  },
+  {
+   "tipe": "isian",
+   "q": "Air yang dibiarkan di dalam freezer lama-lama akan menjadi ...",
+   "jawaban": [
+    "es",
+    "padat",
+    "es/padat"
+   ],
+   "pembahasan": "Air membeku jadi es."
+  }
+ ],
+ "Pendidikan Pancasila": [
+  {
+   "tipe": "pg",
+   "q": "Lambang sila ke-4 Pancasila adalah ...",
+   "opsi": [
+    "rantai",
+    "kepala banteng",
+    "bintang",
+    "pohon beringin"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Sila ke-4: kepala banteng."
+  },
+  {
+   "tipe": "pg",
+   "q": "Rumusan sila pertama Pancasila adalah ...",
+   "opsi": [
+    "Persatuan Indonesia",
+    "Kemanusiaan yang adil",
+    "Keadilan sosial",
+    "Ketuhanan Yang Maha Esa"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Sila ke-1."
+  },
+  {
+   "tipe": "pg",
+   "q": "Jumlah sila dalam Pancasila ada ... buah.",
+   "opsi": [
+    "6",
+    "3",
+    "4",
+    "5"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Pancasila ada 5 sila."
+  },
+  {
+   "tipe": "pg",
+   "q": "Semboyan negara Indonesia adalah ...",
+   "opsi": [
+    "Merdeka atau Mati",
+    "Bhinneka Tunggal Ika",
+    "Satu Nusa Satu Bangsa",
+    "Persatuan Indonesia"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Bhinneka Tunggal Ika."
+  },
+  {
+   "tipe": "pg",
+   "q": "Negara Kesatuan Republik Indonesia berbentuk ...",
+   "opsi": [
+    "kesatuan",
+    "konfederasi",
+    "federal",
+    "serikat"
+   ],
+   "jawaban": 0,
+   "pembahasan": "NKRI = kesatuan."
+  },
+  {
+   "tipe": "isian",
+   "q": "Lambang sila ke-3 Pancasila adalah ...",
+   "jawaban": [
+    "pohon beringin",
+    "beringin"
+   ],
+   "pembahasan": "Pohon beringin."
+  },
+  {
+   "tipe": "isian",
+   "q": "Rumusan sila kelima Pancasila adalah ...",
+   "jawaban": [
+    "Keadilan sosial bagi seluruh rakyat Indonesia",
+    "keadilan sosial"
+   ],
+   "pembahasan": "Keadilan sosial."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kewajiban siswa ketika berada di sekolah antara lain ...",
+   "jawaban": [
+    "belajar tekun",
+    "belajar dengan tekun",
+    "belajar"
+   ],
+   "pembahasan": "Belajar tekun."
+  }
+ ]
+}

@@ -51,6 +51,9 @@ function handleRequest(e) {
       // === Remidi & Pengayaan (v2 / v3) ===
       case "submitRemidi": out = handleSubmitRemidi(body || params); break;
       case "attemptsRemidi": out = handleGetAttemptsRemidi(params); break;
+      // === PR (Pekerjaan Rumah) — 5 paket ===
+      case "submitPR": out = handleSubmitPR(body || params); break;
+      case "attemptsPR": out = handleGetAttemptsPR(params); break;
       case "ping": out = { ok: true, msg: "pong", time: new Date().toISOString() }; break;
       default: out = { ok: false, error: "action tidak dikenal: " + action };
     }
@@ -126,8 +129,9 @@ function setup() {
 
   // Buat juga sheet Remidi & Pengayaan (v2/v3) — sekali jalan
   setupRemidi();
+  setupPR();
 
-  return "Setup selesai. Sheet dibuat: Setup, Hasil, PerSiswa, Ranking, Detail, Remidi_Hasil, Remidi_Rekap_v2, Remidi_Rekap_v3.";
+  return "Setup selesai. Sheet dibuat: Setup, Hasil, PerSiswa, Ranking, Detail, Remidi_Hasil, Remidi_Rekap_v2, Remidi_Rekap_v3, PR_Hasil, PR_Rekap.";
 }
 
 // ====== HANDLER: SUBMIT ======
@@ -349,6 +353,7 @@ function onOpen() {
     .createMenu("Kuis SAS 1")
     .addItem("Setup Sheet", "setup")
     .addItem("Setup Sheet Remidi/Pengayaan (v2/v3)", "setupRemidi")
+    .addItem("Setup Sheet PR (5 paket)", "setupPR")
     .addItem("Refresh Ranking (semua mapel)", "refreshAllRanking")
     .addItem("Reset Hasil (HATI-HATI!)", "resetAll")
     .addToUi();
@@ -360,14 +365,14 @@ function refreshAllRanking() {
 }
 
 function resetAll() {
-  ["Hasil","PerSiswa","Ranking","Detail","Remidi_Hasil","Remidi_Rekap_v2","Remidi_Rekap_v3"].forEach(function(n){
+  ["Hasil","PerSiswa","Ranking","Detail","Remidi_Hasil","Remidi_Rekap_v2","Remidi_Rekap_v3","PR_Hasil","PR_Rekap"].forEach(function(n){
     var s = ss().getSheetByName(n);
     if (s) {
       var last = s.getLastRow();
       if (last>1) s.getRange(2,1,last-1,s.getLastColumn()).clearContent();
     }
   });
-  return "Data hasil/peringkat (termasuk Remidi & Pengayaan v2/v3) direset. Sheet Setup tidak diubah.";
+  return "Data hasil/peringkat (termasuk Remidi & Pengayaan v2/v3 dan PR) direset. Sheet Setup tidak diubah.";
 }
 
 // ============================================================
@@ -535,6 +540,167 @@ function handleGetAttemptsRemidi(params) {
             best_score: parseFloat(data[i][cSkor])||0
           };
         });
+      });
+      break;
+    }
+  }
+  return { ok:true, attempts: out };
+}
+
+// ============================================================
+// === PR (PEKERJAAN RUMAH) — 5 PAKET (PR1..PR5) ===
+// Tambahan untuk pr1.html .. pr5.html
+//
+// Sheet yang dibuat (via setupPR() atau setup()):
+//   PR_Hasil   — log mentah tiap submit (audit)
+//   PR_Rekap   — 1 baris/siswa, kolom: Nama,Kelas,Absen,KunciUnik,
+//                PR1_Matematika_skor, PR1_Matematika_attempt, ..., PR5_<mapel>_attempt,
+//                Total_Skor, Total_Attempt
+//
+// Kunci unik siswa: nama|kelas|absen (sama seperti kuis lama).
+// ============================================================
+
+var PR_PAKET = ["PR1","PR2","PR3","PR4","PR5"];
+var PR_MAPEL = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila"];
+
+function setupPR() {
+  var s = ss();
+
+  // ---- PR_Hasil (log mentah) ----
+  var hsl = s.getSheetByName("PR_Hasil") || s.insertSheet("PR_Hasil");
+  hsl.clear();
+  var heads = ["Timestamp","Paket","Nama","Kelas","Absen","Mapel","Attempt",
+               "Skor(0-100)","PG_benar","PG_total","Isian_benar","Isian_total",
+               "Durasi(detik)","KunciUnik"];
+  hsl.getRange(1,1,1,heads.length).setValues([heads]);
+  hsl.getRange(1,1,1,heads.length).setFontWeight("bold").setBackground("#dbeafe");
+  hsl.setFrozenRows(1);
+
+  // ---- PR_Rekap (1 baris/siswa, kolom per paket-mapel) ----
+  var per = s.getSheetByName("PR_Rekap") || s.insertSheet("PR_Rekap");
+  per.clear();
+  var ph = ["Nama","Kelas","Absen","KunciUnik"];
+  PR_PAKET.forEach(function(pk){
+    PR_MAPEL.forEach(function(m){
+      ph.push(pk+"_"+m+"_skor");
+      ph.push(pk+"_"+m+"_attempt");
+    });
+  });
+  ph.push("Total_Skor");
+  ph.push("Total_Attempt");
+  per.getRange(1,1,1,ph.length).setValues([ph]);
+  per.getRange(1,1,1,ph.length).setFontWeight("bold").setBackground("#dcfce7");
+  per.setFrozenRows(1);
+
+  return "Setup PR selesai. Sheet dibuat: PR_Hasil, PR_Rekap.";
+}
+
+function handleSubmitPR(d) {
+  var nama = String(d.nama||"").trim();
+  var kelas = String(d.kelas||"").trim();
+  var absen = parseInt(d.absen,10);
+  var mapel = String(d.mapel||"").trim();
+  var paket = String(d.paket||"").trim();
+  var attempt = parseInt(d.attempt,10);
+  var skor = parseFloat(d.skor);
+  if (!nama || !kelas || !absen || !mapel || !paket || !attempt || isNaN(skor)) {
+    return { ok:false, error:"Data tidak lengkap (nama, kelas, absen, mapel, paket, attempt, skor wajib)." };
+  }
+  if (PR_MAPEL.indexOf(mapel) < 0) return { ok:false, error:"Mapel tidak dikenal: " + mapel };
+  if (PR_PAKET.indexOf(paket) < 0) return { ok:false, error:"Paket tidak dikenal: " + paket };
+  if (attempt > CONFIG.MAX_ATTEMPTS) return { ok:false, error:"Kesempatan sudah habis untuk " + mapel + " (" + paket + ")" };
+  var now = new Date();
+  var key = nama.toLowerCase() + "|" + kelas.toLowerCase() + "|" + absen;
+  var kode = paket + "_" + mapel;
+
+  // 1) log ke PR_Hasil
+  var hsl = sheet("PR_Hasil");
+  hsl.appendRow([now, paket, nama, kelas, absen, mapel, attempt, skor,
+    d.pg||0, d.totalPG||0, d.isian||0, d.totalIs||0, d.durasi||0, key]);
+
+  // 2) update PR_Rekap
+  var per = sheet("PR_Rekap");
+  var data = per.getDataRange().getValues();
+  var rowIdx = -1;
+  for (var i=1;i<data.length;i++){
+    if (String(data[i][3])===key){ rowIdx=i+1; break; }
+  }
+  var header = data[0];
+  var colMap = {};
+  header.forEach(function(h,i){ colMap[h]=i+1; });
+  if (rowIdx<0){
+    var row = [nama,kelas,absen,key];
+    PR_PAKET.forEach(function(pk){
+      PR_MAPEL.forEach(function(m){
+        row.push(0); row.push(0); // skor, attempt
+      });
+    });
+    row.push(0); row.push(0); // total
+    per.appendRow(row);
+    rowIdx = per.getLastRow();
+    data = per.getDataRange().getValues();
+    header = data[0];
+    colMap = {};
+    header.forEach(function(h,i){ colMap[h]=i+1; });
+  }
+  var cSkor = colMap[kode + "_skor"];
+  var cAtt = colMap[kode + "_attempt"];
+  var curSkor = parseFloat(per.getRange(rowIdx, cSkor).getValue())||0;
+  var curAtt = parseInt(per.getRange(rowIdx, cAtt).getValue(),10)||0;
+  var newSkor = Math.max(curSkor, skor);
+  var newAtt = Math.min(CONFIG.MAX_ATTEMPTS, Math.max(curAtt, attempt));
+  per.getRange(rowIdx, cSkor).setValue(newSkor);
+  per.getRange(rowIdx, cAtt).setValue(newAtt);
+  // total skor & total attempt
+  var totalSkor=0, totalAtt=0;
+  PR_PAKET.forEach(function(pk){
+    PR_MAPEL.forEach(function(m){
+      var kk = pk+"_"+m;
+      totalSkor += parseFloat(per.getRange(rowIdx, colMap[kk+"_skor"]).getValue())||0;
+      totalAtt += parseInt(per.getRange(rowIdx, colMap[kk+"_attempt"]).getValue(),10)||0;
+    });
+  });
+  per.getRange(rowIdx, colMap["Total_Skor"]).setValue(totalSkor);
+  per.getRange(rowIdx, colMap["Total_Attempt"]).setValue(totalAtt);
+  per.getRange(rowIdx,1,1,header.length).setFontWeight("normal");
+  sortPRRekap();
+
+  return { ok:true, paket:paket, mapel:mapel, attempt:attempt,
+    skor:skor, best_score:newSkor };
+}
+
+function sortPRRekap() {
+  var per = sheet("PR_Rekap");
+  var last = per.getLastRow();
+  if (last < 2) return;
+  var range = per.getRange(2,1,last-1,per.getLastColumn());
+  range.sort({column: per.getLastColumn()-1, ascending: false}); // Total_Skor desc
+}
+
+function handleGetAttemptsPR(params) {
+  var nama = String(params.nama||"").trim();
+  var kelas = String(params.kelas||"").trim();
+  var absen = parseInt(params.absen,10);
+  var paket = String(params.paket||"").trim();
+  if (!nama||!kelas||!absen) return { ok:false, error:"nama,kelas,absen wajib" };
+  if (PR_PAKET.indexOf(paket) < 0) return { ok:false, error:"paket tidak dikenal: " + paket };
+  var key = nama.toLowerCase()+"|"+kelas.toLowerCase()+"|"+absen;
+  var per;
+  try { per = sheet("PR_Rekap"); } catch(e){ return {ok:false,error:"Sheet PR belum dibuat. Jalankan setupPR() di Apps Script."}; }
+  var data = per.getDataRange().getValues();
+  var header = data[0];
+  var out = {};
+  PR_MAPEL.forEach(function(m){ out[m] = { count:0, best_score:0 }; });
+  for (var i=1;i<data.length;i++){
+    if (String(data[i][3])===key){
+      PR_MAPEL.forEach(function(m){
+        var kode = paket+"_"+m;
+        var cSkor = header.indexOf(kode+"_skor");
+        var cAtt = header.indexOf(kode+"_attempt");
+        out[m] = {
+          count: parseInt(data[i][cAtt],10)||0,
+          best_score: parseFloat(data[i][cSkor])||0
+        };
       });
       break;
     }

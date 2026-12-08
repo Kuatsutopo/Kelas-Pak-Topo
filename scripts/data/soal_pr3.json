@@ -1,0 +1,356 @@
+{
+ "Matematika": [
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 624 + 318 = ...",
+   "opsi": [
+    "932",
+    "942",
+    "842",
+    "952"
+   ],
+   "jawaban": 1,
+   "pembahasan": "624+318 → 942."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 600 − 274 = ...",
+   "opsi": [
+    "316",
+    "326",
+    "336",
+    "426"
+   ],
+   "jawaban": 1,
+   "pembahasan": "600−274 = 326."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 72 × 16 = ...",
+   "opsi": [
+    "1162",
+    "1152",
+    "1052",
+    "1142"
+   ],
+   "jawaban": 1,
+   "pembahasan": "72×16 = 1152."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 588 ÷ 6 = ...",
+   "opsi": [
+    "98",
+    "96",
+    "108",
+    "88"
+   ],
+   "jawaban": 0,
+   "pembahasan": "588÷6 = 98."
+  },
+  {
+   "tipe": "pg",
+   "q": "KPK dari 9 dan 12 adalah ...",
+   "opsi": [
+    "108",
+    "24",
+    "18",
+    "36"
+   ],
+   "jawaban": 3,
+   "pembahasan": "KPK 9 & 12 = 36."
+  },
+  {
+   "tipe": "isian",
+   "q": "FPB dari 30 dan 45 adalah ...",
+   "jawaban": [
+    "15"
+   ],
+   "pembahasan": "FPB 30 & 45 = 15."
+  },
+  {
+   "tipe": "isian",
+   "q": "Hasil dari 1/6 + 2/6 = ... (bentuk paling sederhana)",
+   "jawaban": [
+    "1/2",
+    "3/6",
+    "3/6 = 1/2"
+   ],
+   "pembahasan": "1/6+2/6 = 3/6 = 1/2."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pola bilangan 11, 22, 33, 44, ... suku berikutnya adalah ...",
+   "jawaban": [
+    "55"
+   ],
+   "pembahasan": "Bertambah 11. 44+11=55."
+  }
+ ],
+ "Bahasa Indonesia": [
+  {
+   "tipe": "pg",
+   "q": "Sinonim dari kata \"pintar\" adalah ...",
+   "opsi": [
+    "malas",
+    "cerdas",
+    "lelah",
+    "bodoh"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Pintar ≈ cerdas."
+  },
+  {
+   "tipe": "pg",
+   "q": "Antonim dari kata \"murah\" adalah ...",
+   "opsi": [
+    "lunas",
+    "gratis",
+    "laku",
+    "mahal"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Lawan murah = mahal."
+  },
+  {
+   "tipe": "pg",
+   "q": "Tanda baca yang mengakhiri kalimat perintah adalah ...",
+   "opsi": [
+    "seru (!)",
+    "koma (,)",
+    "titik (.)",
+    "tanya (?)"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Kalimat perintah diakhiri (!)."
+  },
+  {
+   "tipe": "pg",
+   "q": "Bagian awal cerita yang memperkenalkan tokoh dan latar disebut ...",
+   "opsi": [
+    "resolusi",
+    "klimaks",
+    "komplikasi",
+    "orientasi"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Orientasi."
+  },
+  {
+   "tipe": "pg",
+   "q": "Paragraf yang letak ide pokoknya di kalimat terakhir disebut paragraf ...",
+   "opsi": [
+    "naratif",
+    "campuran",
+    "induktif",
+    "deduktif"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Induktif: ide pokok di akhir."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sinonim dari kata \"besar\" adalah ...",
+   "jawaban": [
+    "raksasa",
+    "luas",
+    "agung",
+    "raksasa/luas"
+   ],
+   "pembahasan": "Besar ≈ raksasa."
+  },
+  {
+   "tipe": "isian",
+   "q": "Antonim dari kata \"panjang\" adalah ...",
+   "jawaban": [
+    "pendek"
+   ],
+   "pembahasan": "Lawan panjang = pendek."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kalimat yang menyuruh atau memerintah sesuatu disebut kalimat ...",
+   "jawaban": [
+    "perintah",
+    "perintah/imperatif"
+   ],
+   "pembahasan": "Kalimat perintah."
+  }
+ ],
+ "IPAS": [
+  {
+   "tipe": "pg",
+   "q": "Energi yang membuat kincir angin berputar adalah energi ...",
+   "opsi": [
+    "cahaya",
+    "panas",
+    "listrik",
+    "gerak (angin)"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Angin menggerakkan kincir."
+  },
+  {
+   "tipe": "pg",
+   "q": "Perubahan wujud air saat mendidih adalah dari ...",
+   "opsi": [
+    "padat ke cair",
+    "cair ke padat",
+    "cair ke gas",
+    "gas ke cair"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Cair → gas."
+  },
+  {
+   "tipe": "pg",
+   "q": "Zat hijau pada daun yang berperan dalam fotosintesis disebut ...",
+   "opsi": [
+    "oksigen",
+    "klorofil",
+    "protein",
+    "karbohidrat"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Klorofil."
+  },
+  {
+   "tipe": "pg",
+   "q": "Energi listrik diubah menjadi energi bunyi oleh ...",
+   "opsi": [
+    "kipas",
+    "pengeras suara",
+    "lampu",
+    "setrika"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Pengeras suara: listrik → bunyi."
+  },
+  {
+   "tipe": "pg",
+   "q": "Suara tidak bisa merambat jika melalui ...",
+   "opsi": [
+    "udara",
+    "ruang hampa",
+    "besi",
+    "air"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Bunyi butuh perantara; tak lewat hampa."
+  },
+  {
+   "tipe": "isian",
+   "q": "Lampu senter memperoleh energi dari ...",
+   "jawaban": [
+    "baterai"
+   ],
+   "pembahasan": "Baterai."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kincir air di air terjun berputar karena energi ...",
+   "jawaban": [
+    "gerak",
+    "gerak/kinetik"
+   ],
+   "pembahasan": "Energi gerak."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pohon bakau memiliki akar ... karena tanahnya berlumpur.",
+   "jawaban": [
+    "napas",
+    "napas/pernafasan"
+   ],
+   "pembahasan": "Akar napas."
+  }
+ ],
+ "Pendidikan Pancasila": [
+  {
+   "tipe": "pg",
+   "q": "Lambang sila ke-5 Pancasila adalah ...",
+   "opsi": [
+    "rantai",
+    "pohon beringin",
+    "bintang",
+    "padi dan kapas"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Sila ke-5: padi & kapas."
+  },
+  {
+   "tipe": "pg",
+   "q": "Rumusan sila ketiga Pancasila adalah ...",
+   "opsi": [
+    "Keadilan sosial",
+    "Ketuhanan Yang Maha Esa",
+    "Persatuan Indonesia",
+    "Kemanusiaan yang adil"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Sila ke-3."
+  },
+  {
+   "tipe": "pg",
+   "q": "Simbol rantai pada Pancasila mewakili sila ke-...",
+   "opsi": [
+    "5",
+    "2",
+    "1",
+    "3"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Rantai = sila ke-2."
+  },
+  {
+   "tipe": "pg",
+   "q": "Sikap toleransi terhadap teman berbeda agama mencerminkan sila ke-...",
+   "opsi": [
+    "1",
+    "4",
+    "2",
+    "5"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Toleransi = sila ke-1."
+  },
+  {
+   "tipe": "pg",
+   "q": "Semangat gotong royong dan musyawarah mencerminkan sila ke-...",
+   "opsi": [
+    "4",
+    "2",
+    "5",
+    "1"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Gotong royong = sila ke-4."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sila keempat Pancasila dilambangkan dengan ...",
+   "jawaban": [
+    "kepala banteng",
+    "banteng"
+   ],
+   "pembahasan": "Kepala banteng."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sila pertama Pancasila berbunyi \"... Yang Maha Esa\".",
+   "jawaban": [
+    "Ketuhanan",
+    "ketuhanan yang maha esa"
+   ],
+   "pembahasan": "Ketuhanan Yang Maha Esa."
+  },
+  {
+   "tipe": "isian",
+   "q": "Landasan negara Indonesia adalah ...",
+   "jawaban": [
+    "Pancasila"
+   ],
+   "pembahasan": "Pancasila."
+  }
+ ]
+}
