@@ -5,6 +5,7 @@ Folder ini berisi backend untuk aplikasi kuis yang berfungsi:
 - Menghitung peringkat real-time per mata pelajaran
 - Membatasi kesempatan mengerjakan (maksimal 2 kali per mapel)
 - Menyinkronkan kesempatan antar perangkat (siswa ganti HP tetap terbatas 2x)
+- **[BARU] Mencatat nilai Remidi & Pengayaan v2/v3 ke tab terpisah** (siswa hanya melihat nilai, tanpa kunci/pembahasan)
 
 ## Isi folder
 
@@ -76,11 +77,31 @@ Jika muncul JSON seperti `{"ok":true,"msg":"pong","time":"..."}` berarti backend
 | **Ranking** | Top 10 per mapel (snapshot, diupdate tiap submit) | Lihat peringkat |
 | **Detail** | JSON jawaban per soal (opsional, untuk analisis) | Analisis butir soal |
 
+### Sheet Remidi & Pengayaan (v2 / v3) — TAB BARU
+
+| Sheet | Isi | Kegunaan |
+|-------|-----|----------|
+| **Remidi_Hasil** | Log mentah tiap submit Remidi/Pengayaan (timestamp, versi, siswa, mapel, jenis, attempt, skor, PG/Isian benar-total, durasi) | Audit |
+| **Remidi_Rekap_v2** | 1 baris per siswa, kolom skor & attempt per (mapel × jenis) untuk versi v2 + total | **Rekap nilai Remidi/Pengayaan v2** |
+| **Remidi_Rekap_v3** | Sama seperti di atas, untuk versi v3 | **Rekap nilai Remidi/Pengayaan v3** |
+
+Kolom per mapel-jenis di `Remidi_Rekap_v2` / `Remidi_Rekap_v3`:
+`Matematika_Remidian_skor`, `Matematika_Remidian_attempt`, `Matematika_Pengayaan_skor`, `Matematika_Pengayaan_attempt`, … (4 mapel × 2 jenis × 2 kolom = 16 kolom) + `Total_Skor` + `Total_Attempt`.
+
+**Cara pakai:**
+1. Buka Apps Script (project lama yang sama — tidak perlu buat baru).
+2. Buka file `Code.gs`, **timpa seluruh isinya** dengan `Code.gs` baru di folder ini (sudah mencakup kode lama + fungsi Remidi). URL Web app TIDAK berubah.
+3. Klik **Run** pada fungsi `setup()` (atau menu **Kuis SAS 1 → Setup Sheet** di Spreadsheet). Sheet `Remidi_Hasil`, `Remidi_Rekap_v2`, `Remidi_Rekap_v3` otomatis dibuat.
+4. Tidak perlu deploy ulang — URL backend tetap sama, langsung dipakai `kuis_remidi_pengayaan_v2.html` & `kuis_remidi_pengayaan_v3.html`.
+
+> ⚠️ Jika kamu sudah memakai backend lama dan tidak ingin mengganggu data kuis utama: cukup jalankan **menu Kuis SAS 1 → Setup Sheet Remidi/Pengayaan (v2/v3)** — hanya membuat 3 sheet baru tanpa mengubah sheet lama.
+
 ## Menu tambahan di Spreadsheet
 Buka Spreadsheet → menu **Kuis SAS 1** muncul di atas:
-- **Setup Sheet** — buat ulang sheet (jika sheet belum ada)
-- **Refresh Ranking (semua mapel)** — hitung ulang peringkat semua mapel
-- **Reset Hasil (HATI-HATI!)** — hapus semua data hasil/peringkat (sheet Setup tetap)
+- **Setup Sheet** — buat ulang sheet kuis utama (jika sheet belum ada)
+- **Setup Sheet Remidi/Pengayaan (v2/v3)** — buat 3 sheet baru: Remidi_Hasil, Remidi_Rekap_v2, Remidi_Rekap_v3
+- **Refresh Ranking (semua mapel)** — hitung ulang peringkat semua mapel (kuis utama)
+- **Reset Hasil (HATI-HATI!)** — hapus semua data hasil/peringkat termasuk Remidi v2/v3 (sheet Setup tetap)
 
 ## Mencegah siswa curang / mengulang tanpa batas
 - Backend membatasi **maks 2 kesempatan** per mapel per siswa (berdasarkan nama+kelas+absen).

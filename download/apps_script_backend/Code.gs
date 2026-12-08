@@ -48,6 +48,9 @@ function handleRequest(e) {
       case "submit": out = handleSubmit(body || params); break;
       case "attempts": out = handleGetAttempts(params); break;
       case "ranking": out = handleRanking(params); break;
+      // === Remidi & Pengayaan (v2 / v3) ===
+      case "submitRemidi": out = handleSubmitRemidi(body || params); break;
+      case "attemptsRemidi": out = handleGetAttemptsRemidi(params); break;
       case "ping": out = { ok: true, msg: "pong", time: new Date().toISOString() }; break;
       default: out = { ok: false, error: "action tidak dikenal: " + action };
     }
@@ -121,7 +124,10 @@ function setup() {
   det.getRange(1,1,1,4).setFontWeight("bold").setBackground("#ede9fe");
   det.setFrozenRows(1);
 
-  return "Setup selesai. Sheet dibuat: Setup, Hasil, PerSiswa, Ranking, Detail.";
+  // Buat juga sheet Remidi & Pengayaan (v2/v3) — sekali jalan
+  setupRemidi();
+
+  return "Setup selesai. Sheet dibuat: Setup, Hasil, PerSiswa, Ranking, Detail, Remidi_Hasil, Remidi_Rekap_v2, Remidi_Rekap_v3.";
 }
 
 // ====== HANDLER: SUBMIT ======
@@ -342,6 +348,7 @@ function onOpen() {
   SpreadsheetApp.getUi()
     .createMenu("Kuis SAS 1")
     .addItem("Setup Sheet", "setup")
+    .addItem("Setup Sheet Remidi/Pengayaan (v2/v3)", "setupRemidi")
     .addItem("Refresh Ranking (semua mapel)", "refreshAllRanking")
     .addItem("Reset Hasil (HATI-HATI!)", "resetAll")
     .addToUi();
@@ -353,12 +360,184 @@ function refreshAllRanking() {
 }
 
 function resetAll() {
-  ["Hasil","PerSiswa","Ranking","Detail"].forEach(function(n){
+  ["Hasil","PerSiswa","Ranking","Detail","Remidi_Hasil","Remidi_Rekap_v2","Remidi_Rekap_v3"].forEach(function(n){
     var s = ss().getSheetByName(n);
     if (s) {
       var last = s.getLastRow();
       if (last>1) s.getRange(2,1,last-1,s.getLastColumn()).clearContent();
     }
   });
-  return "Data hasil/peringkat direset. Sheet Setup tidak diubah.";
+  return "Data hasil/peringkat (termasuk Remidi & Pengayaan v2/v3) direset. Sheet Setup tidak diubah.";
+}
+
+// ============================================================
+// === REMIDI & PENGAYAAN (v2 / v3) ===
+// Tambahan untuk kuis_remidi_pengayaan_v2.html / _v3.html
+//
+// Sheet yang dibuat (dijalankan via setupRemidi() atau setup()):
+//   Remidi_Hasil    — log mentah tiap submit (audit)
+//   Remidi_Rekap_v2 — 1 baris/siswa, kolom skor & attempt per mapel-jenis (v2)
+//   Remidi_Rekap_v3 — 1 baris/siswa, kolom skor & attempt per mapel-jenis (v3)
+//
+// Kunci unik siswa: nama|kelas|absen (sama seperti kuis lama).
+// ============================================================
+
+var REMIDI_MAPEL = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila"];
+var REMIDI_JENIS = ["Remidian","Pengayaan"];
+var REMIDI_VERSI = ["v2","v3"];
+
+function setupRemidi() {
+  var s = ss();
+
+  // ---- Remidi_Hasil (log mentah) ----
+  var hsl = s.getSheetByName("Remidi_Hasil") || s.insertSheet("Remidi_Hasil");
+  hsl.clear();
+  var heads = ["Timestamp","Versi","Nama","Kelas","Absen","Mapel","Jenis","Attempt",
+               "Skor(0-100)","PG_benar","PG_total","Isian_benar","Isian_total",
+               "Durasi(detik)","KunciUnik"];
+  hsl.getRange(1,1,1,heads.length).setValues([heads]);
+  hsl.getRange(1,1,1,heads.length).setFontWeight("bold").setBackground("#dbeafe");
+  hsl.setFrozenRows(1);
+
+  // ---- Remidi_Rekap_v2 & v3 ----
+  REMIDI_VERSI.forEach(function(ver){
+    var nm = "Remidi_Rekap_" + ver;
+    var per = s.getSheetByName(nm) || s.insertSheet(nm);
+    per.clear();
+    var ph = ["Nama","Kelas","Absen","KunciUnik"];
+    REMIDI_MAPEL.forEach(function(m){
+      REMIDI_JENIS.forEach(function(j){
+        ph.push(m+"_"+j+"_skor");
+        ph.push(m+"_"+j+"_attempt");
+      });
+    });
+    ph.push("Total_Skor");
+    ph.push("Total_Attempt");
+    per.getRange(1,1,1,ph.length).setValues([ph]);
+    per.getRange(1,1,1,ph.length).setFontWeight("bold").setBackground("#dcfce7");
+    per.setFrozenRows(1);
+  });
+
+  return "Setup Remidi selesai. Sheet dibuat: Remidi_Hasil, Remidi_Rekap_v2, Remidi_Rekap_v3.";
+}
+
+function handleSubmitRemidi(d) {
+  var nama = String(d.nama||"").trim();
+  var kelas = String(d.kelas||"").trim();
+  var absen = parseInt(d.absen,10);
+  var mapel = String(d.mapel||"").trim();
+  var jenis = String(d.jenis||"").trim();
+  var versi = String(d.versi||"").trim();
+  var attempt = parseInt(d.attempt,10);
+  var skor = parseFloat(d.skor);
+  if (!nama || !kelas || !absen || !mapel || !jenis || !versi || !attempt || isNaN(skor)) {
+    return { ok:false, error:"Data tidak lengkap (nama, kelas, absen, mapel, jenis, versi, attempt, skor wajib)." };
+  }
+  if (REMIDI_MAPEL.indexOf(mapel) < 0) return { ok:false, error:"Mapel tidak dikenal: " + mapel };
+  if (REMIDI_JENIS.indexOf(jenis) < 0) return { ok:false, error:"Jenis tidak dikenal: " + jenis };
+  if (REMIDI_VERSI.indexOf(versi) < 0) return { ok:false, error:"Versi tidak dikenal: " + versi };
+  if (attempt > CONFIG.MAX_ATTEMPTS) return { ok:false, error:"Kesempatan sudah habis untuk " + mapel + " (" + jenis + ")" };
+  var now = new Date();
+  var key = nama.toLowerCase() + "|" + kelas.toLowerCase() + "|" + absen;
+  var kode = mapel + "_" + jenis;
+
+  // 1) log ke Remidi_Hasil
+  var hsl = sheet("Remidi_Hasil");
+  hsl.appendRow([now, versi, nama, kelas, absen, mapel, jenis, attempt, skor,
+    d.pg||0, d.totalPG||0, d.isian||0, d.totalIs||0, d.durasi||0, key]);
+
+  // 2) update Remidi_Rekap_<versi>
+  var per = sheet("Remidi_Rekap_" + versi);
+  var data = per.getDataRange().getValues();
+  var rowIdx = -1;
+  for (var i=1;i<data.length;i++){
+    if (String(data[i][3])===key){ rowIdx=i+1; break; }
+  }
+  var header = data[0];
+  var colMap = {};
+  header.forEach(function(h,i){ colMap[h]=i+1; });
+  if (rowIdx<0){
+    var row = [nama,kelas,absen,key];
+    REMIDI_MAPEL.forEach(function(m){
+      REMIDI_JENIS.forEach(function(j){
+        row.push(0); row.push(0); // skor, attempt
+      });
+    });
+    row.push(0); row.push(0); // total
+    per.appendRow(row);
+    rowIdx = per.getLastRow();
+    data = per.getDataRange().getValues();
+    header = data[0];
+    colMap = {};
+    header.forEach(function(h,i){ colMap[h]=i+1; });
+  }
+  var cSkor = colMap[kode + "_skor"];
+  var cAtt = colMap[kode + "_attempt"];
+  var curSkor = parseFloat(per.getRange(rowIdx, cSkor).getValue())||0;
+  var curAtt = parseInt(per.getRange(rowIdx, cAtt).getValue(),10)||0;
+  var newSkor = Math.max(curSkor, skor);
+  var newAtt = Math.min(CONFIG.MAX_ATTEMPTS, Math.max(curAtt, attempt));
+  per.getRange(rowIdx, cSkor).setValue(newSkor);
+  per.getRange(rowIdx, cAtt).setValue(newAtt);
+  // total skor & total attempt
+  var totalSkor=0, totalAtt=0;
+  REMIDI_MAPEL.forEach(function(m){
+    REMIDI_JENIS.forEach(function(j){
+      var kk = m+"_"+j;
+      totalSkor += parseFloat(per.getRange(rowIdx, colMap[kk+"_skor"]).getValue())||0;
+      totalAtt += parseInt(per.getRange(rowIdx, colMap[kk+"_attempt"]).getValue(),10)||0;
+    });
+  });
+  per.getRange(rowIdx, colMap["Total_Skor"]).setValue(totalSkor);
+  per.getRange(rowIdx, colMap["Total_Attempt"]).setValue(totalAtt);
+  per.getRange(rowIdx,1,1,header.length).setFontWeight("normal");
+  sortRemidiRekap(versi);
+
+  return { ok:true, versi:versi, mapel:mapel, jenis:jenis, attempt:attempt,
+    skor:skor, best_score:newSkor };
+}
+
+function sortRemidiRekap(versi) {
+  var per = sheet("Remidi_Rekap_" + versi);
+  var last = per.getLastRow();
+  if (last < 2) return;
+  var range = per.getRange(2,1,last-1,per.getLastColumn());
+  range.sort({column: per.getLastColumn()-1, ascending: false}); // Total_Skor desc (kolol ke-2 dari akhir)
+}
+
+function handleGetAttemptsRemidi(params) {
+  var nama = String(params.nama||"").trim();
+  var kelas = String(params.kelas||"").trim();
+  var absen = parseInt(params.absen,10);
+  var versi = String(params.versi||"").trim();
+  if (!nama||!kelas||!absen) return { ok:false, error:"nama,kelas,absen wajib" };
+  if (REMIDI_VERSI.indexOf(versi) < 0) return { ok:false, error:"versi tidak dikenal: " + versi };
+  var key = nama.toLowerCase()+"|"+kelas.toLowerCase()+"|"+absen;
+  var per;
+  try { per = sheet("Remidi_Rekap_" + versi); } catch(e){ return {ok:false,error:"Sheet Remidi belum dibuat. Jalankan setupRemidi() di Apps Script."}; }
+  var data = per.getDataRange().getValues();
+  var header = data[0];
+  var out = {};
+  REMIDI_MAPEL.forEach(function(m){
+    REMIDI_JENIS.forEach(function(j){
+      out[m+"|"+j] = { count:0, best_score:0 };
+    });
+  });
+  for (var i=1;i<data.length;i++){
+    if (String(data[i][3])===key){
+      REMIDI_MAPEL.forEach(function(m){
+        REMIDI_JENIS.forEach(function(j){
+          var kode = m+"_"+j;
+          var cSkor = header.indexOf(kode+"_skor");
+          var cAtt = header.indexOf(kode+"_attempt");
+          out[m+"|"+j] = {
+            count: parseInt(data[i][cAtt],10)||0,
+            best_score: parseFloat(data[i][cSkor])||0
+          };
+        });
+      });
+      break;
+    }
+  }
+  return { ok:true, attempts: out };
 }
