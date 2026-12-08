@@ -1,0 +1,251 @@
+# Sistem Manajemen Kelas 5 Pak Topo
+
+Aplikasi web Full-Stack untuk mengelola administrasi kelas, kegiatan siswa, dan materi pembelajaran. Dibangun dengan Next.js 15, TypeScript, dan Prisma.
+
+## 🚀 Fitur Utama
+
+### Portal Publik (Siswa & Wali Murid)
+- **Pencarian Dokumen**: Cari cepat administrasi, materi, dan kegiatan
+- **Tampilan Kategori**: Terorganisir dalam tab (Semua, Administrasi, Materi, Kegiatan)
+- **Galeri Kegiatan**: Lihat foto dan dokumentasi kegiatan kelas
+- **Download Materi**: Akses bank soal, PR, dan modul pembelajaran
+- **Integrasi Google Sheets**: Data real-time dari Google Sheets
+
+### Panel Admin (Pak Topo)
+- **Dashboard Overview**: Statistik lengkap (total dokumen, kegiatan, unduhan)
+- **Manajemen Administrasi**: CRUD dokumen administrasi (Jadwal, Absensi, Perangkat Ajar)
+- **Manajemen Kegiatan**: Tambah/edit/hapus kegiatan dengan foto dan video
+- **Manajemen Download**: Kelola materi pembelajaran dengan tracking unduhan
+- **Responsive Design**: Optimal di desktop dan mobile
+
+## 🛠 Teknologi
+
+- **Frontend**: Next.js 15 dengan App Router
+- **Styling**: Tailwind CSS + shadcn/ui components
+- **Database**: SQLite dengan Prisma ORM
+- **Language**: TypeScript 5
+- **Icons**: Lucide React
+- **State Management**: React Hooks
+
+## 📱 UI/UX Design
+
+- **Tema Warna**: Teal (biru kehijauan) sebagai aksen, putih sebagai background
+- **Layout**: Mobile-first dengan desain berbasis kartu
+- **Responsif**: Optimal di semua ukuran layar
+- **Komponen**: shadcn/ui dengan konsistensi visual
+- **Animasi**: Transisi halus dan hover effects
+
+## 📊 Struktur Database
+
+### Administrasi
+- `namaDokumen`: Nama dokumen (Jadwal, ATP, dll)
+- `kategori`: Kategori folder (Jadwal, Absensi, Perangkat Ajar)
+- `linkDrive`: Link Google Drive untuk akses dokumen
+- `tanggalUpdate`: Timestamp update terakhir
+
+### Kegiatan
+- `judul`: Judul kegiatan
+- `tanggal`: Tanggal pelaksanaan
+- `deskripsi`: Deskripsi singkat kegiatan
+- `urlFoto`: Link foto thumbnail (opsional)
+- `urlVideo`: Link video dokumentasi (opsional)
+
+### Download
+- `namaFile`: Nama file materi
+- `tipeFile`: Tipe file (PDF, DOC, dll)
+- `urlDownload`: Link untuk download
+- `jumlahDiunduh`: Counter tracking unduhan
+
+## 🔗 Integrasi Google Sheets
+
+Aplikasi mendukung integrasi dengan Google Sheets untuk update konten real-time:
+
+1. **Setup Google Sheets**:
+   - Buat Google Sheets publik dengan format CSV
+   - Kolom yang dibutuhkan: `Kategori`, `Judul`, `Link`, `Deskripsi`, `Gambar`
+   - Publish sebagai web (File > Share > Publish to web)
+
+2. **Konfigurasi**:
+   - Set environment variable `GOOGLE_SHEETS_URL`
+   - Atau ubah langsung di `/api/googlesheets/route.ts`
+
+3. **Format Data**:
+   ```
+   Kategori,Judul,Link,Deskripsi,Gambar
+   Administrasi,Jadwal Pelajaran,https://drive.google.com/...,Jadwal lengkap semester 1,
+   Materi,Bank Soal MTK,https://drive.google.com/...,Kumpulan soal latihan,
+   Kegiatan,17 Agustus,https://youtube.com/...,Dokumentasi kemerdekaan,https://img.com/...
+   ```
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js 18+
+- npm atau yarn
+
+### Installation
+
+1. **Clone repository**:
+   ```bash
+   git clone <repository-url>
+   cd sistem-manajemen-kelas
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Setup database**:
+   ```bash
+   npm run db:push
+   ```
+
+4. **Seed data (opsional)**:
+   ```bash
+   npx tsx seed-data.ts
+   ```
+
+5. **Start development server**:
+   ```bash
+   npm run dev
+   ```
+
+6. **Buka browser**:
+   ```
+   http://localhost:3000
+   ```
+
+## 📁 Struktur Proyek
+
+```
+├── src/
+│   ├── app/
+│   │   ├── api/              # API Routes
+│   │   │   ├── administrasi/ # CRUD administrasi
+│   │   │   ├── kegiatan/     # CRUD kegiatan
+│   │   │   ├── downloads/    # CRUD download
+│   │   │   ├── dashboard/    # Dashboard stats
+│   │   │   └── googlesheets/ # Google Sheets integration
+│   │   ├── page.tsx          # Halaman utama
+│   │   └── layout.tsx        # Root layout
+│   ├── components/
+│   │   ├── ui/               # shadcn/ui components
+│   │   └── GoogleSheetsComponent.tsx # Google Sheets integration
+│   └── lib/
+│       └── db.ts             # Prisma client
+├── prisma/
+│   └── schema.prisma         # Database schema
+├── public/                   # Static assets
+└── seed-data.ts             # Database seeding
+```
+
+## 🔧 API Endpoints
+
+### Administrasi
+- `GET /api/administrasi` - Get all administrasi
+- `POST /api/administrasi` - Create administrasi
+- `PUT /api/administrasi/[id]` - Update administrasi
+- `DELETE /api/administrasi/[id]` - Delete administrasi
+
+### Kegiatan
+- `GET /api/kegiatan` - Get all kegiatan
+- `POST /api/kegiatan` - Create kegiatan
+- `PUT /api/kegiatan/[id]` - Update kegiatan
+- `DELETE /api/kegiatan/[id]` - Delete kegiatan
+
+### Downloads
+- `GET /api/downloads` - Get all downloads
+- `POST /api/downloads` - Create download
+- `PUT /api/downloads/[id]` - Update download
+- `DELETE /api/downloads/[id]` - Delete download
+- `PATCH /api/downloads/[id]` - Increment download count
+
+### Dashboard
+- `GET /api/dashboard` - Get dashboard statistics
+
+### Google Sheets
+- `GET /api/googlesheets` - Get data from Google Sheets
+
+## 🎨 Customization
+
+### Mengubah Warna Tema
+Edit `tailwind.config.js` atau gunakan CSS variables:
+```css
+:root {
+  --primary: 14 116 144; /* teal-600 */
+  --primary-foreground: 255 255 255;
+}
+```
+
+### Menambah Kategori Baru
+1. Update database schema di `prisma/schema.prisma`
+2. Run `npm run db:push`
+3. Update UI components sesuai kebutuhan
+
+### Integrasi WhatsApp
+Nomor WhatsApp sudah di-set ke `6282137752709`. Untuk mengubah:
+- Edit di `src/app/page.tsx` line dengan link WhatsApp
+
+## 🚀 Production Deployment
+
+### Build
+```bash
+npm run build
+```
+
+### Environment Variables
+```env
+DATABASE_URL="file:./dev.db"
+GOOGLE_SHEETS_URL="https://docs.google.com/spreadsheets/d/e/[ID]/pub?output=csv"
+```
+
+### Platform Support
+- Vercel (recommended)
+- Netlify
+- Railway
+- DigitalOcean
+
+## 🤝 Contributing
+
+1. Fork repository
+2. Create feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit changes (`git commit -m 'Add amazing feature'`)
+4. Push to branch (`git push origin feature/amazing-feature`)
+5. Open Pull Request
+
+
+## 📝 Kuis Latihan (Statis HTML)
+
+Selain aplikasi Next.js, repo ini juga menyimpan **kuis latihan interaktif** sebagai file HTML statis di folder `public/`. File ini dilayankan langsung oleh Next.js tanpa perubahan kode, sehingga siswa dapat langsung mengaksesnya.
+
+### Kuis Tersedia
+| File | URL Produksi | Deskripsi |
+|------|--------------|-----------|
+| `public/kuis-sas1-kelas4.html` | https://kelas-pak-topo.vercel.app/kuis-sas1-kelas4.html | Kuis Latihan SAS 1 — Kelas 4 SD Negeri 1 Tinggarjaya |
+
+### Cara Mengakses
+- **Produksi**: buka `https://kelas-pak-topo.vercel.app/kuis-sas1-kelas4.html` di browser HP/PC siswa.
+- **Lokal (dev)**: jalankan `npm run dev` lalu buka `http://localhost:3000/kuis-sas1-kelas4.html`.
+- **Offline**: file HTML self-contained (tanpa build/dependency), bisa juga dibuka langsung dari file manager.
+
+### Menambahkan Kuis Baru
+1. Letakkan file `kuis-XXX.html` di folder `public/`.
+2. Commit & push — Vercel akan auto-deploy.
+3. Kuis baru tersedia di `https://kelas-pak-topo.vercel.app/kuis-XXX.html`.
+
+### Catatan Rekap Nilai
+Untuk mengaktifkan rekap nilai otomatis ke Google Spreadsheet, isi `BACKEND_URL` di dalam file kuis (lihat baris `BACKEND_URL: ""`) dengan URL Web App Google Apps Script. Lihat panduan terpisah `Panduan_Setup_Kuis.pdf`.
+
+## 📄 License
+
+MIT License - see LICENSE file for details
+
+## 📞 Support
+
+- **WhatsApp**: +62 821-3775-2709
+- **Email**: admin@kelas5paktopo.sch.id
+
+---
+
+*Dibuat dengan ❤️ untuk Kelas 5 Pak Topo - SDN 1 Tinggarjaya*# Kelas-5-Pak-Topo

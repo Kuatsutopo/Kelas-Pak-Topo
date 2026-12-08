@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruang Belajar Pak Topo — SD Negeri 1 Tinggarjaya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="/logo-sd-256.png">
+<link rel="apple-touch-icon" href="/logo-sd-512.png">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg-page:#faf9f6; --bg-surface:#ffffff; --bg-subtle:#f3f1ec;
+  --ink-primary:#18181b; --ink-secondary:#52525b; --ink-muted:#71717a;
+  --border:#e4e4e7; --brand-green:#0f5132; --brand-green-soft:#ecfdf5;
+  --brand-amber:#b45309; --brand-amber-soft:#fffbeb;
+  --radius-lg:20px; --radius-md:14px; --radius-sm:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg-page);color:var(--ink-primary);line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh}
+
+.topbar{position:sticky;top:0;z-index:20;background:rgba(250,249,246,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.topbar-inner{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink-primary)}
+.brand-mark{width:42px;height:42px;border-radius:11px;object-fit:contain;flex-shrink:0;background:var(--bg-subtle);border:1px solid var(--border)}
+.brand-text strong{display:block;font-size:.95rem;font-weight:700;line-height:1.2}
+.brand-text span{font-size:.78rem;color:var(--ink-muted)}
+.nav-links{display:flex;align-items:center;gap:20px}
+.nav-links a{text-decoration:none;color:var(--ink-secondary);font-size:.86rem;font-weight:600;transition:color .15s}
+.nav-links a:hover{color:var(--ink-primary)}
+
+.wrapper{max-width:1080px;margin:0 auto;padding:28px 24px 60px}
+
+.hero{background:var(--bg-surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px 32px;display:flex;align-items:center;gap:24px;margin-bottom:28px}
+.hero-logo{width:72px;height:72px;border-radius:16px;object-fit:contain;background:var(--bg-subtle);border:1px solid var(--border);flex-shrink:0}
+.hero-text{flex:1}
+.hero-text .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:600;color:var(--brand-green);background:var(--brand-green-soft);padding:5px 11px;border-radius:99px;margin-bottom:10px}
+.hero-text .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:#10b981}
+.hero-text h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.5rem,3vw,2.1rem);font-weight:700;line-height:1.2;letter-spacing:-.02em;margin-bottom:6px}
+.hero-text p{color:var(--ink-secondary);font-size:.95rem;max-width:56ch}
+.hero-cta{display:flex;gap:10px;flex-shrink:0}
+.btn-pill{display:inline-flex;align-items:center;gap:6px;font-size:.84rem;font-weight:600;padding:10px 16px;border-radius:99px;text-decoration:none;transition:all .15s;white-space:nowrap}
+.btn-pill.green{background:var(--brand-green);color:#fff}
+.btn-pill.green:hover{background:#0b3d26}
+.btn-pill.outline{background:#fff;border:1px solid var(--border);color:var(--ink-primary)}
+.btn-pill.outline:hover{border-color:#a1a1aa;background:var(--bg-subtle)}
+
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:18px;gap:12px}
+.section-head h2{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.3rem,3vw,1.7rem);font-weight:700;letter-spacing:-.01em}
+.section-head p{font-size:.9rem;color:var(--ink-muted);margin-top:4px}
+.section-head .count{font-size:.84rem;color:var(--ink-muted);flex-shrink:0}
+
+/* GRID FOLDER IKON (LAUNCHER) */
+.folder-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:36px}
+.folder{background:var(--bg-surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:18px 12px 14px;text-align:center;cursor:pointer;transition:all .2s;display:flex;flex-direction:column;align-items:center;gap:8px}
+.folder:hover{border-color:var(--brand-green);transform:translateY(-3px);box-shadow:0 14px 30px -12px rgba(15,81,50,.18)}
+.folder:active{transform:translateY(-1px)}
+.folder-icon{width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 6px 12px rgba(0,0,0,.08));transition:transform .2s}
+.folder:hover .folder-icon{transform:scale(1.06)}
+.folder-name{font-size:.86rem;font-weight:700;color:var(--ink-primary);line-height:1.25}
+.folder-tag{font-size:.72rem;color:var(--ink-muted);font-weight:600}
+.folder-badge{position:absolute;top:8px;right:8px;background:var(--brand-green);color:#fff;font-size:.66rem;font-weight:700;padding:2px 7px;border-radius:99px}
+.folder-wrap{position:relative;width:100%}
+
+/* MODAL */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(24,24,27,.55);backdrop-filter:blur(4px)}
+.modal.show{display:flex;animation:fade .2s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.modal-card{background:#fff;border-radius:var(--radius-lg);max-width:560px;width:100%;max-height:90vh;overflow-y:auto;box-shadow:0 30px 70px -20px rgba(0,0,0,.3)}
+.modal-head{padding:24px 24px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:16px;position:relative}
+.modal-icon{width:64px;height:64px;border-radius:16px;object-fit:contain;flex-shrink:0;background:var(--bg-subtle);border:1px solid var(--border)}
+.modal-head h2{font-family:'Fraunces',Georgia,serif;font-size:1.4rem;font-weight:700;letter-spacing:-.01em}
+.modal-head p{font-size:.84rem;color:var(--ink-muted)}
+.modal-close{position:absolute;top:14px;right:14px;background:var(--bg-subtle);border:none;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.1rem;color:var(--ink-muted);display:grid;place-items:center;line-height:1;transition:background .15s}
+.modal-close:hover{background:#e4e4e7;color:var(--ink-primary)}
+.modal-body{padding:18px 24px 24px}
+.modal-topik{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.modal-topik span{font-size:.76rem;background:var(--bg-subtle);color:var(--ink-secondary);padding:5px 10px;border-radius:99px;font-weight:600}
+.modal-desc{font-size:.92rem;color:var(--ink-secondary);margin-bottom:20px;line-height:1.55}
+.modal-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ma{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);text-decoration:none;color:var(--ink-primary);transition:all .15s;background:#fff}
+.ma:hover{border-color:var(--brand-green);background:var(--brand-green-soft)}
+.ma-ico{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;font-size:1.3rem;flex-shrink:0}
+.ma-ico.materi{background:#ecfdf5;color:#0f5132}
+.ma-ico.rangkuman{background:#fff7ed;color:#c2410c}
+.ma-ico.video{background:#eff6ff;color:#1d4ed8}
+.ma-ico.pdf{background:#fffbeb;color:#b45309}
+.ma-ico.game{background:#fdf2f8;color:#be185d}
+.ma-ico.kuis{background:#f0fdf4;color:#15803d}
+.ma-info{flex:1;min-width:0}
+.ma-info strong{display:block;font-size:.92rem;font-weight:700;margin-bottom:2px}
+.ma-info span{font-size:.76rem;color:var(--ink-muted)}
+.ma.full{grid-column:1/-1}
+.ma.kuis-big{background:var(--brand-green);border-color:var(--brand-green);color:#fff}
+.ma.kuis-big:hover{background:#0b3d26}
+.ma.kuis-big .ma-ico{background:rgba(255,255,255,.18);color:#fff}
+.ma.kuis-big .ma-info span{color:rgba(255,255,255,.8)}
+
+/* QUICK BAR di bawah */
+.quickbar{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:24px}
+.quickbar a{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:99px;text-decoration:none;font-size:.86rem;font-weight:600;border:1px solid var(--border);background:#fff;color:var(--ink-primary);transition:all .15s}
+.quickbar a:hover{border-color:var(--brand-green);background:var(--brand-green-soft);color:var(--brand-green)}
+.quickbar a .q{font-size:1.1rem}
+
+footer{max-width:1080px;margin:0 auto;padding:20px 24px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:var(--ink-muted)}
+
+@media(max-width:820px){
+  .folder-grid{grid-template-columns:repeat(3,1fr)}
+  .nav-links{display:none}
+  .hero{flex-direction:column;text-align:center;gap:16px;padding:24px 20px}
+  .hero-cta{justify-content:center;flex-wrap:wrap}
+}
+@media(max-width:520px){
+  .folder-grid{grid-template-columns:repeat(2,1fr)}
+  .folder-icon{width:64px;height:64px}
+  .modal-actions{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav class="topbar">
+  <div class="topbar-inner">
+    <a href="/portal.html" class="brand">
+      <img src="/logo-sd-512.png" alt="Logo SD Negeri 1 Tinggarjaya" class="brand-mark">
+      <div class="brand-text"><strong>Ruang Belajar Pak Topo</strong><span>SD Negeri 1 Tinggarjaya</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="/portal.html">Beranda</a>
+      <a href="/kuis-sas1-kelas4.html">Kuis SAS 1</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrapper">
+
+  <section class="hero">
+    <img src="/logo-sd.png" alt="Logo SD Negeri 1 Tinggarjaya" class="hero-logo">
+    <div class="hero-text">
+      <span class="eyebrow"><span class="dot"></span> Tahun Pelajaran 2026/2027 · Kelas 4</span>
+      <h1>Ruang Belajar Siswa Kelas 4</h1>
+      <p>Pilih <strong>mapel</strong> di bawah ini untuk membuka materi, video, buku PDF, game, dan kuis. Belajar jadi lebih rapi — semua akses dalam satu klik!</p>
+    </div>
+    <div class="hero-cta">
+      <a href="/kuis-sas1-kelas4.html" class="btn-pill green">Kerjakan Kuis</a>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <div>
+      <h2>Pilih Mapel</h2>
+      <p>Klik ikon mapel untuk membuka semua akses belajar</p>
+    </div>
+    <span class="count">8 Mapel</span>
+  </div>
+
+  <div class="folder-grid" id="grid-folder"></div>
+
+  <div class="quickbar">
+    <a href="/kuis-sas1-kelas4.html"><span class="q">📝</span> Kuis SAS 1</a>
+    <a href="#folder" onclick="document.getElementById('grid-folder').scrollIntoView({behavior:'smooth'});return false"><span class="q">🗂️</span> Semua Mapel</a>
+  </div>
+
+</main>
+
+<!-- MODAL DETAIL MAPEL -->
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <img id="m-icon" src="" alt="" class="modal-icon">
+      <div>
+        <h2 id="m-nama">—</h2>
+        <p id="m-sub">—</p>
+      </div>
+      <button class="modal-close" onclick="closeModal()" aria-label="Tutup">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-topik" id="m-topik"></div>
+      <p class="modal-desc" id="m-desc"></p>
+      <div class="modal-actions">
+        <a class="ma materi" id="m-materi" href="#"><div class="ma-ico materi">📖</div><div class="ma-info"><strong>Materi Ringkas</strong><span>Baca ringkasan & contoh</span></div></a>
+        <a class="ma rangkuman" id="m-rangkuman" href="#"><div class="ma-ico rangkuman">📋</div><div class="ma-info"><strong>Rangkuman Materi</strong><span>Intisari visual per topik</span></div></a>
+        <a class="ma video" id="m-video" href="#"><div class="ma-ico video">🎬</div><div class="ma-info"><strong>Video Belajar</strong><span>Tonton di materi page</span></div></a>
+        <a class="ma pdf" id="m-pdf" href="#" target="_blank" rel="noopener" download><div class="ma-ico pdf">📄</div><div class="ma-info"><strong>Download Buku</strong><span id="m-pdf-nama">PDF buku siswa</span></div></a>
+        <a class="ma game" id="m-game" href="#"><div class="ma-ico game">🎮</div><div class="ma-info"><strong>Main Game</strong><span>Asah pemahaman</span></div></a>
+        <a class="ma lab full" id="m-lab" href="/lab-sains.html" style="display:none"><div class="ma-ico lab">🔬</div><div class="ma-info"><strong>Lab Sains Interaktif</strong><span>Simulasi & eksperimen</span></div></a>
+        <a class="ma kuis-big full" href="/kuis-sas1-kelas4.html"><div class="ma-ico kuis">📝</div><div class="ma-info"><strong>Kerjakan Kuis SAS 1</strong><span>Evaluasi akhir semester</span></div></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>Ruang Belajar Pak Topo — SD Negeri 1 Tinggarjaya</span>
+  <span>Dikelola untuk pembelajaran siswa Kelas 4</span>
+</footer>
+
+<script src="/data-portal.js"></script>
+<script>
+const ORDER = ["matematika","b_indonesia","b_inggris","ipas","pancasila","b_jawa","seni_rupa","b_banyumas"];
+const ICON = "/icons/";
+// Ikon 3D dari gist (7 gambar tersedia); 8 mapel pakai 7 ikon, 1 diulang dgn emoji fallback
+const GAME_META = {
+  matematika:   {nama:"Petualangan Bilangan", emoji:"📐"},
+  b_indonesia:  {nama:"Tebak Kosakata",       emoji:"📚"},
+  b_inggris:    {nama:"Word Quest",           emoji:"🔤"},
+  ipas:         {nama:"Petualang Alam",       emoji:"🌱"},
+  pancasila:    {nama:"Garuda Pancasila",     emoji:"🦅"},
+  b_jawa:       {nama:"Aksara Jawa",          emoji:"🪯"},
+  seni_rupa:    {nama:"Pelangi Seni",         emoji:"🎨"},
+  b_banyumas:   {nama:"Banyumasan Kuis",      emoji:"🍛"},
+};
+// Mapel -> file ikon 3D lokal (1 ikon per mapel, dibuat via AI)
+const ICON_FILE = {
+  matematika:   "matematika.png",
+  b_indonesia:  "b_indonesia.png",
+  b_inggris:    "b_inggris.png",
+  ipas:         "ipas.png",
+  pancasila:    "pancasila.png",
+  b_jawa:       "b_jawa.png",
+  seni_rupa:    "seni_rupa.png",
+  b_banyumas:   "b_banyumas.png",
+};
+
+const grid = document.getElementById('grid-folder');
+ORDER.forEach(key => {
+  const m = window.PORTAL_DATA[key];
+  if(!m) return;
+  const card = document.createElement('div');
+  card.className = 'folder';
+  card.onclick = () => openModal(key);
+  card.innerHTML = `
+    <div class="folder-wrap">
+      <img class="folder-icon" src="${ICON}${ICON_FILE[key]}" alt="${m.label}" loading="lazy" onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('beforeend','<div class=&quot;folder-icon&quot; style=&quot;display:grid;place-items:center;font-size:2.4rem;width:72px;height:72px&quot;>${GAME_META[key].emoji}</div>')">
+    </div>
+    <div class="folder-name">${m.label}</div>
+    <div class="folder-tag">${m.emoji} ${m.semester}</div>
+  `;
+  grid.appendChild(card);
+});
+
+function openModal(key){
+  const m = window.PORTAL_DATA[key];
+  if(!m) return;
+  document.getElementById('m-icon').src = ICON + ICON_FILE[key];
+  document.getElementById('m-icon').alt = m.label;
+  document.getElementById('m-nama').textContent = m.label;
+  document.getElementById('m-sub').textContent = m.emoji + ' ' + m.semester + ' · ' + (m.topik ? m.topik.length + ' topik' : '');
+  // topik chips
+  const tk = document.getElementById('m-topik');
+  tk.innerHTML = '';
+  (m.topik||[]).forEach(t => {
+    const s = document.createElement('span'); s.textContent = t; tk.appendChild(s);
+  });
+  document.getElementById('m-desc').textContent = m.deskripsi || '';
+  // aksi link
+  document.getElementById('m-materi').href = '/materi.html?mapel=' + key;
+  document.getElementById('m-rangkuman').href = '/rangkuman-' + key + '.html';
+  document.getElementById('m-video').href = '/materi.html?mapel=' + key + '#video-list';
+  const pdfA = document.getElementById('m-pdf');
+  if(m.pdf){ pdfA.href = m.pdf.href; pdfA.style.display=''; document.getElementById('m-pdf-nama').textContent = m.pdf.nama.slice(0,32); }
+  else { pdfA.style.display='none'; }
+  document.getElementById('m-game').href = '/game-' + key + '.html';
+  document.getElementById('m-lab').style.display = (key==='ipas') ? '' : 'none';
+  document.getElementById('modal').classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(){
+  document.getElementById('modal').classList.remove('show');
+  document.body.style.overflow = '';
+}
+document.getElementById('modal').addEventListener('click', e => { if(e.target.id === 'modal') closeModal(); });
+document.addEventListener('keydown', e => { if(e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>
