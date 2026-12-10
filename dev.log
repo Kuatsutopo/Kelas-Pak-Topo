@@ -1,70 +1,11 @@
    ▲ Next.js 15.5.29
    - Local:        http://localhost:3000
-   - Network:      http://21.0.8.116:3000
+   - Network:      http://21.0.14.116:3000
    - Environments: .env
 
  ✓ Starting...
-Attention: Next.js now collects completely anonymous telemetry regarding usage.
-This information is used to shape Next.js' roadmap and prioritize features.
-You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
-https://nextjs.org/telemetry
-
- ✓ Ready in 1380ms
+ ✓ Ready in 1447ms
  ○ Compiling / ...
- ✓ Compiled / in 5.1s (654 modules)
- GET / 307 in 425ms
- GET / 307 in 42ms
- GET / 307 in 68ms
- GET / 307 in 59ms
- GET / 307 in 84ms
- GET / 307 in 45ms
- GET / 307 in 44ms
- ✓ Compiled in 458ms (272 modules)
- ✓ Compiled in 288ms (272 modules)
- ✓ Compiled in 774ms (272 modules)
- ✓ Compiled in 194ms (272 modules)
- ✓ Compiled in 381ms (272 modules)
- ✓ Compiled in 303ms (272 modules)
- ✓ Compiled in 253ms (272 modules)
- ✓ Compiled in 263ms (272 modules)
- ✓ Compiled in 346ms (272 modules)
- ✓ Compiled in 318ms (272 modules)
- ✓ Compiled in 248ms (272 modules)
- ✓ Compiled in 257ms (272 modules)
- GET / 307 in 59ms
- GET / 307 in 75ms
- GET / 307 in 58ms
- GET / 307 in 38ms
- ✓ Compiled in 407ms (272 modules)
- ✓ Compiled in 313ms (272 modules)
- ✓ Compiled in 280ms (272 modules)
- ✓ Compiled in 288ms (272 modules)
- ✓ Compiled in 283ms (272 modules)
- ✓ Compiled in 371ms (272 modules)
- ✓ Compiled in 288ms (272 modules)
- ✓ Compiled in 266ms (272 modules)
- ✓ Compiled in 247ms (272 modules)
- ✓ Compiled in 267ms (272 modules)
- ✓ Compiled in 283ms (272 modules)
- ✓ Compiled in 221ms (272 modules)
- ✓ Compiled in 267ms (272 modules)
- ✓ Compiled in 321ms (272 modules)
- ✓ Compiled in 286ms (272 modules)
- ✓ Compiled in 288ms (272 modules)
- ✓ Compiled in 249ms (272 modules)
- ✓ Compiled in 131ms (272 modules)
- ✓ Compiled in 292ms (272 modules)
- ✓ Compiled in 245ms (272 modules)
- ✓ Compiled in 269ms (272 modules)
- ✓ Compiled in 250ms (272 modules)
- ✓ Compiled in 268ms (272 modules)
- ✓ Compiled in 315ms (272 modules)
- ✓ Compiled in 289ms (272 modules)
- ✓ Compiled in 367ms (272 modules)
- ✓ Compiled in 276ms (272 modules)
- ✓ Compiled in 264ms (272 modules)
- ✓ Compiled in 266ms (272 modules)
- ✓ Compiled in 226ms (272 modules)
- ✓ Compiled in 229ms (272 modules)
- ✓ Compiled in 261ms (272 modules)
- GET / 307 in 53ms
+ ✓ Compiled / in 4.9s (654 modules)
+ GET / 307 in 408ms
+ GET / 307 in 41ms
