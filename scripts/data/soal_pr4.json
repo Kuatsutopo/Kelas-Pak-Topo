@@ -615,5 +615,100 @@
    ],
    "pembahasan": "Garis berfungsi membatas, menghias, dan menentukan bentuk objek."
   }
+ ],
+ "Budaya Banyumasan": [
+  {
+   "tipe": "pg",
+   "q": "Tata krama yang baik saat menerima nasihat dari guru adalah ....",
+   "opsi": [
+    "Keluar kelas",
+    "Mendengarkan dengan hormat",
+    "Berdebat",
+    "Berbalik memalingkan wajah"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Dengarkan nasihat dengan hormat."
+  },
+  {
+   "tipe": "pg",
+   "q": "Timus, makanan khas Banyumas, diolah dari ....",
+   "opsi": [
+    "Jagung rebus",
+    "Singkong/ketela yang dikukus dengan gula merah",
+    "Tepung roti",
+    "Wijen"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Timus: singkong + gula merah, dikukus."
+  },
+  {
+   "tipe": "pg",
+   "q": "Permainan gobak sodor (bentengan versi lain) melatih ....",
+   "opsi": [
+    "Kerja sama tim dan ketangkasan",
+    "Kemalasan",
+    "Kesombongan",
+    "Keegoisan"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Gobak sodor: kerja sama + lincah."
+  },
+  {
+   "tipe": "pg",
+   "q": "Sintren adalah kesenian Banyumas yang menampilkan ....",
+   "opsi": [
+    "Penari perempuan yang 'kerauhan' dengan iringan gamelan",
+    "Pertinju",
+    "Sirkus motor",
+    "Tari piring"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Sintren: penari 'kerauhan', gamelan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Lesung dan alu digunakan untuk ....",
+   "opsi": [
+    "Membajak",
+    "Menumbuk padi menjadi beras",
+    "Menggoreng",
+    "Menanam"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Lesung & alu menumbuk padi."
+  },
+  {
+   "tipe": "isian",
+   "q": "Saat bertemu guru di pagi hari kita mengucapkan ....",
+   "jawaban": [
+    "salam",
+    "selamat pagi",
+    "assalamualaikum",
+    "sugeng enjing"
+   ],
+   "pembahasan": "Ucapkan salam/selamat pagi."
+  },
+  {
+   "tipe": "isian",
+   "q": "Nasi berbahut adalah nasi yang dibungkus dengan ....",
+   "jawaban": [
+    "daun pisang",
+    "daun pisang (berbahut)",
+    "daun jati",
+    "kertas"
+   ],
+   "pembahasan": "Daun pisang (berbahut = berbungkus)."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sedekah bumi adalah ungkapan .... atas hasil bumi.",
+   "jawaban": [
+    "syukur",
+    "rasa syukur",
+    "berterima kasih",
+    "bunga"
+   ],
+   "pembahasan": "Syukur atas hasil bumi."
+  }
  ]
 }

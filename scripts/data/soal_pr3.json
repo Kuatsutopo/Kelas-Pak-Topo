@@ -624,5 +624,100 @@
    ],
    "pembahasan": "Diorama termasuk karya tiga dimensi karena menampilkan objek dengan volume."
   }
+ ],
+ "Budaya Banyumasan": [
+  {
+   "tipe": "pg",
+   "q": "Sikap sopan saat melewati orang yang sedang duduk berkumpul adalah ....",
+   "opsi": [
+    "Meminta izin dengan sopan (ngajeng)",
+    "Berlari cepat sambil teriak",
+    "Melompati mereka",
+    "Pura-pura tidak lihat"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Ngajeng (permisi) dengan sopan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Geblek terbuat dari singkong yang ....",
+   "opsi": [
+    "Dipukul hingga liat lalu digoreng",
+    "Dijemur saja",
+    "Direbus biasa",
+    "Dipanggang utuh"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Geblek: singkong dipukul, goreng bentuk gelang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Congklak adalah permainan tradisional yang dimainkan dengan ....",
+   "opsi": [
+    "Tali",
+    "Kartu",
+    "Bola besar",
+    "Mengambil & memindahkan biji pada papan berlubang"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Congklak: pindah biji di papan berlubang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Lengger adalah kesenian tari Banyumas yang dibawakan oleh ....",
+   "opsi": [
+    "Pria berjanggut",
+    "Laki-laki tua",
+    "Penari perempuan dengan iringan calung",
+    "Anak kecil"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Lengger: penari perempuan + calung."
+  },
+  {
+   "tipe": "pg",
+   "q": "Arit/sabit digunakan oleh petani untuk ....",
+   "opsi": [
+    "Memotong rumput atau padi",
+    "Membajak tanah",
+    "Menanam bibit",
+    "Mengairi sawah"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Arit/sabit memotong rumput/padi."
+  },
+  {
+   "tipe": "isian",
+   "q": "Ungkapan sopan untuk menyambut tamu dalam bahasa Banyumasan adalah ....",
+   "jawaban": [
+    "sugeng rawuh",
+    "sugeng rawuh",
+    "rawuh",
+    "mangga masuk"
+   ],
+   "pembahasan": "Sugeng rawuh = selamat datang."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kesenian begalan mengarak perkakas .... sebagai lambang ajaran rumah tangga.",
+   "jawaban": [
+    "dapur",
+    "perkakas dapur",
+    "alat dapur",
+    "piranti dapur"
+   ],
+   "pembahasan": "Perkakas dapur."
+  },
+  {
+   "tipe": "isian",
+   "q": "Calung terbuat dari .... yang disusun berurutan nada.",
+   "jawaban": [
+    "bambu",
+    "kayu",
+    "batu",
+    "besi"
+   ],
+   "pembahasan": "Calung dari bambu."
+  }
  ]
 }

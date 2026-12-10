@@ -618,5 +618,100 @@
    ],
    "pembahasan": "Tanah liat lembut dan plastis sehingga mudah dibentuk menjadi gerabah."
   }
+ ],
+ "Budaya Banyumasan": [
+  {
+   "tipe": "pg",
+   "q": "Sikap baik saat bertemu tetangga di jalan adalah ....",
+   "opsi": [
+    "Menegur dan mengucap salam",
+    "Berteriak",
+    "Mengabaikan",
+    "Melotot"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Tegur & salam pada tetangga."
+  },
+  {
+   "tipe": "pg",
+   "q": "Soto Sokaraja disajikan dengan ketupat dan kerupuk khas yang disebut ....",
+   "opsi": [
+    "Damut",
+    "Kerupuk udang",
+    "Emping",
+    "Rempeyek"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Damut = kerupuk kulit khas Sokaraja."
+  },
+  {
+   "tipe": "pg",
+   "q": "Bentengan dimainkan oleh .... yang dibagi menjadi dua regu.",
+   "opsi": [
+    "Satu orang",
+    "Banyak pemain",
+    "Dua orang saja",
+    "Hanya tiga orang"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Bentengan: banyak pemain, 2 regu."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kesenian ebeg Banyumas menampilkan ....",
+   "opsi": [
+    "Suling bambu",
+    "Kuda lumping dari anyaman bambu",
+    "Tarian topeng Bali",
+    "Tari piring"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Ebeg: kuda lumping anyaman bambu."
+  },
+  {
+   "tipe": "pg",
+   "q": "Cangkul/pacul digunakan untuk ....",
+   "opsi": [
+    "Menggemburkan tanah di kebun/sawah",
+    "Membajak pakai kerbau",
+    "Menumbuk padi",
+    "Memotong padi"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Cangkul menggemburkan tanah."
+  },
+  {
+   "tipe": "isian",
+   "q": "Ketika minta diruani (izin lewat) kita bilang ....",
+   "jawaban": [
+    "ngajeng",
+    "nuwun sewu",
+    "ngapunten",
+    "ngijeng"
+   ],
+   "pembahasan": "Ngajeng / nuwun sewu."
+  },
+  {
+   "tipe": "isian",
+   "q": "Getuk singkong berasal dari singkong yang dikukus lalu dibumbui ....",
+   "jawaban": [
+    "gula merah",
+    "kelapa parut",
+    "gula",
+    "gula & kelapa"
+   ],
+   "pembahasan": "Gula/kelapa parut."
+  },
+  {
+   "tipe": "isian",
+   "q": "Nyadran adalah tradisi .... ke makam leluhur sebelum Ramadhan.",
+   "jawaban": [
+    "ziarah",
+    "nyekar",
+    "ziarah & doa",
+    "doa"
+   ],
+   "pembahasan": "Ziarah & doa (nyekar)."
+  }
  ]
 }

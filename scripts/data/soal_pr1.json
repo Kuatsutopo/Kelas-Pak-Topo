@@ -619,5 +619,100 @@
    ],
    "pembahasan": "Pensil dipakai membuat garis awal sketsa karena mudah dihapus."
   }
+ ],
+ "Budaya Banyumasan": [
+  {
+   "tipe": "pg",
+   "q": "Sikap yang baik saat guru menjelaskan di kelas adalah ....",
+   "opsi": [
+    "Tidur",
+    "Mendengarkan dengan tenang dan menyiapkan buku",
+    "Bermain HP",
+    "Berbicara dengan teman"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Dengarkan guru, siapkan buku, tenang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Makanan khas Banyumas yang berbahan dasar singkong berisi oncom adalah ....",
+   "opsi": [
+    "Rendang",
+    "Combro",
+    "Gado-gado",
+    "Sate"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Combro = singkong + oncom."
+  },
+  {
+   "tipe": "pg",
+   "q": "Permainan tradisional yang dimainkan dua regu untuk merebut benteng lawan disebut ....",
+   "opsi": [
+    "Gasing",
+    "Bentengan",
+    "Catur",
+    "Ludo"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Bentengan: dua regu rebut benteng."
+  },
+  {
+   "tipe": "pg",
+   "q": "Begalan adalah kesenian Banyumas yang berkaitan dengan ....",
+   "opsi": [
+    "Tinju",
+    "Arak perkakas dapur sebagai ajaran rumah tangga",
+    "Tembang pop",
+    "Balap motor"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Begalan = arak perkakas dapur."
+  },
+  {
+   "tipe": "pg",
+   "q": "Alat untuk membajak sawah yang ditarik kerbau adalah ....",
+   "opsi": [
+    "Traktor",
+    "Luku",
+    "Cangkul",
+    "Sabit"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Luku/bajak ditarik kerbau."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sebelum masuk kelas saat terlambat, kita harus .... kepada guru.",
+   "jawaban": [
+    "izin",
+    "minta izin",
+    "ngajeng",
+    "ngapunten"
+   ],
+   "pembahasan": "Minta izin (ngajeng) dulu."
+  },
+  {
+   "tipe": "isian",
+   "q": "Mendoan terbuat dari .... yang digoreng setengah matang.",
+   "jawaban": [
+    "tempe",
+    "tempe tipis",
+    "tahu",
+    "kacang"
+   ],
+   "pembahasan": "Mendoan = tempe tipis goreng setengah matang."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kata 'ngapunten' dalam bahasa Banyumasan berarti ....",
+   "jawaban": [
+    "maaf",
+    "mohon maaf",
+    "maaf/permisi",
+    "halo"
+   ],
+   "pembahasan": "Ngapunten = mohon maaf/permisi."
+  }
  ]
 }

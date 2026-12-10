@@ -48,7 +48,7 @@ try:
             data = open(p, "rb").read()
             files_arr.append({"file": f, "data": base64.b64encode(data).decode(), "encoding": "base64"})
             print(f"   + {f}: {len(data):,} bytes")
-    body = {"name": PROJECT, "files": files_arr, "public": True, "projectSettings": {
+    body = {"name": PROJECT, "files": files_arr, "projectSettings": {
         "framework": None, "buildCommand": None, "outputDirectory": None,
         "installCommand": None, "devCommand": None}}
     st, d = req("POST", "/v13/deployments", body)
@@ -76,6 +76,11 @@ try:
                     json.dump(dd, open("/home/z/my-project/scripts/_vercel_final.json", "w"), indent=2)
                     print(f"\n   ✅ READY — Live URL: https://{dep_url}")
                     print(f"   Alias: {[a.get('domain') if isinstance(a,dict) else a for a in dd.get('alias',[])]}")
+                    # --- 3b. Re-assign public alias 'kuis-kelas-pak-topo' ke deployment baru ---
+                    print("\n=== 3b. Re-assign alias 'kuis-kelas-pak-topo' ===")
+                    st2, d2 = req("POST", f"/v2/deployments/{dep_id}/aliases",
+                                  {"alias": "kuis-kelas-pak-topo"})
+                    print(f"   alias status {st2}: {d2.get('alias') if isinstance(d2,dict) else d2}")
                     break
                 if state == "ERROR":
                     final_state = "ERROR"

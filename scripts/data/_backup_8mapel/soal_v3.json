@@ -1,0 +1,1575 @@
+{
+ "Matematika": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "Hasil dari 482 + 319 = ...",
+    "opsi": [
+     "801",
+     "791",
+     "811",
+     "701"
+    ],
+    "jawaban": 0,
+    "pembahasan": "482+319: 2+9=11 (tulis 1 simpan 1), 8+1+1=10 (tulis 0 simpan 1), 4+3+1=8 → 801."
+   },
+   {
+    "tipe": "pg",
+    "q": "Hasil dari 700 − 256 = ...",
+    "opsi": [
+     "434",
+     "454",
+     "444",
+     "544"
+    ],
+    "jawaban": 2,
+    "pembahasan": "700−256 = 700−200−56 = 444."
+   },
+   {
+    "tipe": "pg",
+    "q": "Hasil dari 56 × 13 = ...",
+    "opsi": [
+     "718",
+     "728",
+     "738",
+     "708"
+    ],
+    "jawaban": 1,
+    "pembahasan": "56×13 = 56×10 + 56×3 = 560+168 = 728."
+   },
+   {
+    "tipe": "pg",
+    "q": "Hasil dari 768 ÷ 8 = ...",
+    "opsi": [
+     "86",
+     "106",
+     "96",
+     "108"
+    ],
+    "jawaban": 2,
+    "pembahasan": "768÷8 = 96 (8×90=720, sisa 48, 8×6=48)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Faktor dari 30 adalah ...",
+    "opsi": [
+     "1,2,3,5,6,10,15,30",
+     "1,2,3,5,6,15,30",
+     "1,2,3,6,10,30",
+     "1,3,5,10,30"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Faktor 30 = 1,2,3,5,6,10,15,30."
+   },
+   {
+    "tipe": "pg",
+    "q": "KPK dari 8 dan 12 adalah ...",
+    "opsi": [
+     "24",
+     "48",
+     "12",
+     "4"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Kelipatan 8: 8,16,24; 12: 12,24; KPK = 24."
+   },
+   {
+    "tipe": "pg",
+    "q": "FPB dari 36 dan 48 adalah ...",
+    "opsi": [
+     "24",
+     "4",
+     "12",
+     "6"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Faktor 36: 1,2,3,4,6,9,12,18,36; 48: 1,2,3,4,6,8,12,16,24,48; FPB = 12."
+   },
+   {
+    "tipe": "pg",
+    "q": "Pecahan senilai dari 3/4 adalah ...",
+    "opsi": [
+     "4/6",
+     "6/8",
+     "3/5",
+     "6/9"
+    ],
+    "jawaban": 1,
+    "pembahasan": "3/4 = 6/8 (×2). Cek 3/4=0,75 dan 6/8=0,75."
+   },
+   {
+    "tipe": "pg",
+    "q": "Hasil dari 2/7 + 3/7 = ...",
+    "opsi": [
+     "5/14",
+     "5/7",
+     "6/7",
+     "2/7"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Penyebut sama, 2+3=5 → 5/7."
+   },
+   {
+    "tipe": "pg",
+    "q": "Pola bilangan 4, 8, 12, 16, ... suku berikutnya adalah ...",
+    "opsi": [
+     "18",
+     "19",
+     "20",
+     "24"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Bertambah 4. 16+4 = 20."
+   },
+   {
+    "tipe": "isian",
+    "q": "Hasil dari 3.124 + 856 = ...",
+    "jawaban": [
+     "3.980",
+     "3980"
+    ],
+    "pembahasan": "3.124+856 = 3.980."
+   },
+   {
+    "tipe": "isian",
+    "q": "KPK dari 6 dan 15 adalah ...",
+    "jawaban": [
+     "30"
+    ],
+    "pembahasan": "Kelipatan 6: 6,12,18,24,30; 15: 15,30; KPK = 30."
+   },
+   {
+    "tipe": "isian",
+    "q": "FPB dari 28 dan 42 adalah ...",
+    "jawaban": [
+     "14"
+    ],
+    "pembahasan": "Faktor 28: 1,2,4,7,14,28; 42: 1,2,3,6,7,14,21,42; FPB = 14."
+   },
+   {
+    "tipe": "isian",
+    "q": "Bentuk paling sederhana dari 3/8 + 1/8 = ...",
+    "jawaban": [
+     "4/8",
+     "1/2",
+     "4/8 = 1/2"
+    ],
+    "pembahasan": "3/8+1/8 = 4/8 = 1/2."
+   },
+   {
+    "tipe": "isian",
+    "q": "Suku ke-4 dari pola 9, 18, 27, ... adalah ...",
+    "jawaban": [
+     "36"
+    ],
+    "pembahasan": "Bertambah 9. Suku ke-4 = 27+9 = 36."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Hasil dari 92 × 18 = ...",
+    "opsi": [
+     "1.656",
+     "1.756",
+     "1.556",
+     "1.566"
+    ],
+    "jawaban": 0,
+    "pembahasan": "92×18 = 92×10 + 92×8 = 920+736 = 1.656."
+   },
+   {
+    "tipe": "pg",
+    "q": "KPK dari 6, 9, dan 12 adalah ...",
+    "opsi": [
+     "36",
+     "72",
+     "18",
+     "108"
+    ],
+    "jawaban": 0,
+    "pembahasan": "KPK 6,9,12 = 36 (36 habis dibagi 6,9,12)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Pecahan 4/5 = ... /15",
+    "opsi": [
+     "10",
+     "12",
+     "11",
+     "13"
+    ],
+    "jawaban": 1,
+    "pembahasan": "4/5 = (4×3)/(5×3) = 12/15."
+   },
+   {
+    "tipe": "isian",
+    "q": "FPB dari 27 dan 45 adalah ...",
+    "jawaban": [
+     "9"
+    ],
+    "pembahasan": "Faktor 27: 1,3,9,27; 45: 1,3,5,9,15,45; FPB = 9."
+   },
+   {
+    "tipe": "isian",
+    "q": "Hasil dari 1 − 4/9 = ...",
+    "jawaban": [
+     "5/9"
+    ],
+    "pembahasan": "1 = 9/9, jadi 9/9 − 4/9 = 5/9."
+   }
+  ]
+ },
+ "Bahasa Indonesia": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "Paragraf yang menempatkan ide pokok di awal disebut paragraf ...",
+    "opsi": [
+     "deduktif",
+     "induktif",
+     "campuran",
+     "naratif"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Deduktif: ide pokok di awal, kalimat penjelas di belakang."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sinonim dari kata \"rindu\" adalah ...",
+    "opsi": [
+     "benci",
+     "kangen",
+     "lupa",
+     "jauh"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Rindu ≈ kangen."
+   },
+   {
+    "tipe": "pg",
+    "q": "Antonim dari kata \"lapar\" adalah ...",
+    "opsi": [
+     "haus",
+     "kenyang",
+     "lelah",
+     "lapar"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Lawan lapar = kenyang."
+   },
+   {
+    "tipe": "pg",
+    "q": "Kalimat yang mengajak orang untuk melakukan sesuatu disebut kalimat ...",
+    "opsi": [
+     "perintah",
+     "berita",
+     "ajakan",
+     "tanya"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Kalimat ajakan/permohonan mengajak orang."
+   },
+   {
+    "tipe": "pg",
+    "q": "Tanda titik dua (:) dipakai untuk ...",
+    "opsi": [
+     "akhir kalimat tanya",
+     "akhir pernyataan yang diikuti rincian",
+     "pemisah kalimat",
+     "akhir kalimat"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Titik dua dipakai setelah pernyataan yang diikuti rincian/jamak."
+   },
+   {
+    "tipe": "pg",
+    "q": "Kata ganti orang ketiga adalah ...",
+    "opsi": [
+     "saya",
+     "kamu",
+     "dia",
+     "kami"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Kata ganti orang ketiga: dia, ia, beliau."
+   },
+   {
+    "tipe": "pg",
+    "q": "Dongeng yang menceritakan asal-usul suatu tempat disebut ...",
+    "opsi": [
+     "fabel",
+     "legenda",
+     "mite",
+     "sage"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Legenda = dongeng asal-usul tempat/benda."
+   },
+   {
+    "tipe": "pg",
+    "q": "Cerita tentang binatang yang berisi pesan moral disebut ...",
+    "opsi": [
+     "fabel",
+     "mite",
+     "legenda",
+     "sage"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Fabel = cerita binatang berisi moral."
+   },
+   {
+    "tipe": "pg",
+    "q": "Tokoh yang menentang tokoh utama disebut ...",
+    "opsi": [
+     "protagonis",
+     "antagonis",
+     "figuran",
+     "latar"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Antagonis = tokoh penentang/penjahat."
+   },
+   {
+    "tipe": "pg",
+    "q": "Kalimat yang mengandung pertanyaan yang tidak perlu dijawab disebut kalimat ...",
+    "opsi": [
+     "berita",
+     "tanya retoris",
+     "seru",
+     "perintah"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Tanya retoris = pertanyaan yang tidak perlu dijawab (menegaskan)."
+   },
+   {
+    "tipe": "isian",
+    "q": "Sinonim dari kata \"pahit\" adalah ...",
+    "jawaban": [
+     "getir"
+    ],
+    "pembahasan": "Pahit ≈ getir."
+   },
+   {
+    "tipe": "isian",
+    "q": "Antonim dari kata \"menang\" adalah ...",
+    "jawaban": [
+     "kalah"
+    ],
+    "pembahasan": "Lawan menang = kalah."
+   },
+   {
+    "tipe": "isian",
+    "q": "Paragraf yang menempatkan ide pokok di akhir disebut paragraf ...",
+    "jawaban": [
+     "induktif"
+    ],
+    "pembahasan": "Induktif: ide pokok di akhir."
+   },
+   {
+    "tipe": "isian",
+    "q": "Dongeng yang berkaitan dengan dewata atau makhluk gaib disebut ...",
+    "jawaban": [
+     "mite",
+     "myth"
+    ],
+    "pembahasan": "Mite = dongeng dewata/makhluk gaib."
+   },
+   {
+    "tipe": "isian",
+    "q": "Kata penghubung yang menghubungkan antarkalimat disebut ...",
+    "jawaban": [
+     "konjungsi antarkalimat",
+     "transisi",
+     "konjungsi"
+    ],
+    "pembahasan": "Konjungsi antarkalimat/transisi."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Paragraf yang ide pokoknya berada di awal dan di akhir disebut paragraf ...",
+    "opsi": [
+     "deduktif",
+     "induktif",
+     "campuran",
+     "naratif"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Campuran: ide pokok di awal dan akhir."
+   },
+   {
+    "tipe": "pg",
+    "q": "Dongeng yang berkaitan dengan peristiwa sejarah setempat disebut ...",
+    "opsi": [
+     "fabel",
+     "mite",
+     "sage",
+     "legenda"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Sage = dongeng sejarah setempat."
+   },
+   {
+    "tipe": "pg",
+    "q": "Tokoh yang hanya muncul sekali dalam cerita disebut ...",
+    "opsi": [
+     "protagonis",
+     "antagonis",
+     "figuran",
+     "tritagonis"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Figuran = tokoh tambahan yang muncul sekali."
+   },
+   {
+    "tipe": "isian",
+    "q": "Bagian cerita yang menggambarkan watak tokoh disebut ...",
+    "jawaban": [
+     "deskripsi tokoh",
+     "karakterisasi",
+     "deskripsi"
+    ],
+    "pembahasan": "Deskripsi/karakterisasi tokoh."
+   },
+   {
+    "tipe": "isian",
+    "q": "Pesan yang ingin disampaikan pengarang melalui cerita disebut ...",
+    "jawaban": [
+     "amanat"
+    ],
+    "pembahasan": "Amanat = pesan moral pengarang."
+   }
+  ]
+ },
+ "IPAS": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "Energi yang menggerakkan kincir angin adalah energi ...",
+    "opsi": [
+     "listrik",
+     "gerak (angin)",
+     "panas",
+     "cahaya"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Kincir angin bergerak karena energi angin (gerak)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Pengeras suara mengubah energi listrik menjadi energi ...",
+    "opsi": [
+     "panas",
+     "gerak",
+     "bunyi",
+     "cahaya"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Pengeras suara: listrik → bunyi."
+   },
+   {
+    "tipe": "pg",
+    "q": "Baterai menyimpan energi dalam bentuk ...",
+    "opsi": [
+     "kimia",
+     "panas",
+     "cahaya",
+     "gerak"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Baterai menyimpan energi kimia (diubah jadi listrik)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Benda yang dipanaskan umumnya akan ...",
+    "opsi": [
+     "memuai",
+     "menyusut",
+     "membeku",
+     "mengeras"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Benda dipanaskan memuai (membesar)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Gula yang dilarutkan dalam air berubah wujud dari ...",
+    "opsi": [
+     "cair ke padat",
+     "padat ke cair (larut)",
+     "padat ke gas",
+     "cair ke gas"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Gula (padat) larut jadi larutan (tersebar dalam cair)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Embun pagi terbentuk karena uap air berubah wujud dari ...",
+    "opsi": [
+     "cair ke gas",
+     "gas ke cair",
+     "padat ke cair",
+     "cair ke padat"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Embun = kondensasi: uap (gas) → titik air (cair)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Warna daun tumbuhan hijau disebabkan oleh zat ...",
+    "opsi": [
+     "merah",
+     "klorofil (hijau)",
+     "biru",
+     "kuning"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Klorofil membuat daun hijau (untuk fotosintesis)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Pohon bakau memiliki akar yang berfungsi untuk bernapas, yaitu ...",
+    "opsi": [
+     "akar serabut",
+     "akar napas",
+     "akar tunggang",
+     "akar gantung"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Pohon bakau punya akar napas (karena tanahnya berlumpur)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Energi matahari terutama dimanfaatkan tumbuhan untuk ...",
+    "opsi": [
+     "fotosintesis",
+     "bernapas",
+     "tumbuh",
+     "mengeras"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Tumbuhan pakai cahaya matahari untuk fotosintesis."
+   },
+   {
+    "tipe": "pg",
+    "q": "Saat bersepeda, energi yang membuat sepeda melaju berasal dari ...",
+    "opsi": [
+     "listrik",
+     "otot kaki",
+     "panas",
+     "cahaya"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Sepeda melaju karena energi otot kaki pengendara."
+   },
+   {
+    "tipe": "isian",
+    "q": "Pengeras suara menghasilkan energi ...",
+    "jawaban": [
+     "bunyi",
+     "suara"
+    ],
+    "pembahasan": "Listrik → bunyi."
+   },
+   {
+    "tipe": "isian",
+    "q": "Es batu dalam gelas yang dibiarkan lama-lama akan ... menjadi air.",
+    "jawaban": [
+     "mencair",
+     "cair"
+    ],
+    "pembahasan": "Padat → cair (mencair)."
+   },
+   {
+    "tipe": "isian",
+    "q": "Daun hijau mengandung zat hijau yang disebut ...",
+    "jawaban": [
+     "klorofil"
+    ],
+    "pembahasan": "Klorofil = zat hijau daun."
+   },
+   {
+    "tipe": "isian",
+    "q": "Bunyi tidak dapat merambat melalui ...",
+    "jawaban": [
+     "ruang hampa",
+     "hampa"
+    ],
+    "pembahasan": "Bunyi butuh perantara; tidak lewat ruang hampa."
+   },
+   {
+    "tipe": "isian",
+    "q": "Pengembunan adalah contoh perubahan wujud dari gas menjadi ...",
+    "jawaban": [
+     "cair",
+     "air"
+    ],
+    "pembahasan": "Kondensasi: gas → cair."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Perubahan wujud dari padat langsung menjadi gas (tanpa melewati cair) disebut ...",
+    "opsi": [
+     "menguap",
+     "menybublim",
+     "membeku",
+     "mencair"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Menyublim = padat → gas langsung."
+   },
+   {
+    "tipe": "pg",
+    "q": "Kapur barus yang lama-lama habis tanpa menjadi cair mengalami ...",
+    "opsi": [
+     "menguap",
+     "menybublim",
+     "membeku",
+     "mencair"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Kapur barus menyublim (padat → gas)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Energi pada air terjun yang menggerakkan kincir adalah energi ...",
+    "opsi": [
+     "panas",
+     "gerak (gravitasi)",
+     "cahaya",
+     "kimia"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Air terjun punya energi gerak (gravitasi)."
+   },
+   {
+    "tipe": "isian",
+    "q": "Es kering (CO₂ padat) yang habis tanpa mencair mengalami ...",
+    "jawaban": [
+     "menybublim",
+     "menyublim",
+     "sublim"
+    ],
+    "pembahasan": "Menyublim."
+   },
+   {
+    "tipe": "isian",
+    "q": "Air terjun dapat menggerakkan ... untuk menghasilkan listrik.",
+    "jawaban": [
+     "kincir",
+     "turbine",
+     "turbin",
+     "kincir air"
+    ],
+    "pembahasan": "Kincir/turbine."
+   }
+  ]
+ },
+ "Pendidikan Pancasila": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "Bintang pada perisai Garuda merupakan lambang sila ke-...",
+    "opsi": [
+     "bintang",
+     "rantai",
+     "pohon beringin",
+     "kepala banteng"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Sila ke-1: bintang."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sila ke-3 berbunyi ...",
+    "opsi": [
+     "Ketuhanan Yang Maha Esa",
+     "Kemanusiaan yang adil",
+     "Persatuan Indonesia",
+     "Kerakyatan"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Sila ke-3: Persatuan Indonesia."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sila ke-5 berbunyi ...",
+    "opsi": [
+     "Keadilan sosial bagi seluruh rakyat Indonesia",
+     "Kemanusiaan",
+     "Persatuan",
+     "Kerakyatan"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Sila ke-5: Keadilan sosial bagi seluruh rakyat Indonesia."
+   },
+   {
+    "tipe": "pg",
+    "q": "Padi & kapas melambangkan sila ke-...",
+    "opsi": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Padi & kapas = sila ke-5 (Keadilan)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Rantai melambangkan sila ke-...",
+    "opsi": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Rantai = sila ke-2 (Kemanusiaan)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Pohon beringin melambangkan sila ke-...",
+    "opsi": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Pohon beringin = sila ke-3 (Persatuan)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Kepala banteng melambangkan sila ke-...",
+    "opsi": [
+     "1",
+     "4",
+     "3",
+     "5"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Kepala banteng = sila ke-4 (Kerakyatan)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Semangat gotong royong paling sesuai dengan sila ke-...",
+    "opsi": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Gotong royong = musyawarah mufakat, sila ke-4."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sikap toleransi terhadap teman yang berbeda agama mencerminkan sila ke-...",
+    "opsi": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Toleransi beragama = sila ke-1 (Ketuhanan)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sikap adil dan tidak membeda-bedakan mencerminkan sila ke-...",
+    "opsi": [
+     "1",
+     "2",
+     "4",
+     "5"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Keadilan sosial = sila ke-5."
+   },
+   {
+    "tipe": "isian",
+    "q": "Padi dan kapas menjadi lambang dari sila ke-...",
+    "jawaban": [
+     "5"
+    ],
+    "pembahasan": "Padi & kapas."
+   },
+   {
+    "tipe": "isian",
+    "q": "Sila ke-4 berbunyi Kerakyatan yang dipimpin oleh ...",
+    "jawaban": [
+     "hikmat kebijaksanaan",
+     "hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+     "hikmat kebijaksanaan"
+    ],
+    "pembahasan": "Hikmat kebijaksanaan."
+   },
+   {
+    "tipe": "isian",
+    "q": "Semangat gotong royong mencerminkan sila ke-...",
+    "jawaban": [
+     "4",
+     "ke-4"
+    ],
+    "pembahasan": "Sila ke-4."
+   },
+   {
+    "tipe": "isian",
+    "q": "Salah satu hak warga negara adalah mendapat ...",
+    "jawaban": [
+     "pendidikan",
+     "pekerjaan",
+     "perlindungan",
+     "pendidikan dan pekerjaan"
+    ],
+    "pembahasan": "Hak warga negara (pendidikan/pekerjaan/perlindungan)."
+   },
+   {
+    "tipe": "isian",
+    "q": "Salah satu kewajiban siswa di sekolah adalah ...",
+    "jawaban": [
+     "belajar tekun",
+     "belajar",
+     "belajar dengan tekun"
+    ],
+    "pembahasan": "Belajar tekun."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Bendera negara Indonesia adalah ...",
+    "opsi": [
+     "Merah Putih",
+     "Putih Merah",
+     "Biru",
+     "Hijau"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Bendera: Merah Putih."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sistem ekonomi yang dianut Indonesia adalah sistem ...",
+    "opsi": [
+     "liberal",
+     "Pancasila (demokrasi ekonomi)",
+     "komando",
+     "bebas"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Ekonomi Pancasila/demokrasi ekonomi."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sila ke-2 berbunyi ...",
+    "opsi": [
+     "Kemanusiaan yang adil dan beradab",
+     "Ketuhanan Yang Maha Esa",
+     "Persatuan Indonesia",
+     "Keadilan sosial"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Sila ke-2: Kemanusiaan yang adil dan beradab."
+   },
+   {
+    "tipe": "isian",
+    "q": "Bintang yang bersudut lima melambangkan sila ke-...",
+    "jawaban": [
+     "1"
+    ],
+    "pembahasan": "Bintang."
+   },
+   {
+    "tipe": "isian",
+    "q": "\"Kemanusiaan yang adil dan beradab\" tercantum dalam sila ke-...",
+    "jawaban": [
+     "2",
+     "ke-2"
+    ],
+    "pembahasan": "Sila ke-2."
+   }
+  ]
+ },
+ "Bahasa Inggris": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "Budi says 'Good afternoon' to his friend at 15.00. What does it mean?",
+    "opsi": [
+     "Selamat tinggal",
+     "Selamat malam",
+     "Selamat pagi",
+     "Selamat siang"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Good afternoon = selamat siang."
+   },
+   {
+    "tipe": "pg",
+    "q": "Before eating breakfast, Andi ... a bath.",
+    "opsi": [
+     "go",
+     "takes",
+     "has",
+     "wake"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Mandi sebelum sarapan: take a bath → takes."
+   },
+   {
+    "tipe": "pg",
+    "q": "Siti goes to school at seven o'clock. What time is it?",
+    "opsi": [
+     "07.00",
+     "08.00",
+     "07.30",
+     "06.00"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Seven o'clock = 07.00."
+   },
+   {
+    "tipe": "pg",
+    "q": "An egg is good for breakfast. We usually ... an egg.",
+    "opsi": [
+     "play",
+     "fly",
+     "read",
+     "eat"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Telur dimakan = eat."
+   },
+   {
+    "tipe": "pg",
+    "q": "Salt on our food makes it taste ...",
+    "opsi": [
+     "salty",
+     "sweet",
+     "bitter",
+     "sour"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Garam asin = salty."
+   },
+   {
+    "tipe": "pg",
+    "q": "A doll is a toy that looks like a little ...",
+    "opsi": [
+     "person",
+     "kite",
+     "car",
+     "ball"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Boneka mirip orang kecil (person)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Which one is a medium size toy?",
+    "opsi": [
+     "a huge ball",
+     "a robot as big as a book",
+     "a giant kite",
+     "a tiny marble"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Sedang (medium) = sebesar buku, bukan terlalu kecil atau besar."
+   },
+   {
+    "tipe": "pg",
+    "q": "A pizza is cut into a round shape. What shape is a pizza?",
+    "opsi": [
+     "rectangle",
+     "triangle",
+     "circle",
+     "square"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Pizza bulat = circle."
+   },
+   {
+    "tipe": "pg",
+    "q": "We eat rice and bread at meal time. They are ...",
+    "opsi": [
+     "toys",
+     "food",
+     "drinks",
+     "clocks"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Nasi & roti = makanan (food)."
+   },
+   {
+    "tipe": "pg",
+    "q": "What do you say before you sleep at night?",
+    "opsi": [
+     "Good afternoon",
+     "Goodbye",
+     "Good night",
+     "Good morning"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Sapaan malam = Good night."
+   },
+   {
+    "tipe": "isian",
+    "q": "Every morning I ... breakfast with my family.",
+    "jawaban": [
+     "have",
+     "eat"
+    ],
+    "pembahasan": "Sarapan = have/eat breakfast."
+   },
+   {
+    "tipe": "isian",
+    "q": "The short hand is on 9, the long hand is on 6. It is half past ... .",
+    "jawaban": [
+     "nine",
+     "9"
+    ],
+    "pembahasan": "Jarum pendek di 9, panjang di 6 = half past nine."
+   },
+   {
+    "tipe": "isian",
+    "q": "Bread with jam tastes ... .",
+    "jawaban": [
+     "sweet"
+    ],
+    "pembahasan": "Roti selai manis = sweet."
+   },
+   {
+    "tipe": "isian",
+    "q": "A robot can move and ... like a person.",
+    "jawaban": [
+     "talk",
+     "walk",
+     "think"
+    ],
+    "pembahasan": "Robot bisa bicara/berjalan = talk/walk."
+   },
+   {
+    "tipe": "isian",
+    "q": "A box of chalk has four equal sides. Its shape is a ... .",
+    "jawaban": [
+     "square",
+     "persegi"
+    ],
+    "pembahasan": "4 sisi sama panjang = square."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Coffee without sugar tastes ...",
+    "opsi": [
+     "sour",
+     "bitter",
+     "salty",
+     "sweet"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Kopi hitam pahit = bitter."
+   },
+   {
+    "tipe": "pg",
+    "q": "The long hand is on 6 and the short hand is between 6 and 7. What time is it?",
+    "opsi": [
+     "quarter to seven",
+     "half past six",
+     "six o'clock",
+     "half past seven"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Jarum panjang di 6, pendek antara 6-7 = half past six."
+   },
+   {
+    "tipe": "pg",
+    "q": "A triangle has ... sides.",
+    "opsi": [
+     "three",
+     "four",
+     "two",
+     "five"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Segitiga punya 3 sisi."
+   },
+   {
+    "tipe": "isian",
+    "q": "A kite has the shape of a ... with four sides and flies in the sky.",
+    "jawaban": [
+     "diamond",
+     "rhombus",
+     "layang"
+    ],
+    "pembahasan": "Layang-layang bentuk belah ketupat (diamond/rhombus)."
+   },
+   {
+    "tipe": "isian",
+    "q": "When we leave school, we say ... to our friends.",
+    "jawaban": [
+     "goodbye",
+     "bye",
+     "see you"
+    ],
+    "pembahasan": "Pamit = goodbye/bye."
+   }
+  ]
+ },
+ "Bahasa Jawa": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "Geguritan beda karo gancaran amarga ditulis nganggo ...",
+    "opsi": [
+     "dhawuh",
+     "krita-crita",
+     "paragraf",
+     "baris-baris kanthi guru gatra"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Geguritan ditulis baris-baris kanthi guru gatra, guru wilangan lan guru lagu."
+   },
+   {
+    "tipe": "pg",
+    "q": "Sanadyan sijine, dhadhakan sijine baris geguritan kudu nampa ...",
+    "opsi": [
+     "jeneng panggung",
+     "tema sijine",
+     "guru wilangan",
+     "warna kertas"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Sabar baris geguritan kudu nampa guru wilangan (wanda)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Bima kuwi adhi Pandhawa kang diciri ...",
+    "opsi": [
+     "nyan tanpa dhuwit",
+     "watu nyali, gagah ndhugdwed",
+     "pindhah",
+     "tembung alus"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Bima diciri gagah, ndhugdwed, lan wani nindakake gegayuhan."
+   },
+   {
+    "tipe": "pg",
+    "q": "Arjuna ing crita wayang diciri ...",
+    "opsi": [
+     "sraket keke",
+     "kandha goroh",
+     "dhuwit akèh",
+     "alus banget, prigel ing prang"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Arjuna diciri alus lan prigel ing donya prang sarta jumeneng panembah."
+   },
+   {
+    "tipe": "pg",
+    "q": "Pangrupak ing tradhisi Begalan Banyumas yaiku wong kang ...",
+    "opsi": [
+     "ngaturake barang ing tamu manten",
+     "ngiket kembang",
+     "nembang tembang",
+     "masak jajan"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Pangrupak yaiku wong kang ngaturake (ngaruh) barang ing tamu manten."
+   },
+   {
+    "tipe": "pg",
+    "q": "Cething iku perkakas dapur kang dienggo ...",
+    "opsi": [
+     "ngresiki rafging",
+     "nampan beras",
+     "masak beras",
+     "ngiris jangan"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Cething yaiku tempat utawa papan kanggo nampan beras kang wis dimasak (segan)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Tembung 'sapi' yen ditulis aksara Jawa mbutuhake sandhangan ...",
+    "opsi": [
+     "taling",
+     "pepet",
+     "wulu",
+     "suku"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Swara 'a' (kanthi taling) diasilake sandhangan taling."
+   },
+   {
+    "tipe": "pg",
+    "q": "Tembung 'tuku' yen ditulis aksara Jawa mbutuhake sandhangan ...",
+    "opsi": [
+     "pepet",
+     "taling",
+     "wulu",
+     "suku"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Swara 'u' diasilake sandhangan suku."
+   },
+   {
+    "tipe": "pg",
+    "q": "Tata krama sekolah sing becik iku bocah kudu ...",
+    "opsi": [
+     "nyolong jajan",
+     "mlaku gumregut",
+     "ngagem sandhangan alus",
+     "mikur marang guru"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Tata krama sekolah ngajak bocah mikur lan nganggo krama ing sekolahan."
+   },
+   {
+    "tipe": "pg",
+    "q": "Getuk kuwi panganan khas Banyumas kang digawe saka ...",
+    "opsi": [
+     "brambang",
+     "singkong kang dilembi utawa diketok",
+     "tahu",
+     "jagung pipil"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Getuk digawe saka singkong kang dilembi (diketok) banjur diwenehi gula."
+   },
+   {
+    "tipe": "isian",
+    "q": "Sandhangan kang ngasilake swara 'i' jenenge sandhangan ....",
+    "jawaban": [
+     "wulu"
+    ],
+    "pembahasan": "Sandhangan wulu (tanda garis ing dhuwur) ngasilake swara 'i'."
+   },
+   {
+    "tipe": "isian",
+    "q": "Mendoan iku panganan khas Banyumas digawe saka ... lan dipacem.",
+    "jawaban": [
+     "tempe"
+    ],
+    "pembahasan": "Mendoan digawe saka tempe kang dipacem (dipoco)."
+   },
+   {
+    "tipe": "isian",
+    "q": "Perkakas dapur kanggo masak beras jenenge ....",
+    "jawaban": [
+     "kuwali"
+    ],
+    "pembahasan": "Kuwali yaiku wadhah kanggo masak beras."
+   },
+   {
+    "tipe": "isian",
+    "q": "Yudhistira diciri sabar, jujur lan ....",
+    "jawaban": [
+     "bijaksana"
+    ],
+    "pembahasan": "Saliyane sabar lan jujur, Yudhistira uga bijaksana."
+   },
+   {
+    "tipe": "isian",
+    "q": "Permainan rakyat kanggo rebutan pemain siji-sijine dikenal jeneng ....",
+    "jawaban": [
+     "benteng",
+     "bentengan"
+    ],
+    "pembahasan": "Bentengan yaiku permainan rakyat kanggo rebutan pemain siji-sijine."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Pamulihing budi luhur ing tradhisi Begalan yaiku ...",
+    "opsi": [
+     "banter",
+     "penjahit",
+     "dhuwit",
+     "weneh wewarah budi becik"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Begalan wenehi piwulang budi luhur lumantar pangrupak kang ngandika endah."
+   },
+   {
+    "tipe": "pg",
+    "q": "Alat kanggo ngeruk lemah supaya rata jenenge ...",
+    "opsi": [
+     "luku",
+     "garu",
+     "singkal",
+     "ani-ani"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Garu yaiku alat kang dienggo kebo kanggo ngeruk lan nratake lemah."
+   },
+   {
+    "tipe": "pg",
+    "q": "Tembung 'tas' yen ditulis aksara Jawa mbutuhake sandhangan ...",
+    "opsi": [
+     "taling",
+     "suku",
+     "wulu",
+     "pepet"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Swara 'a' ing pungkasan 'tas' diasilake sandhangan taling."
+   },
+   {
+    "tipe": "isian",
+    "q": "Perkakas dapur kanggo ngudhak jajan/bubur jenenge ....",
+    "jawaban": [
+     "irus"
+    ],
+    "pembahasan": "Irus yaiku prabot kanggo ngudhak panganan kaya sambel lan bubur."
+   },
+   {
+    "tipe": "isian",
+    "q": "Sifat Pandhawa kang kudu ditiru saka Yudhistira yaiku jujur utawa ....",
+    "jawaban": [
+     "ngajaba"
+    ],
+    "pembahasan": "Ngajaba tegese jujur, sifat utama Yudhistira."
+   }
+  ]
+ },
+ "Seni Rupa": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "Garis menjadi unsur paling pokok dalam kegiatan membuat ....",
+    "opsi": [
+     "sketsa desain busana",
+     "patung gips",
+     "keramik",
+     "anyaman bambu"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Sketsa desain busana sangat bergantung pada garis sebagai unsur pokok."
+   },
+   {
+    "tipe": "pg",
+    "q": "Selain pensil, alat yang dapat dipakai membuat garis tegas pada sketsa busana adalah ....",
+    "opsi": [
+     "spidol",
+     "kuas",
+     "palet",
+     "kuas cat"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Spidol membuat garis tegas yang tidak mudah luntur pada sketsa busana."
+   },
+   {
+    "tipe": "pg",
+    "q": "Pakaian yang dipakai bermain ke taman bersama teman sebaiknya bergaya ....",
+    "opsi": [
+     "pakaian impian",
+     "casual",
+     "cosplay",
+     "formal"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Pakaian casual dipakai untuk kegiatan santai seperti bermain ke taman."
+   },
+   {
+    "tipe": "pg",
+    "q": "Bahan dasar gips berasal dari ....",
+    "opsi": [
+     "mineral padat yang tidak larut air",
+     "serangga kecil",
+     "tumbuhan laut",
+     "tanaman pohon"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Gips berasal dari mineral padat yang tidak larut dalam air."
+   },
+   {
+    "tipe": "pg",
+    "q": "Karya seni rupa tiga dimensi berikut adalah ....",
+    "opsi": [
+     "kalender, kartu, dan peta",
+     "foto, gambar, dan sketsa",
+     "lukisan, poster, dan poster",
+     "patung, guci, dan gerabah"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Patung, guci, dan gerabah memiliki volume dan termasuk karya tiga dimensi."
+   },
+   {
+    "tipe": "pg",
+    "q": "Seni rupa murni memiliki tujuan utama untuk ....",
+    "opsi": [
+     "ekspresi seniman",
+     "menyelesaikan tugas",
+     "menjual produk",
+     "memenuhi kebutuhan"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Seni rupa murni dibuat untuk ekspresi seniman, bukan untuk keperluan fungsional."
+   },
+   {
+    "tipe": "pg",
+    "q": "Pisau, cutter, dan gunting digunakan untuk ....",
+    "opsi": [
+     "mewarnai karya",
+     "mengeringkan cat",
+     "mengukur tinggi",
+     "memotong bahan karya"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Pisau, cutter, dan gunting adalah alat potong untuk memotong bahan karya."
+   },
+   {
+    "tipe": "pg",
+    "q": "Bahan keras alam yang berasal dari pohon adalah ....",
+    "opsi": [
+     "kaca",
+     "gips",
+     "kayu",
+     "plastisin"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Kayu adalah bahan keras alam yang berasal dari batang pohon."
+   },
+   {
+    "tipe": "pg",
+    "q": "Warna primer terdiri atas merah, kuning, dan ....",
+    "opsi": [
+     "ungu",
+     "biru",
+     "jingga",
+     "hijau"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Biru melengkapi merah dan kuning sebagai warna primer."
+   },
+   {
+    "tipe": "pg",
+    "q": "Guci dan keramik termasuk karya seni rupa terapan karena ....",
+    "opsi": [
+     "tidak punya fungsi",
+     "dapat dipakai sehari-hari",
+     "hanya untuk pajangan",
+     "selalu dijual mahal"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Karya terapan seperti guci dapat dipakai sehari-hari, sehingga punya fungsi praktis."
+   },
+   {
+    "tipe": "isian",
+    "q": "Bahan berwarna putih yang sangat lembut dan plastis sehingga mudah dibentuk menjadi gerabah adalah ....",
+    "jawaban": [
+     "tanah liat",
+     "Tanah liat"
+    ],
+    "pembahasan": "Tanah liat lembut dan plastis sehingga mudah dibentuk menjadi karya seperti gerabah."
+   },
+   {
+    "tipe": "isian",
+    "q": "Alat tulis bercahaya tinta yang dipakai memberi tanda pada kertas sketsa busana adalah ....",
+    "jawaban": [
+     "spidol",
+     "Spidol"
+    ],
+    "pembahasan": "Spidol dipakai memberi garis tegas dan tanda pada kertas sketsa busana."
+   },
+   {
+    "tipe": "isian",
+    "q": "Seni rupa yang dibuat untuk memenuhi kebutuhan praktis sehari-hari disebut seni rupa ....",
+    "jawaban": [
+     "terapan",
+     "Terapan"
+    ],
+    "pembahasan": "Seni rupa terapan dibuat untuk memenuhi kebutuhan praktis seperti piring dan gelas."
+   },
+   {
+    "tipe": "isian",
+    "q": "Benda transparan yang dipakai untuk jendela dan karya seni rupa adalah ....",
+    "jawaban": [
+     "kaca",
+     "Kaca"
+    ],
+    "pembahasan": "Kaca transparan sehingga cahaya bisa tembus dan dipakai untuk karya seni rupa."
+   },
+   {
+    "tipe": "isian",
+    "q": "Karya seni rupa yang memanfaatkan lingkungan sebagai bagian dari hasil karyanya disebut seni ....",
+    "jawaban": [
+     "lingkungan",
+     "Lingkungan",
+     "environmental",
+     "Environmental"
+    ],
+    "pembahasan": "Seni lingkungan memanfaatkan kondisi alam sebagai bagian dari karya."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Pewarna kering yang banyak dipakai untuk mewarnai sketsa busana anak adalah ....",
+    "opsi": [
+     "kuas",
+     "cat air",
+     "pensil warna",
+     "cat akrilik"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Pensil warna adalah pewarna kering yang mudah dipakai anak untuk mewarnai sketsa busana."
+   },
+   {
+    "tipe": "pg",
+    "q": "Karya diorama termasuk jenis seni rupa berdimensi ....",
+    "opsi": [
+     "dua dimensi",
+     "nol dimensi",
+     "satu dimensi",
+     "tiga dimensi"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Diorama menampilkan objek dengan volume sehingga termasuk karya tiga dimensi."
+   },
+   {
+    "tipe": "pg",
+    "q": "Perbedaan utama seni rupa murni dan terapan terletak pada ....",
+    "opsi": [
+     "harganya",
+     "warnanya",
+     "fungsinya",
+     "ukurannya"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Seni rupa murni untuk ekspresi sedangkan terapan untuk memenuhi kebutuhan praktis."
+   },
+   {
+    "tipe": "isian",
+    "q": "Cat yang terbuat dari resin dan air serta cepat kering setelah dipakai adalah cat ....",
+    "jawaban": [
+     "akrilik",
+     "Akrilik"
+    ],
+    "pembahasan": "Cat akrilik terbuat dari resin dan air sehingga cepat kering."
+   },
+   {
+    "tipe": "isian",
+    "q": "Tahapan terakhir membuat karya tanah liat setelah dibentuk dan dihaluskan adalah ....",
+    "jawaban": [
+     "pembakaran",
+     "Pembakaran",
+     "pemanasan",
+     "Pemanasan"
+    ],
+    "pembahasan": "Pembakaran adalah tahap terakhir agar karya tanah liat menjadi keras dan tahan lama."
+   }
+  ]
+ }
+}

@@ -387,7 +387,7 @@ function resetAll() {
 // Kunci unik siswa: nama|kelas|absen (sama seperti kuis lama).
 // ============================================================
 
-var REMIDI_MAPEL = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila","Bahasa Inggris","Bahasa Jawa","Seni Rupa"];
+var REMIDI_MAPEL = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila","Bahasa Inggris","Bahasa Jawa","Seni Rupa","Budaya Banyumasan"];
 var REMIDI_JENIS = ["Remidian","Pengayaan"];
 var REMIDI_VERSI = ["v2","v3"];
 
@@ -561,7 +561,7 @@ function handleGetAttemptsRemidi(params) {
 // ============================================================
 
 var PR_PAKET = ["PR1","PR2","PR3","PR4","PR5"];
-var PR_MAPEL = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila","Bahasa Inggris","Bahasa Jawa","Seni Rupa"];
+var PR_MAPEL = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila","Bahasa Inggris","Bahasa Jawa","Seni Rupa","Budaya Banyumasan"];
 
 function setupPR() {
   var s = ss();

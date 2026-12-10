@@ -1565,5 +1565,246 @@
     "pembahasan": "Penggilingan (kneading) adalah tahap awal agar tanah liat lembut dan tidak berbusa."
    }
   ]
+ },
+ "Budaya Banyumasan": {
+  "Remidian": [
+   {
+    "tipe": "pg",
+    "q": "Sikap yang baik saat bertemu guru di pagi hari adalah ....",
+    "opsi": [
+     "Menunduk dan pura-pura tidak lihat",
+     "Diam tanpa menyapa",
+     "Berlari menyingkir",
+     "Mengucapkan salam dengan sopan"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Pagi hari wajib mengucap salam kepada guru."
+   },
+   {
+    "tipe": "pg",
+    "q": "Makanan khas Banyumas yang terbuat dari singkong parut berisi oncom lalu digoreng disebut ....",
+    "opsi": [
+     "Rujak",
+     "Combro",
+     "Soto",
+     "Gethuk"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Combro = singkong parut berisi oncom, digoreng."
+   },
+   {
+    "tipe": "pg",
+    "q": "Mendoan adalah makanan khas Banyumas yang terbuat dari ....",
+    "opsi": [
+     "Singkong rebus",
+     "Tempe yang digoreng setengah matang",
+     "Beras ketan",
+     "Jagung bakar"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Mendoan = tempe tipis digoreng setengah matang, lembut."
+   },
+   {
+    "tipe": "pg",
+    "q": "Permainan tradisional Banyumas yang dimainkan dua regu untuk memperebutkan daerah lawan adalah ....",
+    "opsi": [
+     "Bentengan",
+     "Congklak",
+     "Gasing",
+     "Engklek"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Bentengan = dua regu rebut benteng lawan."
+   },
+   {
+    "tipe": "pg",
+    "q": "Kesenian Banyumas yang mengarak perkakas dapur sebagai simbol piwulang rumah tangga disebut ....",
+    "opsi": [
+     "Lengger",
+     "Sintren",
+     "Ebeg",
+     "Begalan"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Begalan = arak perkakas dapur, simbol ajaran rumah tangga."
+   },
+   {
+    "tipe": "pg",
+    "q": "Alat pertanian tradisional untuk membajak tanah sawah yang ditarik kerbau adalah ....",
+    "opsi": [
+     "Arit",
+     "Cangkul",
+     "Ani-ani",
+     "Luku (bajak)"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Luku/bajak ditarik kerbau untuk membajak sawah."
+   },
+   {
+    "tipe": "pg",
+    "q": "Dalam bahasa Banyumasan, kata 'ngapunten' digunakan untuk ....",
+    "opsi": [
+     "Menyapa teman",
+     "Meminta maaf/izin",
+     "Mengucap terima kasih",
+     "Mengucap selamat"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Ngapunten = mohon maaf/permisi (ungkapan sopan)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Soto khas Banyumas yang berasal dari Sokaraja biasanya disajikan dengan ketupat dan ....",
+    "opsi": [
+     "Roti",
+     "Damut (kerupuk kulit)",
+     "Mi instan",
+     "Susu"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Soto Sokaraja disajikan dengan ketupat & damut (kerupuk kulit)."
+   },
+   {
+    "tipe": "pg",
+    "q": "Salah satu alat musik khas dalam kesenian ebeg (kuda lumping) Banyumas adalah ....",
+    "opsi": [
+     "Calung bambu",
+     "Siter",
+     "Biola",
+     "Gitar listrik"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Ebeg diiringi calung bambu/kendang."
+   },
+   {
+    "tipe": "pg",
+    "q": "Alat kecil tradisional untuk memanen padi satu per satu disebut ....",
+    "opsi": [
+     "Sabit besar",
+     "Ani-ani",
+     "Sabuk",
+     "Traktor"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Ani-ani = alat kecil panen padi."
+   },
+   {
+    "tipe": "isian",
+    "q": "Sebelum masuk kelas saat pelajaran sudah berjalan, kita wajib .... kepada guru.",
+    "jawaban": [
+     "izin",
+     "minta izin",
+     "ngajeng",
+     "ngapunten",
+     "nuwun sewu"
+    ],
+    "pembahasan": "Wajib minta izin (ngajeng) dulu."
+   },
+   {
+    "tipe": "isian",
+    "q": "Makanan khas Banyumas berbahan singkong selain combro dan mendoan adalah ....",
+    "jawaban": [
+     "getuk",
+     "getuk singkong",
+     "geblek",
+     "timus",
+     "ketela"
+    ],
+    "pembahasan": "Contoh: getuk singkong, geblek, timus."
+   },
+   {
+    "tipe": "isian",
+    "q": "Dalam permainan bentengan, tiap regu wajib menjaga .... masing-masing.",
+    "jawaban": [
+     "benteng",
+     "markas",
+     "tiang",
+     "pos"
+    ],
+    "pembahasan": "Tiap regu menjaga benteng/markas."
+   },
+   {
+    "tipe": "isian",
+    "q": "Tokoh pemeran yang memimpin acara begalan biasa disebut ....",
+    "jawaban": [
+     "dukun begalan",
+     "dhalang",
+     "cebolang",
+     "ki dhalang"
+    ],
+    "pembahasan": "Pimpin acara: dukun begalan/dalang."
+   },
+   {
+    "tipe": "isian",
+    "q": "Alat pertanian tradisional untuk memotong rumput di sawah disebut ....",
+    "jawaban": [
+     "arit",
+     "sabit",
+     "arit/sabit",
+     "clurit"
+    ],
+    "pembahasan": "Arit/sabit untuk memotong rumput."
+   }
+  ],
+  "Pengayaan": [
+   {
+    "tipe": "pg",
+    "q": "Saat menerima sesuatu dari guru, sikap kita yang baik adalah ....",
+    "opsi": [
+     "Membiarkan saja",
+     "Mengambil dengan tangan kanan sambil menunduk",
+     "Menendang",
+     "Mengambil dengan tangan kiri"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Terima dengan tangan kanan, sopan & menunduk."
+   },
+   {
+    "tipe": "pg",
+    "q": "Geblek adalah makanan khas Banyumas yang terbuat dari ....",
+    "opsi": [
+     "Tepung terigu putih",
+     "Beras ketan",
+     "Wijen",
+     "Singkong yang dipukul-pukul lalu digoreng"
+    ],
+    "jawaban": 3,
+    "pembahasan": "Geblek = singkong dipukul hingga liat, digoreng bentuk gelang."
+   },
+   {
+    "tipe": "pg",
+    "q": "Nilai luhur permainan bentengan bagi anak-anak adalah melatih ....",
+    "opsi": [
+     "Kerja sama dan kekompakan regu",
+     "Keegoisan",
+     "Persaingan tidak sehat",
+     "Kesombongan"
+    ],
+    "jawaban": 0,
+    "pembahasan": "Bentengan melatih kerja sama & kekompakan."
+   },
+   {
+    "tipe": "isian",
+    "q": "Ungkapan sopan Banyumasan untuk meminta izin lewat orang lain adalah ....",
+    "jawaban": [
+     "ngajeng",
+     "nuwun sewu",
+     "ngapunten",
+     "ngijeng"
+    ],
+    "pembahasan": "Ngajeng / nuwun sewu = permisi lewat."
+   },
+   {
+    "tipe": "isian",
+    "q": "Lesung dan alu tradisional digunakan untuk ....",
+    "jawaban": [
+     "menumbuk padi",
+     "membajak",
+     "memotong",
+     "menggoreng"
+    ],
+    "pembahasan": "Lesung & alu untuk menumbuk padi."
+   }
+  ]
  }
 }

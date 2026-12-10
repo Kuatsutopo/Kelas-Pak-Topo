@@ -3,10 +3,10 @@
   "aliasAssigned": true,
   "aliasError": null,
   "automaticAliases": [],
-  "bootedAt": 1796883938517,
-  "buildingAt": 1796883939991,
+  "bootedAt": 1796884996498,
+  "buildingAt": 1796884997430,
   "buildSkipped": false,
-  "createdAt": 1796883938517,
+  "createdAt": 1796884996498,
   "creator": {
     "uid": "rsIqJgW8nZ2mNgLWJvjEMFqI",
     "type": "user",
@@ -14,11 +14,11 @@
   },
   "deletedAt": null,
   "duration": {
-    "startTime": 1796883939991,
-    "timeToReady": 2461
+    "startTime": 1796884997430,
+    "timeToReady": 2081
   },
-  "id": "dpl_GX1gBxd64nGgW8v6KpR9wicZtSqJ",
-  "initReadyAt": 1796883942452,
+  "id": "dpl_EBauuAEm7MkYfQ3R5SrUdCr7zhu8",
+  "initReadyAt": 1796884999511,
   "name": "kelas-pak-topo",
   "meta": {},
   "originCacheRegion": "iad1",
@@ -28,7 +28,7 @@
     "framework": null
   },
   "public": false,
-  "ready": 1796883942452,
+  "ready": 1796884999511,
   "readyState": "READY",
   "readySubstate": "STAGED",
   "regions": [
@@ -42,7 +42,7 @@
     "slug": "kuat-sutopos-projects"
   },
   "type": "LAMBDAS",
-  "url": "kelas-pak-topo-7wzq3gi7g-kuat-sutopos-projects.vercel.app",
+  "url": "kelas-pak-topo-9heo0k44w-kuat-sutopos-projects.vercel.app",
   "version": 2,
   "previewCommentsEnabled": true,
   "oidcTokenClaims": {
@@ -54,21 +54,21 @@
     "owner_id": "team_Q9R1HwHoVl3HW6B6L2iOcrye",
     "project": "kelas-pak-topo",
     "project_id": "prj_an3h79Am7iHs7UULBYyrVh3Fejzv",
-    "deployment_id": "dpl_GX1gBxd64nGgW8v6KpR9wicZtSqJ",
+    "deployment_id": "dpl_EBauuAEm7MkYfQ3R5SrUdCr7zhu8",
     "environment": "preview",
     "plan": "hobby"
   },
   "lambdas": [
     {
-      "id": "bld_a3o3e1aos",
-      "createdAt": 1796883938467,
+      "id": "bld_25zw83lnq",
+      "createdAt": 1796884996438,
       "entrypoint": ".",
       "readyState": "READY",
-      "readyStateAt": 1796883938467,
+      "readyStateAt": 1796884996438,
       "output": []
     }
   ],
-  "aliasAssignedAt": 1796883942563,
+  "aliasAssignedAt": 1796884999626,
   "build": {
     "env": [
       "CI",
@@ -249,7 +249,7 @@
     "VERCEL_VDC_REMOTE_CACHE_ENABLED"
   ],
   "functions": null,
-  "inspectorUrl": "https://vercel.com/kuat-sutopos-projects/kelas-pak-topo/GX1gBxd64nGgW8v6KpR9wicZtSqJ",
+  "inspectorUrl": "https://vercel.com/kuat-sutopos-projects/kelas-pak-topo/EBauuAEm7MkYfQ3R5SrUdCr7zhu8",
   "isInConcurrentBuildsQueue": false,
   "isInSystemBuildsQueue": false,
   "ownerId": "team_Q9R1HwHoVl3HW6B6L2iOcrye",

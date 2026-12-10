@@ -1,0 +1,621 @@
+{
+ "Matematika": [
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 419 + 276 = ...",
+   "opsi": [
+    "695",
+    "705",
+    "595",
+    "685"
+   ],
+   "jawaban": 0,
+   "pembahasan": "419+276 → 695."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 800 − 319 = ...",
+   "opsi": [
+    "481",
+    "471",
+    "491",
+    "581"
+   ],
+   "jawaban": 0,
+   "pembahasan": "800−319 = 481."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 63 × 14 = ...",
+   "opsi": [
+    "782",
+    "872",
+    "892",
+    "882"
+   ],
+   "jawaban": 3,
+   "pembahasan": "63×14 = 882."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 918 ÷ 9 = ...",
+   "opsi": [
+    "108",
+    "102",
+    "92",
+    "112"
+   ],
+   "jawaban": 1,
+   "pembahasan": "918÷9 = 102."
+  },
+  {
+   "tipe": "pg",
+   "q": "FPB dari 18 dan 24 adalah ...",
+   "opsi": [
+    "3",
+    "2",
+    "6",
+    "9"
+   ],
+   "jawaban": 2,
+   "pembahasan": "FPB 18 & 24 = 6."
+  },
+  {
+   "tipe": "isian",
+   "q": "KPK dari 5 dan 12 adalah ...",
+   "jawaban": [
+    "60"
+   ],
+   "pembahasan": "KPK 5 & 12 = 60."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pecahan senilai dari 1/4 = ... /8 adalah ...",
+   "jawaban": [
+    "2"
+   ],
+   "pembahasan": "1/4 = 2/8."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pola bilangan 8, 16, 24, 32, ... suku berikutnya adalah ...",
+   "jawaban": [
+    "40"
+   ],
+   "pembahasan": "Bertambah 8. 32+8=40."
+  }
+ ],
+ "Bahasa Indonesia": [
+  {
+   "tipe": "pg",
+   "q": "Sinonim dari kata \"cantik\" adalah ...",
+   "opsi": [
+    "kusut",
+    "jelek",
+    "kusut",
+    "indah"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Cantik ≈ indah."
+  },
+  {
+   "tipe": "pg",
+   "q": "Antonim dari kata \"kuat\" adalah ...",
+   "opsi": [
+    "lemah",
+    "ringan",
+    "kecil",
+    "lembut"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Lawan kuat = lemah."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kalimat berita (pernyataan) diakhiri dengan tanda ...",
+   "opsi": [
+    "seru (!)",
+    "titik dua (:)",
+    "tanya (?)",
+    "titik (.)"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Kalimat berita diakhiri titik."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kata ganti yang merujuk pada orang ketiga adalah ...",
+   "opsi": [
+    "saya",
+    "dia",
+    "kami",
+    "kamu"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Orang ketiga = dia, ia, beliau."
+  },
+  {
+   "tipe": "pg",
+   "q": "Tempat dan waktu terjadinya suatu cerita disebut ...",
+   "opsi": [
+    "alur",
+    "tema",
+    "latar",
+    "tokoh"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Latar (setting)."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sinonim dari kata \"takut\" adalah ...",
+   "jawaban": [
+    "gentar",
+    "ngeri",
+    "gentar/ngeri"
+   ],
+   "pembahasan": "Takut ≈ gentar."
+  },
+  {
+   "tipe": "isian",
+   "q": "Antonim dari kata \"kaya\" adalah ...",
+   "jawaban": [
+    "miskin"
+   ],
+   "pembahasan": "Lawan kaya = miskin."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kalimat yang diakhiri tanda seru (!) dapat berupa kalimat seru atau kalimat ...",
+   "jawaban": [
+    "perintah",
+    "perintah/ajakan"
+   ],
+   "pembahasan": "Perintah juga diakhiri (!)."
+  }
+ ],
+ "IPAS": [
+  {
+   "tipe": "pg",
+   "q": "Energi yang dihasilkan kompor gas saat memasak adalah energi ...",
+   "opsi": [
+    "gerak",
+    "panas",
+    "cahaya",
+    "bunyi"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Kompor → panas."
+  },
+  {
+   "tipe": "pg",
+   "q": "Saat mentega dipanaskan, wujudnya berubah dari ...",
+   "opsi": [
+    "cair ke gas",
+    "cair ke padat",
+    "padat ke cair",
+    "padat ke gas"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Mentega meleleh: padat → cair."
+  },
+  {
+   "tipe": "pg",
+   "q": "Fungsi akar pada tumbuhan adalah ...",
+   "opsi": [
+    "menyerap air dan zat hara",
+    "bernapas",
+    "fotosintesis",
+    "berkembang biak"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Akar menyerap air & zat hara."
+  },
+  {
+   "tipe": "pg",
+   "q": "Perambatan cahaya matahari bersifat ...",
+   "opsi": [
+    "lengkung",
+    "lurus",
+    "zig-zag",
+    "melingkar"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Cahaya merambat lurus."
+  },
+  {
+   "tipe": "pg",
+   "q": "Saat air membeku di freezer, wujudnya berubah dari ...",
+   "opsi": [
+    "cair ke padat",
+    "padat ke cair",
+    "gas ke cair",
+    "cair ke gas"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Cair → padat."
+  },
+  {
+   "tipe": "isian",
+   "q": "Baterai menyimpan energi dalam bentuk energi ...",
+   "jawaban": [
+    "kimia",
+    "kimia/listrik"
+   ],
+   "pembahasan": "Energi kimia."
+  },
+  {
+   "tipe": "isian",
+   "q": "Uap air di udara berubah menjadi titik air (embun). Perubahan wujud ini disebut ...",
+   "jawaban": [
+    "kondensasi",
+    "mengembun",
+    "kondensasi/mengembun"
+   ],
+   "pembahasan": "Kondensasi."
+  },
+  {
+   "tipe": "isian",
+   "q": "Bagian tumbuhan yang menjadi tempat fotosintesis adalah ...",
+   "jawaban": [
+    "daun",
+    "daun/hijau"
+   ],
+   "pembahasan": "Daun."
+  }
+ ],
+ "Pendidikan Pancasila": [
+  {
+   "tipe": "pg",
+   "q": "Lambang sila ke-1 Pancasila adalah ...",
+   "opsi": [
+    "kepala banteng",
+    "rantai",
+    "pohon beringin",
+    "bintang"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Sila ke-1: bintang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Rumusan sila kedua Pancasila adalah ...",
+   "opsi": [
+    "Persatuan Indonesia",
+    "Ketuhanan Yang Maha Esa",
+    "Kemanusiaan yang adil dan beradab",
+    "Keadilan sosial"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Sila ke-2."
+  },
+  {
+   "tipe": "pg",
+   "q": "Padi dan kapas melambangkan sila ke-...",
+   "opsi": [
+    "3",
+    "2",
+    "5",
+    "1"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Padi & kapas = sila ke-5."
+  },
+  {
+   "tipe": "pg",
+   "q": "Lambang resmi negara Indonesia bernama ...",
+   "opsi": [
+    "pohon beringin",
+    "bintang",
+    "Garuda Pancasila",
+    "burung merpati"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Garuda Pancasila."
+  },
+  {
+   "tipe": "pg",
+   "q": "Warna bendera negara Indonesia adalah ...",
+   "opsi": [
+    "Putih Merah",
+    "Merah Putih",
+    "Biru Kuning",
+    "Hijau Putih"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Merah Putih."
+  },
+  {
+   "tipe": "isian",
+   "q": "Lambang sila ke-2 Pancasila adalah ...",
+   "jawaban": [
+    "rantai"
+   ],
+   "pembahasan": "Rantai."
+  },
+  {
+   "tipe": "isian",
+   "q": "Bunyi sila ketiga Pancasila adalah ...",
+   "jawaban": [
+    "Persatuan Indonesia",
+    "persatuan indonesia"
+   ],
+   "pembahasan": "Persatuan Indonesia."
+  },
+  {
+   "tipe": "isian",
+   "q": "Hak anak ketika belajar di sekolah adalah memperoleh ...",
+   "jawaban": [
+    "pendidikan",
+    "pendidikan/pelajaran"
+   ],
+   "pembahasan": "Pendidikan."
+  }
+ ],
+ "Bahasa Inggris": [
+  {
+   "tipe": "pg",
+   "q": "Before breakfast, Siti always ... her teeth.",
+   "opsi": [
+    "takes",
+    "goes",
+    "has",
+    "brushes"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Menggosok gigi = brush teeth → brushes (she)."
+  },
+  {
+   "tipe": "pg",
+   "q": "What time is it? 'half past seven' = ...",
+   "opsi": [
+    "07.00",
+    "07.30",
+    "07.15",
+    "08.30"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Half past seven = 07.30."
+  },
+  {
+   "tipe": "pg",
+   "q": "Sugar is sweet, but salt is ...",
+   "opsi": [
+    "sweet",
+    "bitter",
+    "sour",
+    "salty"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Garam asin = salty."
+  },
+  {
+   "tipe": "pg",
+   "q": "Andi plays with a toy that has four wheels. It is a ...",
+   "opsi": [
+    "kite",
+    "car",
+    "doll",
+    "ball"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Mobil-mobilan punya 4 roda."
+  },
+  {
+   "tipe": "pg",
+   "q": "A book has four sides, two long and two short. Its shape is a ...",
+   "opsi": [
+    "triangle",
+    "rectangle",
+    "square",
+    "circle"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Persegi panjang = rectangle."
+  },
+  {
+   "tipe": "isian",
+   "q": "We say ... when we meet friends in the afternoon.",
+   "jawaban": [
+    "good afternoon",
+    "Good afternoon"
+   ],
+   "pembahasan": "Sapaan siang = Good afternoon."
+  },
+  {
+   "tipe": "isian",
+   "q": "After waking up, I ... a bath and put on my uniform.",
+   "jawaban": [
+    "take",
+    "have"
+   ],
+   "pembahasan": "Mandi = take/have a bath."
+  },
+  {
+   "tipe": "isian",
+   "q": "A robot toy can move and ... like a person.",
+   "jawaban": [
+    "walk",
+    "talk",
+    "move"
+   ],
+   "pembahasan": "Robot bisa berjalan/bicara = walk/talk."
+  }
+ ],
+ "Bahasa Jawa": [
+  {
+   "tipe": "pg",
+   "q": "Guru lagu ing geguritan yaiku pungkasan ...",
+   "opsi": [
+    "pumbarab (vokal) baris",
+    "paraga",
+    "baris",
+    "wanda baris"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Guru lagu mratelak pungkasan pumbarab (vokal) baris Geguritan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Wirama ing geguritan yaiku ...",
+   "opsi": [
+    "gunggung baris",
+    "ritme kanggo ditalokake",
+    "pamirahe paraga",
+    "pamilihan tembung"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Wirama yaiku ritme/irama kanggo mbedani endahing wacan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Crita wayang Bima ngajak bocah supaya ...",
+   "opsi": [
+    "mlaku goroh",
+    "wani mbangun kebecikan",
+    "nyolong dhuwit",
+    "janji goroh"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Crita wayang Bima ngajak bocah wani nindakake kabecikan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Cething iku perkakas dapur kanggo ...",
+   "opsi": [
+    "ngiris sayur",
+    "nampan segan/beras",
+    "ngresiki",
+    "masak beras"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Cething yaiku papan kanggo nampan segan utawa beras."
+  },
+  {
+   "tipe": "pg",
+   "q": "Alat tani kanggo mbajak ngecrahake lemah jenenge ...",
+   "opsi": [
+    "pacul",
+    "ani-ani",
+    "garu",
+    "singkal"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Singkal yaiku alat kang dienggo mbajak ngecrahake lemah."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sandhangan suku ngasilake swara ....",
+   "jawaban": [
+    "u"
+   ],
+   "pembahasan": "Sandhangan suku ngasilake swara 'u'."
+  },
+  {
+   "tipe": "isian",
+   "q": "Panganan khas Banyumas digawe saka tempe dipacem jenenge ....",
+   "jawaban": [
+    "mendoan",
+    "mendo"
+   ],
+   "pembahasan": "Mendoan yaiku tempe kang dipacem lan digoreng setengah mateng."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sifat Yudhistira yaiku jujur, sabar, lan ....",
+   "jawaban": [
+    "bijaksana"
+   ],
+   "pembahasan": "Yudhistira diciri jujur (ngajaba), sabar, lan bijaksana."
+  }
+ ],
+ "Seni Rupa": [
+  {
+   "tipe": "pg",
+   "q": "Bahan mineral padat yang tidak larut dalam air adalah ....",
+   "opsi": [
+    "gips",
+    "lilin",
+    "plastisin",
+    "sabun"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Gips mineral padat yang tidak larut dalam air."
+  },
+  {
+   "tipe": "pg",
+   "q": "Alat potong yang dipakai memotong kertas saat membuat sketsa busana adalah ....",
+   "opsi": [
+    "palet",
+    "penghapus",
+    "gunting",
+    "kuas"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Gunting dipakai memotong kertas dengan tepi rapi."
+  },
+  {
+   "tipe": "pg",
+   "q": "Bahan keras alam yang tumbuh di hutan dan dipakai membuat ukiran adalah ....",
+   "opsi": [
+    "kaca",
+    "plastik",
+    "kayu",
+    "karet"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Kayu adalah bahan keras alam dari hutan yang dipakai membuat ukiran."
+  },
+  {
+   "tipe": "pg",
+   "q": "Tanah liat memiliki sifat lembut dan ....",
+   "opsi": [
+    "keras",
+    "plastis",
+    "transparan",
+    "rapuh"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Tanah liat bersifat lembut dan plastis sehingga mudah dibentuk."
+  },
+  {
+   "tipe": "pg",
+   "q": "Pisau yang tajam dipakai untuk memotong kertas tebal atau karton adalah ....",
+   "opsi": [
+    "pisau mentega",
+    "kuas",
+    "cutter",
+    "gunting kuku"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Cutter adalah pisau tajam untuk memotong kertas tebal atau karton."
+  },
+  {
+   "tipe": "isian",
+   "q": "Bahan transparan yang dipakai untuk jendela adalah ....",
+   "jawaban": [
+    "kaca",
+    "Kaca"
+   ],
+   "pembahasan": "Kaca transparan dan dipakai untuk jendela."
+  },
+  {
+   "tipe": "isian",
+   "q": "Alat potong berbentuk pisau kecil yang dapat diganti mata pisaunya adalah ....",
+   "jawaban": [
+    "cutter",
+    "Cutter"
+   ],
+   "pembahasan": "Cutter adalah alat potong dengan mata pisau yang dapat diganti."
+  },
+  {
+   "tipe": "isian",
+   "q": "Bahan keras alam berwarna hijau yang dipakai membuat anyaman dan tiang adalah ....",
+   "jawaban": [
+    "bambu",
+    "Bambu"
+   ],
+   "pembahasan": "Bambu adalah bahan alam yang dipakai membuat anyaman dan tiang."
+  }
+ ]
+}

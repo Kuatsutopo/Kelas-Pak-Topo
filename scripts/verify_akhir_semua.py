@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Verifikasi akhir: v2, v3, PR1-5 (7 mapel) + backend + duplikasi global."""
+"""Verifikasi akhir: v2, v3, PR1-5 (8 mapel) + backend + duplikasi global."""
 import os, re, json, base64
 
 DL = "/home/z/my-project/download"
 BE = os.path.join(DL, "apps_script_backend")
 DATA = "/home/z/my-project/scripts/data"
-MAPEL = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila","Bahasa Inggris","Bahasa Jawa","Seni Rupa"]
+MAPEL = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila","Bahasa Inggris","Bahasa Jawa","Seni Rupa","Budaya Banyumasan"]
 
 def extract_js(html):
     m = re.search(r'<script>(.*?)</script>', html, re.S)
@@ -71,7 +71,7 @@ for fn, tag in files:
     # Untuk PR: struktur {mapel: [...]}
     is_remidi = tag in ("v2","v3")
     mapel_ok = all(mp in soal for mp in MAPEL)
-    print(f"  [{'OK' if mapel_ok else 'GAGAL'}] 7 mapel ada: {list(soal.keys())}")
+    print(f"  [{'OK' if mapel_ok else 'GAGAL'}] 8 mapel ada: {list(soal.keys())}")
     if not mapel_ok: allok=False; continue
     ok_strukt = True
     for mp in MAPEL:
@@ -113,8 +113,8 @@ be = {
     "case attemptsPR": "case \"attemptsPR\"" in code,
     "case submitRemidi": "case \"submitRemidi\"" in code,
     "case attemptsRemidi": "case \"attemptsRemidi\"" in code,
-    "REMIDI_MAPEL 7 mapel": "Bahasa Inggris\",\"Bahasa Jawa\",\"Seni Rupa" in code.split("var REMIDI_MAPEL")[1].split("function")[0],
-    "PR_MAPEL 7 mapel": "Bahasa Inggris\",\"Bahasa Jawa\",\"Seni Rupa" in code.split("var PR_MAPEL")[1].split("function")[0],
+    "REMIDI_MAPEL 8 mapel": "Bahasa Inggris\",\"Bahasa Jawa\",\"Seni Rupa\",\"Budaya Banyumasan" in code.split("var REMIDI_MAPEL")[1].split("function")[0],
+    "PR_MAPEL 8 mapel": "Bahasa Inggris\",\"Bahasa Jawa\",\"Seni Rupa\",\"Budaya Banyumasan" in code.split("var PR_MAPEL")[1].split("function")[0],
     "setupPR": "function setupPR" in code,
     "sheet PR_Hasil/PR_Rekap": "PR_Hasil" in code and "PR_Rekap" in code,
     "menu Setup Sheet PR": "Setup Sheet PR" in code,

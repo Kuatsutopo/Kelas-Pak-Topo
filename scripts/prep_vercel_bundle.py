@@ -35,8 +35,18 @@ for f in html_files:
 # Salin logo
 for f in ["logo-sd-512.png", "logo-sd-256.png"]:
     src = os.path.join(DL, f)
+    if not os.path.exists(src):
+        src = os.path.join("/home/z/my-project/public", f)  # fallback dari public/
     if os.path.exists(src):
         shutil.copy2(src, os.path.join(OUT, f))
         print(f"  + {f}")
+
+# Salin landing index.html + vercel.json (file statis tambahan)
+EXTRA = "/home/z/my-project/scripts/vercel_static"
+for f in ["index.html", "vercel.json"]:
+    src = os.path.join(EXTRA, f)
+    if os.path.exists(src):
+        shutil.copy2(src, os.path.join(OUT, f))
+        print(f"  + {f} (dari vercel_static/)")
 
 print(f"\nTotal file di {OUT}: {len(os.listdir(OUT))}")

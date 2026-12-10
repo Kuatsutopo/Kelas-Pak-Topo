@@ -14,6 +14,7 @@ BARU_FILES = {
     "Bahasa Inggris": "baru_inggris.json",
     "Bahasa Jawa": "baru_jawa.json",
     "Seni Rupa": "baru_rupa.json",
+    "Budaya Banyumasan": "baru_banyumas.json",
 }
 
 # Mapping: paket_key_di_baru → (target_file, struktur target)
@@ -82,7 +83,7 @@ for n in [1,2,3,4,5]:
     print(f"  → pr{n}: {len(d)} mapel, total soal {sum(len(d[m]) for m in d)}")
 
 # ===== Cek duplikasi GLOBAL =====
-print("\n=== Cek duplikasi teks soal GLOBAL (v2,v3,PR1-5 × 7 mapel) ===")
+print("\n=== Cek duplikasi teks soal GLOBAL (v2,v3,PR1-5 × 8 mapel) ===")
 seen = {}
 dups = []
 total = 0

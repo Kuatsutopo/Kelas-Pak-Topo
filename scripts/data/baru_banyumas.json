@@ -1,0 +1,953 @@
+{
+ "v2_Remidian": [
+  {
+   "tipe": "pg",
+   "q": "Sikap yang baik saat bertemu guru di pagi hari adalah ....",
+   "opsi": [
+    "Menunduk dan pura-pura tidak lihat",
+    "Mengucapkan salam dengan sopan",
+    "Berlari menyingkir",
+    "Diam tanpa menyapa"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Pagi hari wajib mengucap salam kepada guru."
+  },
+  {
+   "tipe": "pg",
+   "q": "Makanan khas Banyumas yang terbuat dari singkong parut berisi oncom lalu digoreng disebut ....",
+   "opsi": [
+    "Gethuk",
+    "Combro",
+    "Soto",
+    "Rujak"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Combro = singkong parut berisi oncom, digoreng."
+  },
+  {
+   "tipe": "pg",
+   "q": "Mendoan adalah makanan khas Banyumas yang terbuat dari ....",
+   "opsi": [
+    "Tempe yang digoreng setengah matang",
+    "Singkong rebus",
+    "Beras ketan",
+    "Jagung bakar"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Mendoan = tempe tipis digoreng setengah matang, lembut."
+  },
+  {
+   "tipe": "pg",
+   "q": "Permainan tradisional Banyumas yang dimainkan dua regu untuk memperebutkan daerah lawan adalah ....",
+   "opsi": [
+    "Congklak",
+    "Bentengan",
+    "Gasing",
+    "Engklek"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Bentengan = dua regu rebut benteng lawan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kesenian Banyumas yang mengarak perkakas dapur sebagai simbol piwulang rumah tangga disebut ....",
+   "opsi": [
+    "Ebeg",
+    "Begalan",
+    "Lengger",
+    "Sintren"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Begalan = arak perkakas dapur, simbol ajaran rumah tangga."
+  },
+  {
+   "tipe": "pg",
+   "q": "Alat pertanian tradisional untuk membajak tanah sawah yang ditarik kerbau adalah ....",
+   "opsi": [
+    "Cangkul",
+    "Ani-ani",
+    "Luku (bajak)",
+    "Arit"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Luku/bajak ditarik kerbau untuk membajak sawah."
+  },
+  {
+   "tipe": "pg",
+   "q": "Dalam bahasa Banyumasan, kata 'ngapunten' digunakan untuk ....",
+   "opsi": [
+    "Mengucap selamat",
+    "Meminta maaf/izin",
+    "Menyapa teman",
+    "Mengucap terima kasih"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Ngapunten = mohon maaf/permisi (ungkapan sopan)."
+  },
+  {
+   "tipe": "pg",
+   "q": "Soto khas Banyumas yang berasal dari Sokaraja biasanya disajikan dengan ketupat dan ....",
+   "opsi": [
+    "Susu",
+    "Damut (kerupuk kulit)",
+    "Roti",
+    "Mi instan"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Soto Sokaraja disajikan dengan ketupat & damut (kerupuk kulit)."
+  },
+  {
+   "tipe": "pg",
+   "q": "Salah satu alat musik khas dalam kesenian ebeg (kuda lumping) Banyumas adalah ....",
+   "opsi": [
+    "Gitar listrik",
+    "Siter",
+    "Calung bambu",
+    "Biola"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Ebeg diiringi calung bambu/kendang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Alat kecil tradisional untuk memanen padi satu per satu disebut ....",
+   "opsi": [
+    "Traktor",
+    "Ani-ani",
+    "Sabit besar",
+    "Sabuk"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Ani-ani = alat kecil panen padi."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sebelum masuk kelas saat pelajaran sudah berjalan, kita wajib .... kepada guru.",
+   "jawaban": [
+    "izin",
+    "minta izin",
+    "ngajeng",
+    "ngapunten",
+    "nuwun sewu"
+   ],
+   "pembahasan": "Wajib minta izin (ngajeng) dulu."
+  },
+  {
+   "tipe": "isian",
+   "q": "Makanan khas Banyumas berbahan singkong selain combro dan mendoan adalah ....",
+   "jawaban": [
+    "getuk",
+    "getuk singkong",
+    "geblek",
+    "timus",
+    "ketela"
+   ],
+   "pembahasan": "Contoh: getuk singkong, geblek, timus."
+  },
+  {
+   "tipe": "isian",
+   "q": "Dalam permainan bentengan, tiap regu wajib menjaga .... masing-masing.",
+   "jawaban": [
+    "benteng",
+    "markas",
+    "tiang",
+    "pos"
+   ],
+   "pembahasan": "Tiap regu menjaga benteng/markas."
+  },
+  {
+   "tipe": "isian",
+   "q": "Tokoh pemeran yang memimpin acara begalan biasa disebut ....",
+   "jawaban": [
+    "dukun begalan",
+    "dhalang",
+    "cebolang",
+    "ki dhalang"
+   ],
+   "pembahasan": "Pimpin acara: dukun begalan/dalang."
+  },
+  {
+   "tipe": "isian",
+   "q": "Alat pertanian tradisional untuk memotong rumput di sawah disebut ....",
+   "jawaban": [
+    "arit",
+    "sabit",
+    "arit/sabit",
+    "clurit"
+   ],
+   "pembahasan": "Arit/sabit untuk memotong rumput."
+  }
+ ],
+ "v2_Pengayaan": [
+  {
+   "tipe": "pg",
+   "q": "Saat menerima sesuatu dari guru, sikap kita yang baik adalah ....",
+   "opsi": [
+    "Mengambil dengan tangan kiri",
+    "Mengambil dengan tangan kanan sambil menunduk",
+    "Membiarkan saja",
+    "Menendang"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Terima dengan tangan kanan, sopan & menunduk."
+  },
+  {
+   "tipe": "pg",
+   "q": "Geblek adalah makanan khas Banyumas yang terbuat dari ....",
+   "opsi": [
+    "Singkong yang dipukul-pukul lalu digoreng",
+    "Beras ketan",
+    "Wijen",
+    "Tepung terigu putih"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Geblek = singkong dipukul hingga liat, digoreng bentuk gelang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Nilai luhur permainan bentengan bagi anak-anak adalah melatih ....",
+   "opsi": [
+    "Kerja sama dan kekompakan regu",
+    "Kesombongan",
+    "Keegoisan",
+    "Persaingan tidak sehat"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Bentengan melatih kerja sama & kekompakan."
+  },
+  {
+   "tipe": "isian",
+   "q": "Ungkapan sopan Banyumasan untuk meminta izin lewat orang lain adalah ....",
+   "jawaban": [
+    "ngajeng",
+    "nuwun sewu",
+    "ngapunten",
+    "ngijeng"
+   ],
+   "pembahasan": "Ngajeng / nuwun sewu = permisi lewat."
+  },
+  {
+   "tipe": "isian",
+   "q": "Lesung dan alu tradisional digunakan untuk ....",
+   "jawaban": [
+    "menumbuk padi",
+    "membajak",
+    "memotong",
+    "menggoreng"
+   ],
+   "pembahasan": "Lesung & alu untuk menumbuk padi."
+  }
+ ],
+ "v3_Remidian": [
+  {
+   "tipe": "pg",
+   "q": "Tata krama yang baik saat pulang sekolah adalah ....",
+   "opsi": [
+    "Langsung pulang tanpa pamit",
+    "Pamit dan mengucap salam kepada guru, lalu pulang tertib",
+    "Bermain dulu",
+    "Tidur di kelas"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Pulang: pamit & salam, lalu tertib."
+  },
+  {
+   "tipe": "pg",
+   "q": "Getuk goreng, makanan khas Banyumas, terbuat dari bahan utama ....",
+   "opsi": [
+    "Singkong",
+    "Wijen",
+    "Tepung terigu",
+    "Jagung"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Getuk goreng bahan dasar singkong."
+  },
+  {
+   "tipe": "pg",
+   "q": "Permainan engklek (asal Banyumas) dimainkan dengan melompat di atas ....",
+   "opsi": [
+    "Papan bernomor yang digambar di tanah",
+    "Kolam air",
+    "Meja",
+    "Tali"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Engklek: lompat di papan/nomor di tanah."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kesenian lengger adalah tarian khas Banyumas yang biasanya dibawakan oleh ....",
+   "opsi": [
+    "Laki-laki dewasa",
+    "Penari perempuan dengan iringan calung",
+    "Anak kecil saja",
+    "Banyak pria tua"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Lengger: penari perempuan diiringi calung."
+  },
+  {
+   "tipe": "pg",
+   "q": "Sintren adalah kesenian tari khas Banyumas yang berkaitan dengan ....",
+   "opsi": [
+    "Kuda lumping",
+    "Tarian perempuan yang 'kerauhan' (kesurupan) dengan iringan gamelan",
+    "Tinju",
+    "Balap sepeda"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Sintren: penari perempuan 'kerauhan', iringan gamelan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Nasi yang dibungkus daun pisang khas Banyumas untuk bekal/dijual disebut ....",
+   "opsi": [
+    "Nasi kuning",
+    "Nasi berbahut (berbungkus)",
+    "Nasi goreng",
+    "Nasi uduk Jakarta"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Nasi berbahut = nasi berbungkus daun pisang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Bahasa Banyumasan termasuk dalam rumpun bahasa ....",
+   "opsi": [
+    "Jawa ngoko Banyumasan (basa ngapak)",
+    "Sunda",
+    "Melayu",
+    "Bugis"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Basa Ngapak = dialek Jawa Banyumasan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Sedekah bumi adalah tradisi warga Banyumas untuk ....",
+   "opsi": [
+    "Mengarak hasil bumi sebagai ungkapan syukur kepada Tuhan",
+    "Berperang",
+    "Merusak tanaman",
+    "Berjudi"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Sedekah bumi = syukur hasil bumi."
+  },
+  {
+   "tipe": "pg",
+   "q": "Wadah tradisional dari bambu untuk menyimpan/membawa padi disebut ....",
+   "opsi": [
+    "Keranjang plastik",
+    "Krendang/anyaman bambu",
+    "Kardus",
+    "Ember"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Krendang/anyaman bambu untuk padi/hasil bumi."
+  },
+  {
+   "tipe": "pg",
+   "q": "Tradisi nyadran (nyekar) di Banyumas dilakukan dengan ....",
+   "opsi": [
+    "Ziarah & doa di makam leluhur sebelum Ramadhan",
+    "Berburu hewan",
+    "Membakar hutan",
+    "Pesta dansa"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Nyadran = ziarah makam & doa sebelum Ramadhan."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sikap sopan Banyumasan saat menerima tamu adalah dengan .... dan menyambut ramah.",
+   "jawaban": [
+    "salam",
+    "ngaturaken salam",
+    "sugeng rawuh",
+    "mantuk"
+   ],
+   "pembahasan": "Sambut tamu: salam & 'sugeng rawuh' (selamat datang)."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kue khas Banyumas dari singkong yang dipukul-pukul lalu digoreng bentuk gelang disebut ....",
+   "jawaban": [
+    "geblek",
+    "gebleg",
+    "jawawut",
+    "getuk"
+   ],
+   "pembahasan": "Geblek = singkong pukul, goreng bentuk gelang."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kepala regu dalam permainan bentengan bertugas .... markas/benteng sendiri.",
+   "jawaban": [
+    "menjaga",
+    "njaga",
+    "jaga",
+    "mbela"
+   ],
+   "pembahasan": "Kepala regu menjaga benteng sendiri."
+  },
+  {
+   "tipe": "isian",
+   "q": "Calung adalah alat musik tradisional Banyumas yang terbuat dari ....",
+   "jawaban": [
+    "bambu",
+    "kayu jati",
+    "besi",
+    "tembaga"
+   ],
+   "pembahasan": "Calung terbuat dari bambu."
+  },
+  {
+   "tipe": "isian",
+   "q": "Alat tradisional untuk menggemburkan tanah di kebun/sawah adalah ....",
+   "jawaban": [
+    "cangkul",
+    "pacul",
+    "cangkul/pacul",
+    "ajak"
+   ],
+   "pembahasan": "Cangkul/pacul untuk menggemburkan tanah."
+  }
+ ],
+ "v3_Pengayaan": [
+  {
+   "tipe": "pg",
+   "q": "Saat bertemu orang tua teman di jalan, sikap kita yang baik adalah ....",
+   "opsi": [
+    "Pura-pura tidak kenal",
+    "Mengucap salam dan menegur dengan sopan",
+    "Berlalu cepat",
+    "Melotot"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Salam & tegur sopan kepada orang tua teman."
+  },
+  {
+   "tipe": "pg",
+   "q": "Timus adalah makanan khas Banyumas yang terbuat dari ....",
+   "opsi": [
+    "Singkong/ketela yang diolah manis dan dikukus",
+    "Daging",
+    "Ikan",
+    "Roti tawar"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Timus = singkong diolah manis, dikukus."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kerja sama dalam permainan bentengan terlihat saat pemain ....",
+   "opsi": [
+    "Saling membantu menjaga & menyerang benteng lawan",
+    "Saling menjatuhkan",
+    "Bermain sendiri",
+    "Mengalahkan teman sendiri"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Bentengan: saling bantu jaga & serang benteng lawan."
+  },
+  {
+   "tipe": "isian",
+   "q": "Ungkapan terima kasih dalam bahasa Banyumasan adalah ....",
+   "jawaban": [
+    "matur nuwun",
+    "nuwun",
+    "matur thanks",
+    "suwun"
+   ],
+   "pembahasan": "Matur nuwun / suwun = terima kasih."
+  },
+  {
+   "tipe": "isian",
+   "q": "Alat tradisional dari kayu untuk menumbuk padi disebut .... dan alu.",
+   "jawaban": [
+    "lesung",
+    "lumpang",
+    "lusu",
+    "lessung"
+   ],
+   "pembahasan": "Lesung (lumpang) & alu menumbuk padi."
+  }
+ ],
+ "PR1": [
+  {
+   "tipe": "pg",
+   "q": "Sikap yang baik saat guru menjelaskan di kelas adalah ....",
+   "opsi": [
+    "Bermain HP",
+    "Mendengarkan dengan tenang dan menyiapkan buku",
+    "Tidur",
+    "Berbicara dengan teman"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Dengarkan guru, siapkan buku, tenang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Makanan khas Banyumas yang berbahan dasar singkong berisi oncom adalah ....",
+   "opsi": [
+    "Combro",
+    "Sate",
+    "Rendang",
+    "Gado-gado"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Combro = singkong + oncom."
+  },
+  {
+   "tipe": "pg",
+   "q": "Permainan tradisional yang dimainkan dua regu untuk merebut benteng lawan disebut ....",
+   "opsi": [
+    "Bentengan",
+    "Catur",
+    "Gasing",
+    "Ludo"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Bentengan: dua regu rebut benteng."
+  },
+  {
+   "tipe": "pg",
+   "q": "Begalan adalah kesenian Banyumas yang berkaitan dengan ....",
+   "opsi": [
+    "Arak perkakas dapur sebagai ajaran rumah tangga",
+    "Tinju",
+    "Balap motor",
+    "Tembang pop"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Begalan = arak perkakas dapur."
+  },
+  {
+   "tipe": "pg",
+   "q": "Alat untuk membajak sawah yang ditarik kerbau adalah ....",
+   "opsi": [
+    "Luku",
+    "Traktor",
+    "Cangkul",
+    "Sabit"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Luku/bajak ditarik kerbau."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sebelum masuk kelas saat terlambat, kita harus .... kepada guru.",
+   "jawaban": [
+    "izin",
+    "minta izin",
+    "ngajeng",
+    "ngapunten"
+   ],
+   "pembahasan": "Minta izin (ngajeng) dulu."
+  },
+  {
+   "tipe": "isian",
+   "q": "Mendoan terbuat dari .... yang digoreng setengah matang.",
+   "jawaban": [
+    "tempe",
+    "tempe tipis",
+    "tahu",
+    "kacang"
+   ],
+   "pembahasan": "Mendoan = tempe tipis goreng setengah matang."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kata 'ngapunten' dalam bahasa Banyumasan berarti ....",
+   "jawaban": [
+    "maaf",
+    "mohon maaf",
+    "maaf/permisi",
+    "halo"
+   ],
+   "pembahasan": "Ngapunten = mohon maaf/permisi."
+  }
+ ],
+ "PR2": [
+  {
+   "tipe": "pg",
+   "q": "Saat menerima bingkisan dari tetangga, sikap baik kita adalah ....",
+   "opsi": [
+    "Menerima dengan tangan kanan dan mengucap terima kasih",
+    "Mengambil sambil berlari",
+    "Menolak",
+    "Diam saja"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Terima tangan kanan + terima kasih."
+  },
+  {
+   "tipe": "pg",
+   "q": "Getuk singkong adalah makanan khas Banyumas yang terbuat dari ....",
+   "opsi": [
+    "Singkong yang dikukus & diolah manis",
+    "Daging giling",
+    "Ikan",
+    "Tepung roti"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Getuk singkong: dikukus, manis."
+  },
+  {
+   "tipe": "pg",
+   "q": "Engklek adalah permainan tradisional Banyumas yang menggunakan ....",
+   "opsi": [
+    "Papan/angka yang digambar di tanah dan dilempari pecahan genting",
+    "Kartu",
+    "Komputer",
+    "Sepeda"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Engklek: papan/angka di tanah, lempar pecahan genting."
+  },
+  {
+   "tipe": "pg",
+   "q": "Ebeg (kuda lumping) Banyumas diiringi alat musik ....",
+   "opsi": [
+    "Calung bambu dan kendang",
+    "Gitar listrik",
+    "Biola modern",
+    "Piano"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Ebeg diiringi calung bambu + kendang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Ani-ani adalah alat tradisional untuk ....",
+   "opsi": [
+    "Memanen padi satu per satu",
+    "Membajak sawah",
+    "Menanam padi",
+    "Menggoreng"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Ani-ani = panen padi satu per satu."
+  },
+  {
+   "tipe": "isian",
+   "q": "Saat pulang sekolah kita wajib .... kepada guru.",
+   "jawaban": [
+    "pamit",
+    "matur nuwun pamit",
+    "salam",
+    "mengucap salam"
+   ],
+   "pembahasan": "Pamit & salam."
+  },
+  {
+   "tipe": "isian",
+   "q": "Soto khas Banyumas dari Sokaraja disajikan dengan ketupat dan ....",
+   "jawaban": [
+    "damut",
+    "kerupuk kulit",
+    "damut/kerupuk kulit",
+    "krupuk"
+   ],
+   "pembahasan": "Damut = kerupuk kulit."
+  },
+  {
+   "tipe": "isian",
+   "q": "Bahasa Banyumasan sering disebut basa ....",
+   "jawaban": [
+    "ngapak",
+    "ngoko banyumasan",
+    "ngapak-ngapak",
+    "jawa ngapak"
+   ],
+   "pembahasan": "Basa Ngapak."
+  }
+ ],
+ "PR3": [
+  {
+   "tipe": "pg",
+   "q": "Sikap sopan saat melewati orang yang sedang duduk berkumpul adalah ....",
+   "opsi": [
+    "Meminta izin dengan sopan (ngajeng)",
+    "Berlari cepat sambil teriak",
+    "Melompati mereka",
+    "Pura-pura tidak lihat"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Ngajeng (permisi) dengan sopan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Geblek terbuat dari singkong yang ....",
+   "opsi": [
+    "Dipukul hingga liat lalu digoreng",
+    "Direbus biasa",
+    "Dipanggang utuh",
+    "Dijemur saja"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Geblek: singkong dipukul, goreng bentuk gelang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Congklak adalah permainan tradisional yang dimainkan dengan ....",
+   "opsi": [
+    "Mengambil & memindahkan biji pada papan berlubang",
+    "Kartu",
+    "Bola besar",
+    "Tali"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Congklak: pindah biji di papan berlubang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Lengger adalah kesenian tari Banyumas yang dibawakan oleh ....",
+   "opsi": [
+    "Penari perempuan dengan iringan calung",
+    "Laki-laki tua",
+    "Anak kecil",
+    "Pria berjanggut"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Lengger: penari perempuan + calung."
+  },
+  {
+   "tipe": "pg",
+   "q": "Arit/sabit digunakan oleh petani untuk ....",
+   "opsi": [
+    "Memotong rumput atau padi",
+    "Membajak tanah",
+    "Mengairi sawah",
+    "Menanam bibit"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Arit/sabit memotong rumput/padi."
+  },
+  {
+   "tipe": "isian",
+   "q": "Ungkapan sopan untuk menyambut tamu dalam bahasa Banyumasan adalah ....",
+   "jawaban": [
+    "sugeng rawuh",
+    "sugeng rawuh",
+    "rawuh",
+    "mangga masuk"
+   ],
+   "pembahasan": "Sugeng rawuh = selamat datang."
+  },
+  {
+   "tipe": "isian",
+   "q": "Kesenian begalan mengarak perkakas .... sebagai lambang ajaran rumah tangga.",
+   "jawaban": [
+    "dapur",
+    "perkakas dapur",
+    "alat dapur",
+    "piranti dapur"
+   ],
+   "pembahasan": "Perkakas dapur."
+  },
+  {
+   "tipe": "isian",
+   "q": "Calung terbuat dari .... yang disusun berurutan nada.",
+   "jawaban": [
+    "bambu",
+    "kayu",
+    "batu",
+    "besi"
+   ],
+   "pembahasan": "Calung dari bambu."
+  }
+ ],
+ "PR4": [
+  {
+   "tipe": "pg",
+   "q": "Tata krama yang baik saat menerima nasihat dari guru adalah ....",
+   "opsi": [
+    "Mendengarkan dengan hormat",
+    "Berdebat",
+    "Berbalik memalingkan wajah",
+    "Keluar kelas"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Dengarkan nasihat dengan hormat."
+  },
+  {
+   "tipe": "pg",
+   "q": "Timus, makanan khas Banyumas, diolah dari ....",
+   "opsi": [
+    "Singkong/ketela yang dikukus dengan gula merah",
+    "Wijen",
+    "Tepung roti",
+    "Jagung rebus"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Timus: singkong + gula merah, dikukus."
+  },
+  {
+   "tipe": "pg",
+   "q": "Permainan gobak sodor (bentengan versi lain) melatih ....",
+   "opsi": [
+    "Kerja sama tim dan ketangkasan",
+    "Kesombongan",
+    "Keegoisan",
+    "Kemalasan"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Gobak sodor: kerja sama + lincah."
+  },
+  {
+   "tipe": "pg",
+   "q": "Sintren adalah kesenian Banyumas yang menampilkan ....",
+   "opsi": [
+    "Penari perempuan yang 'kerauhan' dengan iringan gamelan",
+    "Pertinju",
+    "Sirkus motor",
+    "Tari piring"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Sintren: penari 'kerauhan', gamelan."
+  },
+  {
+   "tipe": "pg",
+   "q": "Lesung dan alu digunakan untuk ....",
+   "opsi": [
+    "Menumbuk padi menjadi beras",
+    "Membajak",
+    "Menggoreng",
+    "Menanam"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Lesung & alu menumbuk padi."
+  },
+  {
+   "tipe": "isian",
+   "q": "Saat bertemu guru di pagi hari kita mengucapkan ....",
+   "jawaban": [
+    "salam",
+    "selamat pagi",
+    "assalamualaikum",
+    "sugeng enjing"
+   ],
+   "pembahasan": "Ucapkan salam/selamat pagi."
+  },
+  {
+   "tipe": "isian",
+   "q": "Nasi berbahut adalah nasi yang dibungkus dengan ....",
+   "jawaban": [
+    "daun pisang",
+    "daun pisang (berbahut)",
+    "daun jati",
+    "kertas"
+   ],
+   "pembahasan": "Daun pisang (berbahut = berbungkus)."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sedekah bumi adalah ungkapan .... atas hasil bumi.",
+   "jawaban": [
+    "syukur",
+    "rasa syukur",
+    "berterima kasih",
+    "bunga"
+   ],
+   "pembahasan": "Syukur atas hasil bumi."
+  }
+ ],
+ "PR5": [
+  {
+   "tipe": "pg",
+   "q": "Sikap baik saat bertemu tetangga di jalan adalah ....",
+   "opsi": [
+    "Menegur dan mengucap salam",
+    "Mengabaikan",
+    "Melotot",
+    "Berteriak"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Tegur & salam pada tetangga."
+  },
+  {
+   "tipe": "pg",
+   "q": "Soto Sokaraja disajikan dengan ketupat dan kerupuk khas yang disebut ....",
+   "opsi": [
+    "Damut",
+    "Rempeyek",
+    "Kerupuk udang",
+    "Emping"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Damut = kerupuk kulit khas Sokaraja."
+  },
+  {
+   "tipe": "pg",
+   "q": "Bentengan dimainkan oleh .... yang dibagi menjadi dua regu.",
+   "opsi": [
+    "Banyak pemain",
+    "Satu orang",
+    "Dua orang saja",
+    "Hanya tiga orang"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Bentengan: banyak pemain, 2 regu."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kesenian ebeg Banyumas menampilkan ....",
+   "opsi": [
+    "Kuda lumping dari anyaman bambu",
+    "Tari piring",
+    "Tarian topeng Bali",
+    "Suling bambu"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Ebeg: kuda lumping anyaman bambu."
+  },
+  {
+   "tipe": "pg",
+   "q": "Cangkul/pacul digunakan untuk ....",
+   "opsi": [
+    "Menggemburkan tanah di kebun/sawah",
+    "Membajak pakai kerbau",
+    "Memotong padi",
+    "Menumbuk padi"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Cangkul menggemburkan tanah."
+  },
+  {
+   "tipe": "isian",
+   "q": "Ketika minta diruani (izin lewat) kita bilang ....",
+   "jawaban": [
+    "ngajeng",
+    "nuwun sewu",
+    "ngapunten",
+    "ngijeng"
+   ],
+   "pembahasan": "Ngajeng / nuwun sewu."
+  },
+  {
+   "tipe": "isian",
+   "q": "Getuk singkong berasal dari singkong yang dikukus lalu dibumbui ....",
+   "jawaban": [
+    "gula merah",
+    "kelapa parut",
+    "gula",
+    "gula & kelapa"
+   ],
+   "pembahasan": "Gula/kelapa parut."
+  },
+  {
+   "tipe": "isian",
+   "q": "Nyadran adalah tradisi .... ke makam leluhur sebelum Ramadhan.",
+   "jawaban": [
+    "ziarah",
+    "nyekar",
+    "ziarah & doa",
+    "doa"
+   ],
+   "pembahasan": "Ziarah & doa (nyekar)."
+  }
+ ]
+}

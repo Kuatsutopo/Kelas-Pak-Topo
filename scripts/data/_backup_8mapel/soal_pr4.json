@@ -1,0 +1,619 @@
+{
+ "Matematika": [
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 358 + 476 = ...",
+   "opsi": [
+    "734",
+    "834",
+    "824",
+    "844"
+   ],
+   "jawaban": 1,
+   "pembahasan": "358+476 → 834."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 500 − 248 = ...",
+   "opsi": [
+    "252",
+    "352",
+    "262",
+    "242"
+   ],
+   "jawaban": 0,
+   "pembahasan": "500−248 = 252."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 84 × 15 = ...",
+   "opsi": [
+    "1260",
+    "1160",
+    "1270",
+    "1250"
+   ],
+   "jawaban": 0,
+   "pembahasan": "84×15 = 1260."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hasil dari 945 ÷ 5 = ...",
+   "opsi": [
+    "199",
+    "189",
+    "195",
+    "179"
+   ],
+   "jawaban": 1,
+   "pembahasan": "945÷5 = 189."
+  },
+  {
+   "tipe": "pg",
+   "q": "Faktor dari 28 adalah ...",
+   "opsi": [
+    "1,2,4,7,14,28",
+    "1,2,4,7,28",
+    "1,2,7,14,28",
+    "1,4,7,14,28"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Faktor 28 = 1,2,4,7,14,28."
+  },
+  {
+   "tipe": "isian",
+   "q": "KPK dari 7 dan 14 adalah ...",
+   "jawaban": [
+    "14"
+   ],
+   "pembahasan": "KPK 7 & 14 = 14."
+  },
+  {
+   "tipe": "isian",
+   "q": "FPB dari 27 dan 36 adalah ...",
+   "jawaban": [
+    "9"
+   ],
+   "pembahasan": "FPB 27 & 36 = 9."
+  },
+  {
+   "tipe": "isian",
+   "q": "Bentuk paling sederhana dari 3/9 = ...",
+   "jawaban": [
+    "1/3"
+   ],
+   "pembahasan": "3/9 = 1/3."
+  }
+ ],
+ "Bahasa Indonesia": [
+  {
+   "tipe": "pg",
+   "q": "Sinonim dari kata \"lelah\" adalah ...",
+   "opsi": [
+    "cepat",
+    "capai",
+    "segar",
+    "kuat"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Lelah ≈ capai."
+  },
+  {
+   "tipe": "pg",
+   "q": "Antonim dari kata \"tinggi\" adalah ...",
+   "opsi": [
+    "pendek",
+    "kecil",
+    "rendah",
+    "lebar"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Lawan tinggi = rendah."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kalimat yang mengandung pertanyaan dan menunggu jawaban disebut kalimat ...",
+   "opsi": [
+    "perintah",
+    "berita",
+    "seru",
+    "tanya"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Kalimat tanya."
+  },
+  {
+   "tipe": "pg",
+   "q": "Pelaku utama yang paling banyak diceritakan dalam cerita disebut ...",
+   "opsi": [
+    "protagonis",
+    "tritagonis",
+    "figuran",
+    "antagonis"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Protagonis."
+  },
+  {
+   "tipe": "pg",
+   "q": "Paragraf yang ide pokoknya berada di kalimat pertama disebut paragraf ...",
+   "opsi": [
+    "naratif",
+    "deduktif",
+    "campuran",
+    "induktif"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Deduktif: ide pokok di awal."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sinonim dari kata \"mudah\" adalah ...",
+   "jawaban": [
+    "gampang",
+    "ringan",
+    "gampang/ringan"
+   ],
+   "pembahasan": "Mudah ≈ gampang."
+  },
+  {
+   "tipe": "isian",
+   "q": "Antonim dari kata \"cepat\" adalah ...",
+   "jawaban": [
+    "lambat",
+    "lambat/pelan"
+   ],
+   "pembahasan": "Lawan cepat = lambat."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pesan moral yang terkandung dalam sebuah cerita disebut ...",
+   "jawaban": [
+    "amanat"
+   ],
+   "pembahasan": "Amanat."
+  }
+ ],
+ "IPAS": [
+  {
+   "tipe": "pg",
+   "q": "Energi yang terdapat pada setrika listrik adalah energi ...",
+   "opsi": [
+    "cahaya",
+    "bunyi",
+    "panas",
+    "gerak"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Setrika: listrik → panas."
+  },
+  {
+   "tipe": "pg",
+   "q": "Kapur barus yang lama-lama habis tanpa mencair mengalami perubahan wujud ...",
+   "opsi": [
+    "menyublim",
+    "mencair",
+    "membeku",
+    "menguap"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Menyublim."
+  },
+  {
+   "tipe": "pg",
+   "q": "Bagian tumbuhan yang mengangkut air dan zat hara ke seluruh tubuh adalah ...",
+   "opsi": [
+    "bunga",
+    "batang",
+    "daun",
+    "akar"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Batang."
+  },
+  {
+   "tipe": "pg",
+   "q": "Saat mentega meleleh di panci panas, wujudnya berubah dari ...",
+   "opsi": [
+    "padat ke cair",
+    "padat ke gas",
+    "cair ke gas",
+    "cair ke padat"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Padat → cair."
+  },
+  {
+   "tipe": "pg",
+   "q": "Bagi kehidupan di Bumi, matahari adalah sumber energi ...",
+   "opsi": [
+    "gerak",
+    "bunyi",
+    "panas dan cahaya",
+    "listrik"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Matahari: panas & cahaya."
+  },
+  {
+   "tipe": "isian",
+   "q": "Bunyi berasal dari ... benda.",
+   "jawaban": [
+    "getaran",
+    "getar"
+   ],
+   "pembahasan": "Getaran."
+  },
+  {
+   "tipe": "isian",
+   "q": "Cahaya matahari sangat dibutuhkan tumbuhan untuk ...",
+   "jawaban": [
+    "fotosintesis"
+   ],
+   "pembahasan": "Fotosintesis."
+  },
+  {
+   "tipe": "isian",
+   "q": "Akibat penguapan air laut oleh matahari, uap air berkumpul menjadi ...",
+   "jawaban": [
+    "awan",
+    "awan/awan"
+   ],
+   "pembahasan": "Awan."
+  }
+ ],
+ "Pendidikan Pancasila": [
+  {
+   "tipe": "pg",
+   "q": "Isi sila kelima Pancasila adalah ...",
+   "opsi": [
+    "Kemanusiaan yang adil",
+    "Keadilan sosial bagi seluruh rakyat Indonesia",
+    "Kerakyatan",
+    "Persatuan Indonesia"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Sila ke-5."
+  },
+  {
+   "tipe": "pg",
+   "q": "Sila keempat Pancasila berbunyi ...",
+   "opsi": [
+    "Ketuhanan Yang Maha Esa",
+    "Persatuan Indonesia",
+    "Keadilan sosial",
+    "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Sila ke-4."
+  },
+  {
+   "tipe": "pg",
+   "q": "Lambang pohon beringin pada Pancasila mewakili sila ke-...",
+   "opsi": [
+    "2",
+    "3",
+    "5",
+    "1"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Pohon beringin = sila ke-3."
+  },
+  {
+   "tipe": "pg",
+   "q": "Sikap adil dan tidak membeda-bedakan teman mencerminkan sila ke-...",
+   "opsi": [
+    "2",
+    "5",
+    "1",
+    "4"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Keadilan = sila ke-5."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hikmat kebijaksanaan dalam permusyawaratan tercantum pada sila ke-...",
+   "opsi": [
+    "1",
+    "5",
+    "4",
+    "3"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Sila ke-4."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sila pertama Pancasila dilambangkan dengan ...",
+   "jawaban": [
+    "bintang"
+   ],
+   "pembahasan": "Bintang."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sila kedua Pancasila berbunyi \"Kemanusiaan yang ... dan beradab\".",
+   "jawaban": [
+    "adil",
+    "adil dan beradab"
+   ],
+   "pembahasan": "Kemanusiaan yang adil dan beradab."
+  },
+  {
+   "tipe": "isian",
+   "q": "Makna semboyan \"Bhinneka Tunggal Ika\" adalah ...",
+   "jawaban": [
+    "berbeda-beda tetapi tetap satu",
+    "berbeda beda tetapi tetap satu"
+   ],
+   "pembahasan": "Berbeda-beda tetapi tetap satu."
+  }
+ ],
+ "Bahasa Inggris": [
+  {
+   "tipe": "pg",
+   "q": "Chili pepper on our food makes it taste ...",
+   "opsi": [
+    "spicy",
+    "salty",
+    "sweet",
+    "sour"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Cabai pedas = spicy."
+  },
+  {
+   "tipe": "pg",
+   "q": "A toy with two arms, two legs, and a smiling face is a ...",
+   "opsi": [
+    "kite",
+    "car",
+    "doll",
+    "ball"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Boneka = doll."
+  },
+  {
+   "tipe": "pg",
+   "q": "The short hand is on 3 and the long hand is on 6. What time is it?",
+   "opsi": [
+    "half past three",
+    "three o'clock",
+    "quarter past three",
+    "half past two"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Pendek 3, panjang 6 = half past three."
+  },
+  {
+   "tipe": "pg",
+   "q": "A slice of bread is ... in size compared to a whole loaf.",
+   "opsi": [
+    "huge",
+    "medium",
+    "small",
+    "big"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Irisan roti lebih kecil dari satu roti utuh = small."
+  },
+  {
+   "tipe": "pg",
+   "q": "A box of milk has four equal sides. What shape is its base?",
+   "opsi": [
+    "circle",
+    "triangle",
+    "rectangle",
+    "square"
+   ],
+   "jawaban": 3,
+   "pembahasan": "4 sisi sama = square."
+  },
+  {
+   "tipe": "isian",
+   "q": "I say ... to my mother before going to sleep.",
+   "jawaban": [
+    "good night",
+    "Good night"
+   ],
+   "pembahasan": "Sapaan malam = Good night."
+  },
+  {
+   "tipe": "isian",
+   "q": "My father drinks coffee; without sugar it tastes ... .",
+   "jawaban": [
+    "bitter",
+    "pahit"
+   ],
+   "pembahasan": "Kopi tanpa gula pahit = bitter."
+  },
+  {
+   "tipe": "isian",
+   "q": "An egg and a glass of milk are my ... in the morning.",
+   "jawaban": [
+    "breakfast",
+    "sarapan"
+   ],
+   "pembahasan": "Sarapan = breakfast."
+  }
+ ],
+ "Bahasa Jawa": [
+  {
+   "tipe": "pg",
+   "q": "Begalan iku tradhisi khas Banyumas kang magepokan karo ...",
+   "opsi": [
+    "panen padi",
+    "temu boco",
+    "upacara manten",
+    "lembar"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Begalan iku upacara manten kang nggawa perkakas dapur khas Banyumas."
+  },
+  {
+   "tipe": "pg",
+   "q": "Pangrupak ing Begalan yaiku wong kang ...",
+   "opsi": [
+    "ngiket kembang",
+    "nembang",
+    "masak",
+    "ngaturake barang ing tamu"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Pangrupak yaiku wong kang ngaturake (ngaruh) barang ing tamu manten."
+  },
+  {
+   "tipe": "pg",
+   "q": "Siwur iku perkakas dapur kang dienggo ...",
+   "opsi": [
+    "masak beras",
+    "ngisi banyu",
+    "ngiris jangan",
+    "ngudhak sambel"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Siwur yaiku tempurung kanggo njupuk/nambah banyu."
+  },
+  {
+   "tipe": "pg",
+   "q": "Tata krama ing sekolah ngajak bocah kanggo ...",
+   "opsi": [
+    "abot ndhukan",
+    "mikur marang guru lan kanca",
+    "mlaku goroh",
+    "nyolong jajan"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Tata krama ngajak bocah mikur marang guru lan kanca."
+  },
+  {
+   "tipe": "pg",
+   "q": "Tembung 'tiri' yen ditulis aksara Jawa mbutuhake sandhangan ...",
+   "opsi": [
+    "wulu",
+    "suku",
+    "taling",
+    "pepet"
+   ],
+   "jawaban": 0,
+   "pembahasan": "Swara 'i' ing tembung 'tiri' diasilake sandhangan wulu."
+  },
+  {
+   "tipe": "isian",
+   "q": "Sandhangan taling ngasilake swara ....",
+   "jawaban": [
+    "a"
+   ],
+   "pembahasan": "Sandhangan taling ngasilake swara 'a'."
+  },
+  {
+   "tipe": "isian",
+   "q": "Pacul yaiku alat tani kanggo ....",
+   "jawaban": [
+    "nggali",
+    "ndhudhuk"
+   ],
+   "pembahasan": "Pacul yaiku alat kanggo nggali utawa ndhudhuk lemah."
+  },
+  {
+   "tipe": "isian",
+   "q": "Combo digawe saka bahan ....",
+   "jawaban": [
+    "singkong",
+    "kulit singkong"
+   ],
+   "pembahasan": "Combro digawe saka kulit singkong kang diisi sambel."
+  }
+ ],
+ "Seni Rupa": [
+  {
+   "tipe": "pg",
+   "q": "Warna primer yang dimiliki anak-anak saat menggambar adalah merah, kuning, dan ....",
+   "opsi": [
+    "ungu",
+    "jingga",
+    "hijau",
+    "biru"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Biru melengkapi merah dan kuning sebagai warna primer."
+  },
+  {
+   "tipe": "pg",
+   "q": "Garis yang dipakai membatasi bidang pada gambar berfungsi sebagai ....",
+   "opsi": [
+    "pembasah",
+    "pembatas bidang",
+    "pewarna",
+    "perekat"
+   ],
+   "jawaban": 1,
+   "pembahasan": "Garis berfungsi membatasi bidang pada gambar."
+  },
+  {
+   "tipe": "pg",
+   "q": "Garis dapat dipakai untuk menghias karya sehingga berfungsi sebagai ....",
+   "opsi": [
+    "perekat",
+    "pembakar",
+    "dekorasi",
+    "pengencer"
+   ],
+   "jawaban": 2,
+   "pembahasan": "Garis dapat dipakai sebagai dekorasi untuk menghias karya."
+  },
+  {
+   "tipe": "pg",
+   "q": "Hijau termasuk warna ....",
+   "opsi": [
+    "tersier",
+    "netral",
+    "primer",
+    "sekunder"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Hijau dihasilkan dari campuran biru dan kuning sehingga termasuk warna sekunder."
+  },
+  {
+   "tipe": "pg",
+   "q": "Garis yang dipakai membentuk objek gambar berfungsi sebagai ....",
+   "opsi": [
+    "pengering",
+    "pewarna",
+    "perekat",
+    "penentu bentuk"
+   ],
+   "jawaban": 3,
+   "pembahasan": "Garis berfungsi menentukan bentuk objek pada gambar."
+  },
+  {
+   "tipe": "isian",
+   "q": "Tiga warna dasar yang tidak dapat dibuat dari warna lain disebut warna ....",
+   "jawaban": [
+    "primer",
+    "Primer"
+   ],
+   "pembahasan": "Warna primer terdiri atas merah, kuning, dan biru."
+  },
+  {
+   "tipe": "isian",
+   "q": "Warna hasil campuran dua warna primer disebut warna ....",
+   "jawaban": [
+    "sekunder",
+    "Sekunder"
+   ],
+   "pembahasan": "Warna sekunder adalah hasil campuran dua warna primer."
+  },
+  {
+   "tipe": "isian",
+   "q": "Garis dipakai untuk membatasi, menghias, dan menentukan ....",
+   "jawaban": [
+    "bentuk",
+    "Bentuk"
+   ],
+   "pembahasan": "Garis berfungsi membatas, menghias, dan menentukan bentuk objek."
+  }
+ ]
+}
