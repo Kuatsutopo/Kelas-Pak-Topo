@@ -1,0 +1,33 @@
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3000
+   - Network:      http://21.0.8.116:3000
+   - Environments: .env
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 1380ms
+ ○ Compiling / ...
+ ✓ Compiled / in 5.1s (654 modules)
+ GET / 307 in 425ms
+ GET / 307 in 42ms
+ GET / 307 in 68ms
+ GET / 307 in 59ms
+ GET / 307 in 84ms
+ GET / 307 in 45ms
+ GET / 307 in 44ms
+ ✓ Compiled in 458ms (272 modules)
+ ✓ Compiled in 288ms (272 modules)
+ ✓ Compiled in 774ms (272 modules)
+ ✓ Compiled in 194ms (272 modules)
+ ✓ Compiled in 381ms (272 modules)
+ ✓ Compiled in 303ms (272 modules)
+ ✓ Compiled in 253ms (272 modules)
+ ✓ Compiled in 263ms (272 modules)
+ ✓ Compiled in 346ms (272 modules)
+ ✓ Compiled in 318ms (272 modules)
+ ✓ Compiled in 248ms (272 modules)
+ ✓ Compiled in 257ms (272 modules)

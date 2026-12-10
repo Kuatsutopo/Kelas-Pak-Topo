@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuis PR v4 — SD Negeri 1 Tinggarjaya</title>
+<style>
+:root{
+  --biru:#1d4ed8; --biru2:#3b82f6; --hijau:#16a34a; --hijau2:#86efac;
+  --kuning:#f59e0b; --merah:#dc2626; --abu:#f3f4f6; --abu2:#e5e7eb;
+  --border:#d1d5db; --bg:#f8fafc; --txt:#1f2937;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  margin:0;padding:0;background:var(--bg);color:var(--txt);line-height:1.5;
+  font-size:clamp(14px,3.6vw,16px)}
+.wrap{max-width:680px;margin:0 auto;padding:clamp(10px,3vw,18px);min-height:100vh}
+.hidden{display:none!important}
+h1{font-size:clamp(1.3rem,5vw,1.7rem);color:var(--biru);text-align:center;margin:0 0 6px}
+h2{font-size:clamp(1.05rem,4vw,1.3rem);color:var(--biru);margin:18px 0 8px}
+.small{font-size:clamp(11px,3vw,13px);color:#6b7280}
+.center{text-align:center}
+.card{background:#fff;border:1px solid var(--border);border-radius:14px;
+  padding:clamp(14px,4vw,22px);box-shadow:0 2px 8px rgba(0,0,0,.04);margin-bottom:14px}
+.btn{display:inline-block;border:none;border-radius:12px;padding:12px 20px;
+  font-size:clamp(14px,3.6vw,16px);font-weight:700;cursor:pointer;text-align:center;
+  width:100%;transition:.15s;background:var(--biru);color:#fff;text-decoration:none}
+.btn:active{transform:scale(.98)}
+.btn:disabled{background:#cbd5e1;cursor:not-allowed;color:#fff}
+.btn.green{background:var(--hijau)}.btn.kuning{background:var(--kuning)}
+.btn.outline{background:#fff;color:var(--biru);border:2px solid var(--biru)}
+.btn.small{width:auto;padding:8px 14px;font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row>*{flex:1 1 200px}
+input,select,textarea{width:100%;padding:12px;border:1.5px solid var(--border);
+  border-radius:10px;font-size:clamp(14px,3.6vw,16px);background:#fff;color:var(--txt)}
+label{display:block;font-weight:600;margin:10px 0 5px;font-size:14px}
+.alert{padding:10px 14px;border-radius:10px;margin:10px 0;font-size:13px}
+.alert.info{background:#dbeafe;color:#1e40af;border:1px solid #93c5fd}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mp-card{background:#fff;border:2px solid var(--border);border-radius:12px;padding:14px;
+  cursor:pointer;transition:.15s;text-align:left}
+.mp-card:hover,.mp-card:active{border-color:var(--biru);background:#eff6ff}
+.mp-card h3{margin:0 0 4px;font-size:15px;color:var(--biru)}
+.mp-card .badge{display:inline-block;background:var(--abu2);border-radius:6px;
+  padding:2px 8px;font-size:11px;margin-top:6px;color:#374151}
+.mp-card .badge.done{background:#dcfce7;color:#166534}
+.quiz-q{background:#fff;border:1px solid var(--border);border-radius:12px;
+  padding:14px;margin-bottom:12px}
+.qno{font-weight:800;color:var(--biru);margin-right:6px}
+.qtipe{display:inline-block;background:var(--abu2);color:#374151;border-radius:6px;
+  padding:1px 8px;font-size:11px;margin-left:6px}
+.opsi{display:flex;align-items:flex-start;gap:8px;padding:10px;margin:6px 0;
+  border:1.5px solid var(--border);border-radius:10px;cursor:pointer;font-size:14px}
+.opsi:active{background:#eff6ff}
+.opsi.pilih{border-color:var(--biru);background:#dbeafe}
+.opsi input{margin-top:3px;flex:0 0 auto;width:auto}
+.opsi label{margin:0;cursor:pointer;flex:1;font-weight:400}
+.topbar{position:sticky;top:0;z-index:10;background:var(--bg);
+  padding:8px 0;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pill{background:#fff;border:1.5px solid var(--border);border-radius:999px;
+  padding:4px 12px;font-size:12px;font-weight:700;color:var(--biru)}
+.timer{background:var(--biru);color:#fff}
+textarea.jawab{min-height:60px;resize:vertical}
+.skor-besar{font-size:clamp(2.6rem,13vw,3.6rem);font-weight:800;text-align:center;line-height:1}
+.skor-besar.hijau{color:var(--hijau)}.skor-besar.kuning{color:var(--kuning)}.skor-besar.merah{color:var(--merah)}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left}
+th{background:#eff6ff;color:var(--biru);font-weight:700}
+.nav-row{display:flex;justify-content:space-between;gap:8px;margin:10px 0}
+.spinner{display:inline-block;width:18px;height:18px;border:3px solid #fff;
+  border-top-color:transparent;border-radius:50%;animation:spin 1s linear infinite;vertical-align:middle}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:480px){
+  .grid2{grid-template-columns:1fr 1fr}
+  .opsi{padding:8px;font-size:13px}
+}
+.footer-note{margin-top:10px;padding:8px 12px;background:#fff;
+  border:1px dashed var(--border);border-radius:8px;font-size:12px;color:#6b7280;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ====== WELCOME ====== -->
+<section id="welcome" class="hidden">
+  <div class="card">
+    <h1>📝 Kuis PR <span id="ver-tag">v4</span></h1>
+    <p class="center small">SD Negeri 1 Tinggarjaya · Kelas 4 · T.P. 2026/2027 · SAS 1</p>
+    <div class="alert info" style="margin-top:14px">
+      <b>Petunjuk:</b> Setiap mapel berisi <b>5 Pilihan Ganda + 3 Isian singkat</b>.
+      Kamu memiliki <b>2 kesempatan</b> per mapel. Setelah selesai, kamu <b>hanya akan
+      melihat nilai</b> akhir — kunci dan pembahasan tidak ditampilkan.
+    </div>
+    <label>Nama Lengkap</label>
+    <input id="in-nama" placeholder="Tulis nama lengkap" autocomplete="name">
+    <label>Kelas</label>
+    <select id="in-kelas">
+      <option value="">— Pilih kelas —</option>
+      <option>4A</option><option>4B</option><option>4C</option>
+      <option>4D</option><option>4E</option><option>4F</option><option>Kelas 4</option>
+    </select>
+    <label>No. Absen</label>
+    <input id="in-absen" type="number" placeholder="Contoh: 5" min="1" max="50">
+    <button class="btn" style="margin-top:16px" onclick="enterDashboard()">Masuk →</button>
+    <p class="small center" style="margin-top:8px">Nilaimu akan tersimpan otomatis ke rekap nilai guru.</p>
+  </div>
+</section>
+
+<!-- ====== DASHBOARD ====== -->
+<section id="dashboard" class="hidden">
+  <div class="topbar">
+    <span class="pill" id="db-siswa">—</span>
+    <span class="pill" id="db-mode">Mode: —</span>
+  </div>
+  <h2>Pilih Mata Pelajaran</h2>
+  <p class="small">Setiap mapel bisa dikerjakan 2× kesempatan. Klik untuk mulai.</p>
+  <div id="mp-list" class="grid2" style="margin-top:10px"></div>
+  <div class="nav-row">
+    <button class="btn outline small" onclick="logout()">↩ Ganti Siswa</button>
+  </div>
+  <div id="sync-status" class="small center" style="margin-top:8px"></div>
+</section>
+
+<!-- ====== QUIZ ====== -->
+<section id="quiz" class="hidden">
+  <div class="topbar">
+    <span class="pill" id="q-judul">—</span>
+    <span class="pill timer" id="q-timer">00:00</span>
+    <span class="pill" id="q-kesempatan">—</span>
+  </div>
+  <div class="nav-row">
+    <button class="btn outline small" onclick="keluarQuiz()">← Keluar</button>
+  </div>
+  <div id="soal-list"></div>
+  <button class="btn green" id="btn-submit" onclick="kumpulkan()">Kumpulkan &amp; Lihat Nilai</button>
+  <p class="small center" style="margin-top:8px">Sesudah dikumpulkan, nilai langsung tampil. Kunci &amp; pembahasan tidak ditampilkan.</p>
+</section>
+
+<!-- ====== RESULT ====== -->
+<section id="result" class="hidden">
+  <div class="topbar">
+    <span class="pill" id="r-judul">—</span>
+    <span class="pill" id="r-kesempatan">—</span>
+  </div>
+  <div class="card">
+    <p class="center small">Nilai kamu untuk</p>
+    <h2 class="center" id="r-mapel" style="margin:4px 0">—</h2>
+    <div class="skor-besar" id="r-skor">0</div>
+    <div class="center small">dari skor 100</div>
+    <div id="r-detail" class="center" style="margin-top:10px"></div>
+  </div>
+  <div class="nav-row">
+    <button class="btn outline small" onclick="kembaliDashboard()">← Kembali</button>
+    <button class="btn green small" id="btn-lagi" onclick="kerjakanLagi()">Kerjakan Lagi</button>
+  </div>
+  <div class="footer-note" id="r-foot"></div>
+</section>
+
+</div>
+
+<script>
+// ============ CONFIG ============
+const CONFIG = {
+  BACKEND_URL: "https://script.google.com/macros/s/AKfycbzCXP3aPfZaRiosp6Yhji92X3Le59YmvpuXr08EkE2vo30E9nYPJmNH4IULJASpKM0/exec",
+  SEKOLAH: "SD Negeri 1 Tinggarjaya",
+  PAKET: "PR4",
+  VERSI: "v4",
+  MAX_ATTEMPTS: 2,
+  LS_ATTEMPTS: "pr_attempts_PR4",
+};
+const MAPEL_LIST = ["Matematika","Bahasa Indonesia","IPAS","Pendidikan Pancasila","Bahasa Inggris","Bahasa Jawa","Seni Rupa"];
+
+// ============ DATA SOAL (base64) ============
+const _Q = "eyJNYXRlbWF0aWthIjogW3sidGlwZSI6ICJwZyIsICJxIjogIkhhc2lsIGRhcmkgMzU4ICsgNDc2ID0gLi4uIiwgIm9wc2kiOiBbIjczNCIsICI4MzQiLCAiODI0IiwgIjg0NCJdLCAiamF3YWJhbiI6IDEsICJwZW1iYWhhc2FuIjogIjM1OCs0NzYg4oaSIDgzNC4ifSwgeyJ0aXBlIjogInBnIiwgInEiOiAiSGFzaWwgZGFyaSA1MDAg4oiSIDI0OCA9IC4uLiIsICJvcHNpIjogWyIyNTIiLCAiMzUyIiwgIjI2MiIsICIyNDIiXSwgImphd2FiYW4iOiAwLCAicGVtYmFoYXNhbiI6ICI1MDDiiJIyNDggPSAyNTIuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIkhhc2lsIGRhcmkgODQgw5cgMTUgPSAuLi4iLCAib3BzaSI6IFsiMTI2MCIsICIxMTYwIiwgIjEyNzAiLCAiMTI1MCJdLCAiamF3YWJhbiI6IDAsICJwZW1iYWhhc2FuIjogIjg0w5cxNSA9IDEyNjAuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIkhhc2lsIGRhcmkgOTQ1IMO3IDUgPSAuLi4iLCAib3BzaSI6IFsiMTk5IiwgIjE4OSIsICIxOTUiLCAiMTc5Il0sICJqYXdhYmFuIjogMSwgInBlbWJhaGFzYW4iOiAiOTQ1w7c1ID0gMTg5LiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJGYWt0b3IgZGFyaSAyOCBhZGFsYWggLi4uIiwgIm9wc2kiOiBbIjEsMiw0LDcsMTQsMjgiLCAiMSwyLDQsNywyOCIsICIxLDIsNywxNCwyOCIsICIxLDQsNywxNCwyOCJdLCAiamF3YWJhbiI6IDAsICJwZW1iYWhhc2FuIjogIkZha3RvciAyOCA9IDEsMiw0LDcsMTQsMjguIn0sIHsidGlwZSI6ICJpc2lhbiIsICJxIjogIktQSyBkYXJpIDcgZGFuIDE0IGFkYWxhaCAuLi4iLCAiamF3YWJhbiI6IFsiMTQiXSwgInBlbWJhaGFzYW4iOiAiS1BLIDcgJiAxNCA9IDE0LiJ9LCB7InRpcGUiOiAiaXNpYW4iLCAicSI6ICJGUEIgZGFyaSAyNyBkYW4gMzYgYWRhbGFoIC4uLiIsICJqYXdhYmFuIjogWyI5Il0sICJwZW1iYWhhc2FuIjogIkZQQiAyNyAmIDM2ID0gOS4ifSwgeyJ0aXBlIjogImlzaWFuIiwgInEiOiAiQmVudHVrIHBhbGluZyBzZWRlcmhhbmEgZGFyaSAzLzkgPSAuLi4iLCAiamF3YWJhbiI6IFsiMS8zIl0sICJwZW1iYWhhc2FuIjogIjMvOSA9IDEvMy4ifV0sICJCYWhhc2EgSW5kb25lc2lhIjogW3sidGlwZSI6ICJwZyIsICJxIjogIlNpbm9uaW0gZGFyaSBrYXRhIFwibGVsYWhcIiBhZGFsYWggLi4uIiwgIm9wc2kiOiBbImNlcGF0IiwgImNhcGFpIiwgInNlZ2FyIiwgImt1YXQiXSwgImphd2FiYW4iOiAxLCAicGVtYmFoYXNhbiI6ICJMZWxhaCDiiYggY2FwYWkuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIkFudG9uaW0gZGFyaSBrYXRhIFwidGluZ2dpXCIgYWRhbGFoIC4uLiIsICJvcHNpIjogWyJwZW5kZWsiLCAia2VjaWwiLCAicmVuZGFoIiwgImxlYmFyIl0sICJqYXdhYmFuIjogMiwgInBlbWJhaGFzYW4iOiAiTGF3YW4gdGluZ2dpID0gcmVuZGFoLiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJLYWxpbWF0IHlhbmcgbWVuZ2FuZHVuZyBwZXJ0YW55YWFuIGRhbiBtZW51bmdndSBqYXdhYmFuIGRpc2VidXQga2FsaW1hdCAuLi4iLCAib3BzaSI6IFsicGVyaW50YWgiLCAiYmVyaXRhIiwgInNlcnUiLCAidGFueWEiXSwgImphd2FiYW4iOiAzLCAicGVtYmFoYXNhbiI6ICJLYWxpbWF0IHRhbnlhLiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJQZWxha3UgdXRhbWEgeWFuZyBwYWxpbmcgYmFueWFrIGRpY2VyaXRha2FuIGRhbGFtIGNlcml0YSBkaXNlYnV0IC4uLiIsICJvcHNpIjogWyJwcm90YWdvbmlzIiwgInRyaXRhZ29uaXMiLCAiZmlndXJhbiIsICJhbnRhZ29uaXMiXSwgImphd2FiYW4iOiAwLCAicGVtYmFoYXNhbiI6ICJQcm90YWdvbmlzLiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJQYXJhZ3JhZiB5YW5nIGlkZSBwb2tva255YSBiZXJhZGEgZGkga2FsaW1hdCBwZXJ0YW1hIGRpc2VidXQgcGFyYWdyYWYgLi4uIiwgIm9wc2kiOiBbIm5hcmF0aWYiLCAiZGVkdWt0aWYiLCAiY2FtcHVyYW4iLCAiaW5kdWt0aWYiXSwgImphd2FiYW4iOiAxLCAicGVtYmFoYXNhbiI6ICJEZWR1a3RpZjogaWRlIHBva29rIGRpIGF3YWwuIn0sIHsidGlwZSI6ICJpc2lhbiIsICJxIjogIlNpbm9uaW0gZGFyaSBrYXRhIFwibXVkYWhcIiBhZGFsYWggLi4uIiwgImphd2FiYW4iOiBbImdhbXBhbmciLCAicmluZ2FuIiwgImdhbXBhbmcvcmluZ2FuIl0sICJwZW1iYWhhc2FuIjogIk11ZGFoIOKJiCBnYW1wYW5nLiJ9LCB7InRpcGUiOiAiaXNpYW4iLCAicSI6ICJBbnRvbmltIGRhcmkga2F0YSBcImNlcGF0XCIgYWRhbGFoIC4uLiIsICJqYXdhYmFuIjogWyJsYW1iYXQiLCAibGFtYmF0L3BlbGFuIl0sICJwZW1iYWhhc2FuIjogIkxhd2FuIGNlcGF0ID0gbGFtYmF0LiJ9LCB7InRpcGUiOiAiaXNpYW4iLCAicSI6ICJQZXNhbiBtb3JhbCB5YW5nIHRlcmthbmR1bmcgZGFsYW0gc2VidWFoIGNlcml0YSBkaXNlYnV0IC4uLiIsICJqYXdhYmFuIjogWyJhbWFuYXQiXSwgInBlbWJhaGFzYW4iOiAiQW1hbmF0LiJ9XSwgIklQQVMiOiBbeyJ0aXBlIjogInBnIiwgInEiOiAiRW5lcmdpIHlhbmcgdGVyZGFwYXQgcGFkYSBzZXRyaWthIGxpc3RyaWsgYWRhbGFoIGVuZXJnaSAuLi4iLCAib3BzaSI6IFsiY2FoYXlhIiwgImJ1bnlpIiwgInBhbmFzIiwgImdlcmFrIl0sICJqYXdhYmFuIjogMiwgInBlbWJhaGFzYW4iOiAiU2V0cmlrYTogbGlzdHJpayDihpIgcGFuYXMuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIkthcHVyIGJhcnVzIHlhbmcgbGFtYS1sYW1hIGhhYmlzIHRhbnBhIG1lbmNhaXIgbWVuZ2FsYW1pIHBlcnViYWhhbiB3dWp1ZCAuLi4iLCAib3BzaSI6IFsibWVueXVibGltIiwgIm1lbmNhaXIiLCAibWVtYmVrdSIsICJtZW5ndWFwIl0sICJqYXdhYmFuIjogMCwgInBlbWJhaGFzYW4iOiAiTWVueXVibGltLiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJCYWdpYW4gdHVtYnVoYW4geWFuZyBtZW5nYW5na3V0IGFpciBkYW4gemF0IGhhcmEga2Ugc2VsdXJ1aCB0dWJ1aCBhZGFsYWggLi4uIiwgIm9wc2kiOiBbImJ1bmdhIiwgImJhdGFuZyIsICJkYXVuIiwgImFrYXIiXSwgImphd2FiYW4iOiAxLCAicGVtYmFoYXNhbiI6ICJCYXRhbmcuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIlNhYXQgbWVudGVnYSBtZWxlbGVoIGRpIHBhbmNpIHBhbmFzLCB3dWp1ZG55YSBiZXJ1YmFoIGRhcmkgLi4uIiwgIm9wc2kiOiBbInBhZGF0IGtlIGNhaXIiLCAicGFkYXQga2UgZ2FzIiwgImNhaXIga2UgZ2FzIiwgImNhaXIga2UgcGFkYXQiXSwgImphd2FiYW4iOiAwLCAicGVtYmFoYXNhbiI6ICJQYWRhdCDihpIgY2Fpci4ifSwgeyJ0aXBlIjogInBnIiwgInEiOiAiQmFnaSBrZWhpZHVwYW4gZGkgQnVtaSwgbWF0YWhhcmkgYWRhbGFoIHN1bWJlciBlbmVyZ2kgLi4uIiwgIm9wc2kiOiBbImdlcmFrIiwgImJ1bnlpIiwgInBhbmFzIGRhbiBjYWhheWEiLCAibGlzdHJpayJdLCAiamF3YWJhbiI6IDIsICJwZW1iYWhhc2FuIjogIk1hdGFoYXJpOiBwYW5hcyAmIGNhaGF5YS4ifSwgeyJ0aXBlIjogImlzaWFuIiwgInEiOiAiQnVueWkgYmVyYXNhbCBkYXJpIC4uLiBiZW5kYS4iLCAiamF3YWJhbiI6IFsiZ2V0YXJhbiIsICJnZXRhciJdLCAicGVtYmFoYXNhbiI6ICJHZXRhcmFuLiJ9LCB7InRpcGUiOiAiaXNpYW4iLCAicSI6ICJDYWhheWEgbWF0YWhhcmkgc2FuZ2F0IGRpYnV0dWhrYW4gdHVtYnVoYW4gdW50dWsgLi4uIiwgImphd2FiYW4iOiBbImZvdG9zaW50ZXNpcyJdLCAicGVtYmFoYXNhbiI6ICJGb3Rvc2ludGVzaXMuIn0sIHsidGlwZSI6ICJpc2lhbiIsICJxIjogIkFraWJhdCBwZW5ndWFwYW4gYWlyIGxhdXQgb2xlaCBtYXRhaGFyaSwgdWFwIGFpciBiZXJrdW1wdWwgbWVuamFkaSAuLi4iLCAiamF3YWJhbiI6IFsiYXdhbiIsICJhd2FuL2F3YW4iXSwgInBlbWJhaGFzYW4iOiAiQXdhbi4ifV0sICJQZW5kaWRpa2FuIFBhbmNhc2lsYSI6IFt7InRpcGUiOiAicGciLCAicSI6ICJJc2kgc2lsYSBrZWxpbWEgUGFuY2FzaWxhIGFkYWxhaCAuLi4iLCAib3BzaSI6IFsiS2VtYW51c2lhYW4geWFuZyBhZGlsIiwgIktlYWRpbGFuIHNvc2lhbCBiYWdpIHNlbHVydWggcmFreWF0IEluZG9uZXNpYSIsICJLZXJha3lhdGFuIiwgIlBlcnNhdHVhbiBJbmRvbmVzaWEiXSwgImphd2FiYW4iOiAxLCAicGVtYmFoYXNhbiI6ICJTaWxhIGtlLTUuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIlNpbGEga2VlbXBhdCBQYW5jYXNpbGEgYmVyYnVueWkgLi4uIiwgIm9wc2kiOiBbIktldHVoYW5hbiBZYW5nIE1haGEgRXNhIiwgIlBlcnNhdHVhbiBJbmRvbmVzaWEiLCAiS2VhZGlsYW4gc29zaWFsIiwgIktlcmFreWF0YW4geWFuZyBkaXBpbXBpbiBvbGVoIGhpa21hdCBrZWJpamFrc2FuYWFuIl0sICJqYXdhYmFuIjogMywgInBlbWJhaGFzYW4iOiAiU2lsYSBrZS00LiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJMYW1iYW5nIHBvaG9uIGJlcmluZ2luIHBhZGEgUGFuY2FzaWxhIG1ld2FraWxpIHNpbGEga2UtLi4uIiwgIm9wc2kiOiBbIjIiLCAiMyIsICI1IiwgIjEiXSwgImphd2FiYW4iOiAxLCAicGVtYmFoYXNhbiI6ICJQb2hvbiBiZXJpbmdpbiA9IHNpbGEga2UtMy4ifSwgeyJ0aXBlIjogInBnIiwgInEiOiAiU2lrYXAgYWRpbCBkYW4gdGlkYWsgbWVtYmVkYS1iZWRha2FuIHRlbWFuIG1lbmNlcm1pbmthbiBzaWxhIGtlLS4uLiIsICJvcHNpIjogWyIyIiwgIjUiLCAiMSIsICI0Il0sICJqYXdhYmFuIjogMSwgInBlbWJhaGFzYW4iOiAiS2VhZGlsYW4gPSBzaWxhIGtlLTUuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIkhpa21hdCBrZWJpamFrc2FuYWFuIGRhbGFtIHBlcm11c3lhd2FyYXRhbiB0ZXJjYW50dW0gcGFkYSBzaWxhIGtlLS4uLiIsICJvcHNpIjogWyIxIiwgIjUiLCAiNCIsICIzIl0sICJqYXdhYmFuIjogMiwgInBlbWJhaGFzYW4iOiAiU2lsYSBrZS00LiJ9LCB7InRpcGUiOiAiaXNpYW4iLCAicSI6ICJTaWxhIHBlcnRhbWEgUGFuY2FzaWxhIGRpbGFtYmFuZ2thbiBkZW5nYW4gLi4uIiwgImphd2FiYW4iOiBbImJpbnRhbmciXSwgInBlbWJhaGFzYW4iOiAiQmludGFuZy4ifSwgeyJ0aXBlIjogImlzaWFuIiwgInEiOiAiU2lsYSBrZWR1YSBQYW5jYXNpbGEgYmVyYnVueWkgXCJLZW1hbnVzaWFhbiB5YW5nIC4uLiBkYW4gYmVyYWRhYlwiLiIsICJqYXdhYmFuIjogWyJhZGlsIiwgImFkaWwgZGFuIGJlcmFkYWIiXSwgInBlbWJhaGFzYW4iOiAiS2VtYW51c2lhYW4geWFuZyBhZGlsIGRhbiBiZXJhZGFiLiJ9LCB7InRpcGUiOiAiaXNpYW4iLCAicSI6ICJNYWtuYSBzZW1ib3lhbiBcIkJoaW5uZWthIFR1bmdnYWwgSWthXCIgYWRhbGFoIC4uLiIsICJqYXdhYmFuIjogWyJiZXJiZWRhLWJlZGEgdGV0YXBpIHRldGFwIHNhdHUiLCAiYmVyYmVkYSBiZWRhIHRldGFwaSB0ZXRhcCBzYXR1Il0sICJwZW1iYWhhc2FuIjogIkJlcmJlZGEtYmVkYSB0ZXRhcGkgdGV0YXAgc2F0dS4ifV0sICJCYWhhc2EgSW5nZ3JpcyI6IFt7InRpcGUiOiAicGciLCAicSI6ICJDaGlsaSBwZXBwZXIgb24gb3VyIGZvb2QgbWFrZXMgaXQgdGFzdGUgLi4uIiwgIm9wc2kiOiBbInNwaWN5IiwgInNhbHR5IiwgInN3ZWV0IiwgInNvdXIiXSwgImphd2FiYW4iOiAwLCAicGVtYmFoYXNhbiI6ICJDYWJhaSBwZWRhcyA9IHNwaWN5LiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJBIHRveSB3aXRoIHR3byBhcm1zLCB0d28gbGVncywgYW5kIGEgc21pbGluZyBmYWNlIGlzIGEgLi4uIiwgIm9wc2kiOiBbImtpdGUiLCAiY2FyIiwgImRvbGwiLCAiYmFsbCJdLCAiamF3YWJhbiI6IDIsICJwZW1iYWhhc2FuIjogIkJvbmVrYSA9IGRvbGwuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIlRoZSBzaG9ydCBoYW5kIGlzIG9uIDMgYW5kIHRoZSBsb25nIGhhbmQgaXMgb24gNi4gV2hhdCB0aW1lIGlzIGl0PyIsICJvcHNpIjogWyJoYWxmIHBhc3QgdGhyZWUiLCAidGhyZWUgbydjbG9jayIsICJxdWFydGVyIHBhc3QgdGhyZWUiLCAiaGFsZiBwYXN0IHR3byJdLCAiamF3YWJhbiI6IDAsICJwZW1iYWhhc2FuIjogIlBlbmRlayAzLCBwYW5qYW5nIDYgPSBoYWxmIHBhc3QgdGhyZWUuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIkEgc2xpY2Ugb2YgYnJlYWQgaXMgLi4uIGluIHNpemUgY29tcGFyZWQgdG8gYSB3aG9sZSBsb2FmLiIsICJvcHNpIjogWyJodWdlIiwgIm1lZGl1bSIsICJzbWFsbCIsICJiaWciXSwgImphd2FiYW4iOiAyLCAicGVtYmFoYXNhbiI6ICJJcmlzYW4gcm90aSBsZWJpaCBrZWNpbCBkYXJpIHNhdHUgcm90aSB1dHVoID0gc21hbGwuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIkEgYm94IG9mIG1pbGsgaGFzIGZvdXIgZXF1YWwgc2lkZXMuIFdoYXQgc2hhcGUgaXMgaXRzIGJhc2U/IiwgIm9wc2kiOiBbImNpcmNsZSIsICJ0cmlhbmdsZSIsICJyZWN0YW5nbGUiLCAic3F1YXJlIl0sICJqYXdhYmFuIjogMywgInBlbWJhaGFzYW4iOiAiNCBzaXNpIHNhbWEgPSBzcXVhcmUuIn0sIHsidGlwZSI6ICJpc2lhbiIsICJxIjogIkkgc2F5IC4uLiB0byBteSBtb3RoZXIgYmVmb3JlIGdvaW5nIHRvIHNsZWVwLiIsICJqYXdhYmFuIjogWyJnb29kIG5pZ2h0IiwgIkdvb2QgbmlnaHQiXSwgInBlbWJhaGFzYW4iOiAiU2FwYWFuIG1hbGFtID0gR29vZCBuaWdodC4ifSwgeyJ0aXBlIjogImlzaWFuIiwgInEiOiAiTXkgZmF0aGVyIGRyaW5rcyBjb2ZmZWU7IHdpdGhvdXQgc3VnYXIgaXQgdGFzdGVzIC4uLiAuIiwgImphd2FiYW4iOiBbImJpdHRlciIsICJwYWhpdCJdLCAicGVtYmFoYXNhbiI6ICJLb3BpIHRhbnBhIGd1bGEgcGFoaXQgPSBiaXR0ZXIuIn0sIHsidGlwZSI6ICJpc2lhbiIsICJxIjogIkFuIGVnZyBhbmQgYSBnbGFzcyBvZiBtaWxrIGFyZSBteSAuLi4gaW4gdGhlIG1vcm5pbmcuIiwgImphd2FiYW4iOiBbImJyZWFrZmFzdCIsICJzYXJhcGFuIl0sICJwZW1iYWhhc2FuIjogIlNhcmFwYW4gPSBicmVha2Zhc3QuIn1dLCAiQmFoYXNhIEphd2EiOiBbeyJ0aXBlIjogInBnIiwgInEiOiAiQmVnYWxhbiBpa3UgdHJhZGhpc2kga2hhcyBCYW55dW1hcyBrYW5nIG1hZ2Vwb2thbiBrYXJvIC4uLiIsICJvcHNpIjogWyJwYW5lbiBwYWRpIiwgInRlbXUgYm9jbyIsICJ1cGFjYXJhIG1hbnRlbiIsICJsZW1iYXIiXSwgImphd2FiYW4iOiAyLCAicGVtYmFoYXNhbiI6ICJCZWdhbGFuIGlrdSB1cGFjYXJhIG1hbnRlbiBrYW5nIG5nZ2F3YSBwZXJrYWthcyBkYXB1ciBraGFzIEJhbnl1bWFzLiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJQYW5ncnVwYWsgaW5nIEJlZ2FsYW4geWFpa3Ugd29uZyBrYW5nIC4uLiIsICJvcHNpIjogWyJuZ2lrZXQga2VtYmFuZyIsICJuZW1iYW5nIiwgIm1hc2FrIiwgIm5nYXR1cmFrZSBiYXJhbmcgaW5nIHRhbXUiXSwgImphd2FiYW4iOiAzLCAicGVtYmFoYXNhbiI6ICJQYW5ncnVwYWsgeWFpa3Ugd29uZyBrYW5nIG5nYXR1cmFrZSAobmdhcnVoKSBiYXJhbmcgaW5nIHRhbXUgbWFudGVuLiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJTaXd1ciBpa3UgcGVya2FrYXMgZGFwdXIga2FuZyBkaWVuZ2dvIC4uLiIsICJvcHNpIjogWyJtYXNhayBiZXJhcyIsICJuZ2lzaSBiYW55dSIsICJuZ2lyaXMgamFuZ2FuIiwgIm5ndWRoYWsgc2FtYmVsIl0sICJqYXdhYmFuIjogMSwgInBlbWJhaGFzYW4iOiAiU2l3dXIgeWFpa3UgdGVtcHVydW5nIGthbmdnbyBuanVwdWsvbmFtYmFoIGJhbnl1LiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJUYXRhIGtyYW1hIGluZyBzZWtvbGFoIG5nYWphayBib2NhaCBrYW5nZ28gLi4uIiwgIm9wc2kiOiBbImFib3QgbmRodWthbiIsICJtaWt1ciBtYXJhbmcgZ3VydSBsYW4ga2FuY2EiLCAibWxha3UgZ29yb2giLCAibnlvbG9uZyBqYWphbiJdLCAiamF3YWJhbiI6IDEsICJwZW1iYWhhc2FuIjogIlRhdGEga3JhbWEgbmdhamFrIGJvY2FoIG1pa3VyIG1hcmFuZyBndXJ1IGxhbiBrYW5jYS4ifSwgeyJ0aXBlIjogInBnIiwgInEiOiAiVGVtYnVuZyAndGlyaScgeWVuIGRpdHVsaXMgYWtzYXJhIEphd2EgbWJ1dHVoYWtlIHNhbmRoYW5nYW4gLi4uIiwgIm9wc2kiOiBbInd1bHUiLCAic3VrdSIsICJ0YWxpbmciLCAicGVwZXQiXSwgImphd2FiYW4iOiAwLCAicGVtYmFoYXNhbiI6ICJTd2FyYSAnaScgaW5nIHRlbWJ1bmcgJ3RpcmknIGRpYXNpbGFrZSBzYW5kaGFuZ2FuIHd1bHUuIn0sIHsidGlwZSI6ICJpc2lhbiIsICJxIjogIlNhbmRoYW5nYW4gdGFsaW5nIG5nYXNpbGFrZSBzd2FyYSAuLi4uIiwgImphd2FiYW4iOiBbImEiXSwgInBlbWJhaGFzYW4iOiAiU2FuZGhhbmdhbiB0YWxpbmcgbmdhc2lsYWtlIHN3YXJhICdhJy4ifSwgeyJ0aXBlIjogImlzaWFuIiwgInEiOiAiUGFjdWwgeWFpa3UgYWxhdCB0YW5pIGthbmdnbyAuLi4uIiwgImphd2FiYW4iOiBbIm5nZ2FsaSIsICJuZGh1ZGh1ayJdLCAicGVtYmFoYXNhbiI6ICJQYWN1bCB5YWlrdSBhbGF0IGthbmdnbyBuZ2dhbGkgdXRhd2EgbmRodWRodWsgbGVtYWguIn0sIHsidGlwZSI6ICJpc2lhbiIsICJxIjogIkNvbWJvIGRpZ2F3ZSBzYWthIGJhaGFuIC4uLi4iLCAiamF3YWJhbiI6IFsic2luZ2tvbmciLCAia3VsaXQgc2luZ2tvbmciXSwgInBlbWJhaGFzYW4iOiAiQ29tYnJvIGRpZ2F3ZSBzYWthIGt1bGl0IHNpbmdrb25nIGthbmcgZGlpc2kgc2FtYmVsLiJ9XSwgIlNlbmkgUnVwYSI6IFt7InRpcGUiOiAicGciLCAicSI6ICJXYXJuYSBwcmltZXIgeWFuZyBkaW1pbGlraSBhbmFrLWFuYWsgc2FhdCBtZW5nZ2FtYmFyIGFkYWxhaCBtZXJhaCwga3VuaW5nLCBkYW4gLi4uLiIsICJvcHNpIjogWyJ1bmd1IiwgImppbmdnYSIsICJoaWphdSIsICJiaXJ1Il0sICJqYXdhYmFuIjogMywgInBlbWJhaGFzYW4iOiAiQmlydSBtZWxlbmdrYXBpIG1lcmFoIGRhbiBrdW5pbmcgc2ViYWdhaSB3YXJuYSBwcmltZXIuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIkdhcmlzIHlhbmcgZGlwYWthaSBtZW1iYXRhc2kgYmlkYW5nIHBhZGEgZ2FtYmFyIGJlcmZ1bmdzaSBzZWJhZ2FpIC4uLi4iLCAib3BzaSI6IFsicGVtYmFzYWgiLCAicGVtYmF0YXMgYmlkYW5nIiwgInBld2FybmEiLCAicGVyZWthdCJdLCAiamF3YWJhbiI6IDEsICJwZW1iYWhhc2FuIjogIkdhcmlzIGJlcmZ1bmdzaSBtZW1iYXRhc2kgYmlkYW5nIHBhZGEgZ2FtYmFyLiJ9LCB7InRpcGUiOiAicGciLCAicSI6ICJHYXJpcyBkYXBhdCBkaXBha2FpIHVudHVrIG1lbmdoaWFzIGthcnlhIHNlaGluZ2dhIGJlcmZ1bmdzaSBzZWJhZ2FpIC4uLi4iLCAib3BzaSI6IFsicGVyZWthdCIsICJwZW1iYWthciIsICJkZWtvcmFzaSIsICJwZW5nZW5jZXIiXSwgImphd2FiYW4iOiAyLCAicGVtYmFoYXNhbiI6ICJHYXJpcyBkYXBhdCBkaXBha2FpIHNlYmFnYWkgZGVrb3Jhc2kgdW50dWsgbWVuZ2hpYXMga2FyeWEuIn0sIHsidGlwZSI6ICJwZyIsICJxIjogIkhpamF1IHRlcm1hc3VrIHdhcm5hIC4uLi4iLCAib3BzaSI6IFsidGVyc2llciIsICJuZXRyYWwiLCAicHJpbWVyIiwgInNla3VuZGVyIl0sICJqYXdhYmFuIjogMywgInBlbWJhaGFzYW4iOiAiSGlqYXUgZGloYXNpbGthbiBkYXJpIGNhbXB1cmFuIGJpcnUgZGFuIGt1bmluZyBzZWhpbmdnYSB0ZXJtYXN1ayB3YXJuYSBzZWt1bmRlci4ifSwgeyJ0aXBlIjogInBnIiwgInEiOiAiR2FyaXMgeWFuZyBkaXBha2FpIG1lbWJlbnR1ayBvYmplayBnYW1iYXIgYmVyZnVuZ3NpIHNlYmFnYWkgLi4uLiIsICJvcHNpIjogWyJwZW5nZXJpbmciLCAicGV3YXJuYSIsICJwZXJla2F0IiwgInBlbmVudHUgYmVudHVrIl0sICJqYXdhYmFuIjogMywgInBlbWJhaGFzYW4iOiAiR2FyaXMgYmVyZnVuZ3NpIG1lbmVudHVrYW4gYmVudHVrIG9iamVrIHBhZGEgZ2FtYmFyLiJ9LCB7InRpcGUiOiAiaXNpYW4iLCAicSI6ICJUaWdhIHdhcm5hIGRhc2FyIHlhbmcgdGlkYWsgZGFwYXQgZGlidWF0IGRhcmkgd2FybmEgbGFpbiBkaXNlYnV0IHdhcm5hIC4uLi4iLCAiamF3YWJhbiI6IFsicHJpbWVyIiwgIlByaW1lciJdLCAicGVtYmFoYXNhbiI6ICJXYXJuYSBwcmltZXIgdGVyZGlyaSBhdGFzIG1lcmFoLCBrdW5pbmcsIGRhbiBiaXJ1LiJ9LCB7InRpcGUiOiAiaXNpYW4iLCAicSI6ICJXYXJuYSBoYXNpbCBjYW1wdXJhbiBkdWEgd2FybmEgcHJpbWVyIGRpc2VidXQgd2FybmEgLi4uLiIsICJqYXdhYmFuIjogWyJzZWt1bmRlciIsICJTZWt1bmRlciJdLCAicGVtYmFoYXNhbiI6ICJXYXJuYSBzZWt1bmRlciBhZGFsYWggaGFzaWwgY2FtcHVyYW4gZHVhIHdhcm5hIHByaW1lci4ifSwgeyJ0aXBlIjogImlzaWFuIiwgInEiOiAiR2FyaXMgZGlwYWthaSB1bnR1ayBtZW1iYXRhc2ksIG1lbmdoaWFzLCBkYW4gbWVuZW50dWthbiAuLi4uIiwgImphd2FiYW4iOiBbImJlbnR1ayIsICJCZW50dWsiXSwgInBlbWJhaGFzYW4iOiAiR2FyaXMgYmVyZnVuZ3NpIG1lbWJhdGFzLCBtZW5naGlhcywgZGFuIG1lbmVudHVrYW4gYmVudHVrIG9iamVrLiJ9XX0=";
+let SOAL = {};
+try { SOAL = JSON.parse(atob(_Q)); }catch(e){ alert("Data soal rusak. Hubungi guru."); throw e; }
+
+// ============ STATE ============
+let SISWA = null;
+let CUR = {mapel:null, attempt:0, soal:[], jawaban:{}, start:0, timer:null};
+
+// ============ UTIL ============
+const $ = (id)=>document.getElementById(id);
+const esc = (s)=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function show(id){
+  ["welcome","dashboard","quiz","result"].forEach(x=>$(x).classList.add("hidden"));
+  $(id).classList.remove("hidden");
+  window.scrollTo(0,0);
+}
+function loadSiswa(){try{return JSON.parse(localStorage.getItem("pr_siswa_"+CONFIG.PAKET)||"null");}catch(e){return null;}}
+function saveSiswa(){localStorage.setItem("pr_siswa_"+CONFIG.PAKET,JSON.stringify(SISWA));}
+function loadAttempts(){try{return JSON.parse(localStorage.getItem(CONFIG.LS_ATTEMPTS)||"{}");}catch(e){return {};}}
+function saveAttempts(a){localStorage.setItem(CONFIG.LS_ATTEMPTS,JSON.stringify(a));}
+
+// ============ WELCOME → DASHBOARD ============
+function enterDashboard(){
+  const nama=$("in-nama").value.trim();
+  const kelas=$("in-kelas").value;
+  const absen=parseInt($("in-absen").value,10);
+  if(!nama){alert("Nama harus diisi.");return;}
+  if(!kelas){alert("Kelas harus dipilih.");return;}
+  if(!absen||absen<1){alert("No. absen tidak valid.");return;}
+  SISWA={nama:nama,kelas:kelas,absen:absen};
+  saveSiswa();
+  startDashboard();
+}
+function logout(){
+  if(!confirm("Ganti siswa? Data kesempatan tetap tersimpan di perangkat ini & di server."))return;
+  SISWA=null;
+  localStorage.removeItem("pr_siswa_"+CONFIG.PAKET);
+  show("welcome");
+}
+function startDashboard(){
+  $("db-siswa").textContent=SISWA.nama+" · "+SISWA.kelas+" · absen "+SISWA.absen;
+  $("db-mode").innerHTML="Mode: <b>—</b>";
+  syncAttempts();
+  show("dashboard");
+}
+async function syncAttempts(){
+  let att=loadAttempts();
+  if(CONFIG.BACKEND_URL){
+    try{
+      const r=await apiGet("attemptsPR",{nama:SISWA.nama,kelas:SISWA.kelas,absen:SISWA.absen,paket:CONFIG.PAKET});
+      if(r&&r.attempts){
+        const sv=r.attempts;
+        for(const k in sv){
+          const sk=sv[k]||{count:0,best_score:0};
+          const lo=att[k]||{count:0,best_score:0};
+          att[k]={count:Math.max(sk.count||0,lo.count||0),best_score:Math.max(sk.best_score||0,lo.best_score||0)};
+        }
+        saveAttempts(att);
+        $("db-mode").innerHTML="Mode: <b>Online</b> ✅ — kesempatan tersinkron dari server";
+      }else{
+        $("db-mode").innerHTML="Mode: <b>Lokal</b> (perangkat ini)";
+      }
+    }catch(e){
+      $("db-mode").innerHTML="Mode: <b>Lokal</b> (perangkat ini)";
+    }
+  }else{
+    $("db-mode").innerHTML="Mode: <b>Lokal</b> (URL backend belum dipasang)";
+  }
+  renderMapel(att);
+}
+function renderMapel(att){
+  const box=$("mp-list");box.innerHTML="";
+  MAPEL_LIST.forEach(mp=>{
+    const st=att[mp]||{count:0,best_score:0};
+    const sisa=CONFIG.MAX_ATTEMPTS-st.count;
+    const full=st.count>=CONFIG.MAX_ATTEMPTS;
+    const div=document.createElement("div");
+    div.className="mp-card";
+    const badge=full
+      ? '<span class="badge done">✅ '+st.best_score+'/100 · selesai</span>'
+      : (st.count>0?'<span class="badge">terbaik '+st.best_score+' · sisa '+sisa+'×</span>':'<span class="badge">sisa '+sisa+'×</span>');
+    div.innerHTML='<h3>'+mp+'</h3><div class="small">5 PG + 3 Isian</div>'+badge;
+    div.onclick=()=>startQuiz(mp);
+    if(full)div.style.opacity="0.6";
+    box.appendChild(div);
+  });
+}
+
+// ============ QUIZ ============
+function startQuiz(mp){
+  let att=loadAttempts();
+  const st=att[mp]||{count:0,best_score:0};
+  if(st.count>=CONFIG.MAX_ATTEMPTS){alert("Kesempatan untuk "+mp+" sudah habis.");return;}
+  CUR.mapel=mp;CUR.attempt=st.count+1;
+  CUR.soal=SOAL[mp];
+  CUR.jawaban={};
+  CUR.start=Date.now();
+  $("q-judul").textContent="Kuis PR "+mp+" "+CONFIG.VERSI;
+  $("q-kesempatan").textContent="Kesempatan "+CUR.attempt+"/"+CONFIG.MAX_ATTEMPTS;
+  renderSoal();
+  startTimer();
+  show("quiz");
+}
+function renderSoal(){
+  const box=$("soal-list");box.innerHTML="";
+  CUR.soal.forEach((s,i)=>{
+    const div=document.createElement("div");
+    div.className="quiz-q";
+    const tipeLabel=s.tipe==="pg"?"PG":s.tipe==="isian"?"Isian":"Uraian";
+    let isi='<div><span class="qno">'+(i+1)+'</span>'+esc(s.q)+' <span class="qtipe">'+tipeLabel+'</span></div>';
+    if(s.tipe==="pg"){
+      s.opsi.forEach((op,idx)=>{
+        isi+='<div class="opsi" data-no="'+i+'" data-idx="'+idx+'" onclick="pilihPG(this)">'+
+          '<input type="radio" name="q'+i+'" value="'+idx+'" id="q'+i+'o'+idx+'">'+
+          '<label for="q'+i+'o'+idx+'"><b>'+String.fromCharCode(65+idx)+'.</b> '+esc(op)+'</label></div>';
+      });
+    }else{
+      isi+='<textarea class="jawab" data-no="'+i+'" placeholder="Tulis jawaban singkat di sini..." oninput="ketikIsian(this)"></textarea>';
+    }
+    div.innerHTML=isi;box.appendChild(div);
+  });
+}
+function pilihPG(el){
+  const no=parseInt(el.dataset.no,10);
+  const idx=parseInt(el.dataset.idx,10);
+  CUR.jawaban[no]=idx;
+  const sibs=el.parentNode.querySelectorAll(".opsi[data-no='"+no+"']");
+  sibs.forEach(s=>s.classList.remove("pilih"));
+  el.classList.add("pilih");
+  const r=el.querySelector("input[type=radio]");
+  if(r)r.checked=true;
+}
+function ketikIsian(el){
+  const no=parseInt(el.dataset.no,10);
+  CUR.jawaban[no]=el.value;
+}
+function startTimer(){
+  if(CUR.timer)clearInterval(CUR.timer);
+  CUR.timer=setInterval(()=>{
+    const s=Math.floor((Date.now()-CUR.start)/1000);
+    const mm=String(Math.floor(s/60)).padStart(2,"0");
+    const ss=String(s%60).padStart(2,"0");
+    $("q-timer").textContent=mm+":"+ss;
+  },1000);
+}
+function stopTimer(){if(CUR.timer){clearInterval(CUR.timer);CUR.timer=null;}}
+function keluarQuiz(){
+  if(!confirm("Keluar dari kuis? Jawaban sementara akan hilang (kesempatan tidak berkurang)."))return;
+  stopTimer();startDashboard();
+}
+
+// ============ GRADING ============
+function normLoose(s){return String(s==null?"":s).trim().toLowerCase().replace(/[\s.,]/g,"");}
+function nilaiIsian(jawabanUser, kunci){
+  const keys=Array.isArray(kunci)?kunci:[kunci];
+  const u=normLoose(jawabanUser);
+  if(!u)return 0;
+  for(const k of keys){ if(normLoose(k)===u)return 1; }
+  return 0;
+}
+function gradeAll(){
+  let pg=0,isian=0;
+  CUR.soal.forEach((s,i)=>{
+    const u=CUR.jawaban[i];
+    if(s.tipe==="pg"){ if(u===s.jawaban)pg++; }
+    else if(s.tipe==="isian"){ if(nilaiIsian(u,s.jawaban)===1)isian++; }
+  });
+  const tPG=CUR.soal.filter(s=>s.tipe==="pg").length;
+  const tIs=CUR.soal.filter(s=>s.tipe==="isian").length;
+  const pPG=tPG?Math.round(pg/tPG*60*10)/10:0;
+  const pIs=tIs?Math.round(isian/tIs*40*10)/10:0;
+  const skor100=Math.round((pPG+pIs)*10)/10;
+  return {pg,isian,tPG,tIs,skor100};
+}
+
+// ============ SUBMIT ============
+let SUBMIT_LOCK=false;
+async function kumpulkan(){
+  let kosong=0;
+  CUR.soal.forEach((s,i)=>{
+    const u=CUR.jawaban[i];
+    const filled=s.tipe==="pg"?(u!==null&&u!==undefined):(u&&u.trim());
+    if(!filled)kosong++;
+  });
+  if(kosong>0){if(!confirm("Masih ada "+kosong+" soal yang belum dijawab. Tetap kumpulkan?"))return;}
+  if(SUBMIT_LOCK)return;
+  SUBMIT_LOCK=true;
+  const btn=$("btn-submit");const old=btn.textContent;btn.disabled=true;
+  btn.innerHTML='<span class="spinner"></span> Mengoreksi…';
+  try{
+    const hasil=gradeAll();
+    const durasi=Math.floor((Date.now()-CUR.start)/1000);
+    let att=loadAttempts();
+    const prev=att[CUR.mapel]||{count:0,best_score:0};
+    const newCount=prev.count+1;
+    const best=Math.max(prev.best_score||0,hasil.skor100);
+    att[CUR.mapel]={count:newCount,best_score:best};
+    saveAttempts(att);
+    let online=false;
+    if(CONFIG.BACKEND_URL){
+      try{
+        const r=await apiPost("submitPR",{
+          nama:SISWA.nama,kelas:SISWA.kelas,absen:SISWA.absen,
+          mapel:CUR.mapel,paket:CONFIG.PAKET,
+          attempt:newCount,skor:hasil.skor100,
+          pg:hasil.pg,isian:hasil.isian,
+          totalPG:hasil.tPG,totalIs:hasil.tIs,
+          durasi:durasi
+        });
+        if(r&&r.ok)online=true;
+      }catch(e){online=false;}
+    }
+    showResult(hasil,online);
+  }catch(e){
+    alert("Terjadi kesalahan saat mengoreksi: "+e.message);
+  }finally{
+    SUBMIT_LOCK=false;btn.disabled=false;btn.textContent=old;
+  }
+}
+
+// ============ RESULT (HANYA nilai) ============
+function showResult(hasil,online){
+  stopTimer();
+  $("r-judul").textContent="Kuis PR "+CUR.mapel+" "+CONFIG.VERSI;
+  $("r-kesempatan").textContent="Kesempatan "+CUR.attempt+"/"+CONFIG.MAX_ATTEMPTS;
+  $("r-mapel").textContent="Kuis PR "+CUR.mapel+" "+CONFIG.VERSI;
+  const sk=$("r-skor");sk.textContent=hasil.skor100;
+  sk.className="skor-besar"+(hasil.skor100>=80?" hijau":hasil.skor100>=60?" kuning":" merah");
+  $("r-detail").innerHTML=
+    '<table>'+
+    '<tr><th>Bagian</th><th>Benar</th><th>Total</th><th>Bobot</th></tr>'+
+    '<tr><td>Pilihan Ganda</td><td>'+hasil.pg+'</td><td>'+hasil.tPG+'</td><td>60</td></tr>'+
+    '<tr><td>Isian Singkat</td><td>'+hasil.isian+'</td><td>'+hasil.tIs+'</td><td>40</td></tr>'+
+    '<tr style="font-weight:800;color:var(--biru)"><td>Nilai Akhir</td><td colspan="3">'+hasil.skor100+' / 100</td></tr>'+
+    '</table>'+
+    '<div class="small">Durasi: '+Math.floor((Date.now()-CUR.start)/60000)+' menit · '+(online?'✅ tersimpan ke rekap guru':'tersimpan lokal di perangkat ini')+'</div>';
+  const att=loadAttempts()[CUR.mapel]||{count:CUR.attempt};
+  const sisa=CONFIG.MAX_ATTEMPTS-att.count;
+  const btn=$("btn-lagi");
+  if(sisa>0){btn.disabled=false;btn.textContent="🔁 Kerjakan Lagi ("+sisa+"× tersisa)";}
+  else{btn.disabled=true;btn.textContent="✅ Selesai (kesempatan habis)";}
+  $("r-foot").innerHTML='<b>Catatan:</b> Kunci jawaban &amp; pembahasan tidak ditampilkan. '+(online?'Nilai sudah masuk rekap guru.':'Nilai tersimpan di perangkat ini; hubungi guru jika nilaimu belum masuk rekap.');
+  show("result");
+}
+function kerjakanLagi(){startQuiz(CUR.mapel);}
+function kembaliDashboard(){startDashboard();}
+
+// ============ API ============
+async function apiGet(action,params){
+  let u=CONFIG.BACKEND_URL+(CONFIG.BACKEND_URL.includes("?")?"&":"?")+"action="+encodeURIComponent(action);
+  for(const k in params)u+="&"+encodeURIComponent(k)+"="+encodeURIComponent(params[k]);
+  const r=await fetch(u,{method:"GET"});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  return await r.json();
+}
+async function apiPost(action,body){
+  const u=CONFIG.BACKEND_URL+(CONFIG.BACKEND_URL.includes("?")?"&":"?")+"action="+encodeURIComponent(action);
+  const r=await fetch(u,{method:"POST",body:JSON.stringify(body),headers:{"Content-Type":"text/plain;charset=utf-8"}});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  return await r.json();
+}
+
+// ============ INIT ============
+(function init(){
+  $("ver-tag").textContent=CONFIG.VERSI;
+  const s=loadSiswa();
+  if(s){SISWA=s;startDashboard();}
+  else{show("welcome");}
+})();
+</script>
+</body>
+</html>
