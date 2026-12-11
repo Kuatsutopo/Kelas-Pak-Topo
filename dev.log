@@ -1,11 +1,11 @@
    ▲ Next.js 15.5.29
    - Local:        http://localhost:3000
-   - Network:      http://21.0.14.116:3000
+   - Network:      http://21.0.8.106:3000
    - Environments: .env
 
  ✓ Starting...
- ✓ Ready in 1447ms
+ ✓ Ready in 1352ms
  ○ Compiling / ...
- ✓ Compiled / in 4.9s (654 modules)
- GET / 307 in 408ms
- GET / 307 in 41ms
+ ✓ Compiled / in 4.8s (654 modules)
+ GET / 307 in 49ms
+ GET / 307 in 37ms
