@@ -1,6 +1,12 @@
 skills/
 node_modules/
 
+# Next.js build output & cache — never commit
+.next/
+out/
+.vercel/
+dev.log
+
 # Secrets — never commit
 .env
 .env.*
